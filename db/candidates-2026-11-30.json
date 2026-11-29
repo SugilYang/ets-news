@@ -1,0 +1,2976 @@
+{
+ "date": "2026-11-30",
+ "window_hours": 168,
+ "candidates": [
+  {
+   "cid": 0,
+   "title": "1년새 4배로 불어난 메모리 시장…올해 1조 달러 육박할 듯",
+   "url": "https://www.yna.co.kr/view/AKR20261127140200003",
+   "src": "yna.co.kr",
+   "date": "2026-11-29",
+   "rel": 4,
+   "lead": "(서울=연합뉴스) 임성호 기자 = 올해 전 세계 메모리 반도체 시장 규모가 글로벌 인공지능(AI) 인프라 투자 급증에 힘입어 전년 대비 4배 넘게 불어난 1조달러에 육박할 것으로 전망됐다. 서버용 메모리를 중심으로 한 수요 폭증과 공급 부족 속에 D램과 낸드플래시 가격이 전년 대비 세 자릿수대 성장을 이어오면서다. 한국 메모리 양대 축인 삼성전자와 SK하이닉스는 메모리 가격 상승에 따른 수익성 개선과 고대역폭메모리(HBM) 등 고부가 제품 판매 확대로 최대 수혜를 누리며 영업실적이 분기마다 최고 기록을 쓰는 신기원을 열었다. 29일 글로벌 시장조사업체 옴디아에 따르면 올해 메모리 시장 규모는 전년 대비 330% 증가한 약 9천700억달러(약 1천300조원)에 달할 것으로 전망됐다. 시장 규모는 지난해 2천300억달러에서 1년 만에 4.2배로 늘어난 것으로 분석됐다. 메모리 시장은 팬데믹 호황 이후 정보기술(IT) 기기·서버 수요 급감과 재고 누적이 겹쳐 '메모리 겨울'을 맞은 2023년 약 900억달러에 그쳤다가 2024년 1천700억달러로 회복했으며, 올해는 전례 없는 AI 투자 확대로 규모가 폭증했다. 이는 D램과 낸드 시장 규모가 모두 올해 들어 전년 동기 대비 최소 수백%에 달하는 급성장을 거듭하며 분기마다 역대 최대 기록을 새로 쓴 데 따른 것이다. 올해 3분기 D램 시장은 전년 동기 대비 345%, 전 분기 대비 20% 성",
+   "pre": {
+    "cat": "market",
+    "group": "semi",
+    "entity": "",
+    "related": [],
+    "tags": [
+     "투자",
+     "실적"
+    ],
+    "grade": "A"
+   },
+   "status": "published:2026-11-30-0"
+  },
+  {
+   "cid": 1,
+   "title": "반도체업계, 정부에 美 투자세액공제 35% 연장 요청 '촉구'",
+   "url": "https://www.industrynews.co.kr/news/articleView.html?idxno=90370",
+   "src": "industrynews.co.kr",
+   "date": "2026-11-28",
+   "rel": 3,
+   "lead": "국내 반도체업계가 내년 이후 미국에서 착공하는 반도체 시설에도 35% 투자세액공제를 적용할 수 있도록 정부가 미국 측과 협의해 달라고 요청했다. 완성차업계는 유럽연합(EU)의 하이브리드차 긴급수입제한조치와 역내 생산품 우대 정책을 통상 현안으로 꼽았다. 대한상공회의소(대한상의)는 27일 상의회관에서 박정성 산업통상부 통상교섭본부장을 초청해 연 국제통상위원회에서 이러한 건의가 나왔다고 밝혔다. 삼성전자와 SK, 현대자동차, LG에너지솔루션 등 참석 기업들은 미국 중간선거 이후 현지 투자 여건과 한미 관세합의 이행 방안을 정부와 논의했다. 반도체업계 관계자는 “현재 미국 내 반도체 시설투자에 적용되는 35%의 투자세액공제가 올해 말 이후 신규 착공분부터 적용되지 않는다”며 “향후 대미 투자의 안정적 추진을 위해 내년 이후 착공하는 투자에도 세액공제 혜택이 유지될 수 있도록 한미 정부 간 협의와 미국 의회 차원의 입법적 지원이 필요하다”고 건의했다. 완성차업계가 우려하는 조치는 EU가 추진 중인 산업가속화법(IAA)과 최근 발표한 하이브리드차 잠정 세이프가드다. 산업가속화법은 역내 생산품을 우대하는 내용을 담고 있다. 업계는 “이러한 조치로 우리 기업들이 불이익을 받지 않도록 정부 차원의 적극적인 대응과 EU 측과의 긴밀한 협의가 필요하다”고 밝혔다. 에너지업계는 미국에서 원전 확대에 대한 초당적 지지가 이어지더라도 사업 여건과 추진 속도",
+   "pre": {
+    "cat": "project",
+    "group": "all",
+    "entity": "LG에너지솔루션",
+    "related": [],
+    "tags": [
+     "투자",
+     "정책"
+    ],
+    "grade": "A"
+   },
+   "status": "published:2026-11-30-1"
+  },
+  {
+   "cid": 2,
+   "title": "금리 또 올랐는데 만기 도래…석화 단기 차환, 배터리 ESS 전환",
+   "url": "https://www.msn.com/ko-kr/money/%EA%B2%BD%EC%A0%9C/%EA%B8%88%EB%A6%AC-%EB%98%90-%EC%98%AC%EB%9E%90%EB%8A%94%EB%8D%B0-%EB%A7%8C%EA%B8%B0-%EB%8F%84%EB%9E%98-%EC%84%9D%ED%99%94-%EB%8B%A8%EA%B8%B0-%EC%B0%A8%ED%99%98-%EB%B0%B0%ED%84%B0%EB%A6%AC-ess-%EC%A0%84%ED%99%98/ar-AA2ikQpq",
+   "src": "bing.com",
+   "date": "2026-11-27",
+   "rel": 2,
+   "lead": "기준금리가 다시 오른 가운데 석유화학·배터리 기업들이 연말·연초 차입금 만기를 맞는다. 석유화학업계에선 영업활동으로 들어오는 현금이 줄어든 기업의 단기자금 조달 부담이 커졌다. 배터리업계는 전기차 수요 둔화에 맞춰 신규 공장 건설 속도를 조절하는 한편 에너지저장장치(ESS)용 생산라인 전환에 필요한 자금도 마련해야 한다.27일 업계에 따르면 석유화학과 배터 ...",
+   "pre": {
+    "cat": "market",
+    "group": "ev",
+    "entity": "",
+    "related": [],
+    "tags": [
+     "ESS"
+    ],
+    "grade": "A"
+   },
+   "status": "published:2026-11-30-2"
+  },
+  {
+   "cid": 3,
+   "title": "Fluence claims US production delays under control in first earnings call under transformation strategy",
+   "url": "https://www.energy-storage.news/fluence-claims-us-production-delays-under-control-in-first-earnings-call-under-transformation-strategy/",
+   "src": "energy-storage.news",
+   "date": "2026-11-25",
+   "rel": 3,
+   "lead": "Fluence’s interim management team has provided details of the battery storage integrator’s transformation plan, following recent challenges and setbacks.",
+   "pre": {
+    "cat": "market",
+    "group": "battery",
+    "entity": "",
+    "related": [],
+    "tags": [
+     "리스크"
+    ],
+    "grade": "A"
+   },
+   "status": "published:2026-11-30-3"
+  },
+  {
+   "cid": 4,
+   "title": "Flagship UK gigafactory plan in turmoil after it loses second builder in five months",
+   "url": "https://www.theguardian.com/business/2026/nov/23/flagship-uk-gigafactory-turmoil-loses-second-builder",
+   "src": "bing.com",
+   "date": "2026-11-23",
+   "rel": 2,
+   "lead": "Tata-owned Agratas plant to build EV batteries for sister company Jaguar Land Rover seen as crucial for long-term health of British car industry ...",
+   "pre": {
+    "cat": "customer",
+    "group": "global",
+    "entity": "Tata Agratas",
+    "related": [],
+    "tags": [],
+    "grade": "A"
+   },
+   "status": "published:2026-11-30-4"
+  },
+  {
+   "cid": 5,
+   "title": "역대 최대 ESS 입찰 승자는 삼성SDI…SK온도 37% 확보",
+   "url": "https://magazine.hankyung.com/business/article/202611285728b",
+   "src": "한경매거진",
+   "date": "2026-11-28",
+   "rel": 4,
+   "lead": "홈 한경BUSINESS 역대 최대 ESS 입찰 승자는 삼성SDI…SK온도 37% 확보 페이스북 공유하기 엑스 공유하기 카카오톡 공유하기 공유옵션 더보기 공유하기 페이스북 엑스 카카오톡 네이버 밴드 다음카페 https://magazine.hankyung.com/business/article/202611285728b URL 복사 네이버 채널 구독 공유하기 레이어 닫기 폰트크기조정 폰트크기 가장 작게 폰트크기 작게 폰트 기본크기 폰트크기 크게 폰트크기 가장 크게 입력 2026.11.28 05:45 수정 2026.11.28 05:45 안옥희 기자 삼성SDI와 SK온이 역대 최대 규모로 진행된 에너지저장장치(ESS) 중앙계약시장 입찰 물량을 양분했다. 삼성SDI가 전체 물량의 63%를 확보하며 선두를 지킨 가운데 SK온도 37%를 수주하며 존재감을 키웠다. 반면 국내 배터리 3사 중 생산능력이 가장 큰 LG에너지솔루션은 입찰에 불참했다. 업계에 따르면 기후에너지환경부가 지난 26일 발표한 3차 ESS 중앙계약시장 입찰 평가 결과, 총 1194㎿ 가운데 삼성SDI가 751㎿(62.9%), SK온이 443㎿(37.1%)를 각각 수주했다. 삼성SDI는 전남 영암과 전북 무주 등 육지 7곳과 제주 2곳을 포함한 총 9개 사업지에 배터리를 공급한다. SK온은 전남 해남과 전북 소성 등 육지 5곳을 맡는다. 특히 SK온은 이번 수주 물량을 충남 서산공장",
+   "pre": {
+    "cat": "project",
+    "group": "all",
+    "entity": "삼성SDI",
+    "related": [
+     "SK온",
+     "LG에너지솔루션"
+    ],
+    "tags": [
+     "ESS",
+     "수주",
+     "RFQ"
+    ],
+    "grade": "A"
+   },
+   "status": "published:2026-11-30-5"
+  },
+  {
+   "cid": 6,
+   "title": "삼성SDI, 3차 ESS 입찰 선두…SK온 37% 확보",
+   "url": "https://www.ebn.co.kr/news/articleView.html?idxno=1733290",
+   "src": "www.ebn.co.kr",
+   "date": "2026-11-27",
+   "rel": 2,
+   "lead": "국내 최대 규모의 에너지저장장치(ESS) 중앙계약시장 입찰에서 삼성SDI와 SK온이 전체 배터리 공급 물량을 나눠 확보했다. 삼성SDI는 누적 수주 점유율 선두를 유지했으며 SK온은 지난 입찰에 이어 공급 실적을 쌓았다. 27일 배터리업계에 따르면 기후에너지환경부가 추진한 제3차 ESS 중앙계약시장 입찰 결과 삼성SDI와 SK온이 각각 751MW, 443MW의 물량을 확보했다. 전체 사업 규모인 1194MW의 62.9%, 37.1%에 해당한다. 삼성SDI는 전체 사업 대상지 14곳 가운데 전남 영암과 전북 무주 등 내륙 7곳과 제주 2곳에 배터리를 공급할 예정이다. SK온은 전남 해남과 전북 소성 등 내륙 5곳의 공급을 맡는다. SK온은 충남 서산공장의 기존 생산설비를 활용해 수주 물량에 대응할 것으로 알려졌다. 3차 입찰의 배터리 저장용량은 약 7.08GWh로 앞서 진행된 두 차례 입찰의 합산 규모를 웃돈다. 국내 산업 및 경제 기여도, 화재 안전성 등 가격 외 평가 항목이 공급사 선정에 영향을 미친 것으로 분석된다. LG에너지솔루션은 기존 수주 사업의 안정적인 이행과 중장기 사업 경쟁력 확보를 위해 3차 입찰에 참여하지 않았다. 삼성SDI는 지난해 1차 입찰에서 76%의 물량을 확보한 데 이어 2차 입찰에서도 36%를 수주했다. SK온은 2차 입찰에서 50%의 점유율을 기록했다. 3차까지 합산한 업체별 수주 비중은 삼성SDI 60",
+   "pre": {
+    "cat": "project",
+    "group": "all",
+    "entity": "삼성SDI",
+    "related": [
+     "SK온",
+     "LG에너지솔루션"
+    ],
+    "tags": [
+     "ESS",
+     "수주",
+     "RFQ",
+     "실적"
+    ],
+    "grade": "A"
+   },
+   "status": "sameday"
+  },
+  {
+   "cid": 7,
+   "title": "삼성SDI, 역대 최대 ESS 입찰서 63% 수주…SK온도 선전",
+   "url": "https://www.newstomato.com/ReadNews.aspx?no=1322144",
+   "src": "뉴스토마토",
+   "date": "2026-11-27",
+   "rel": 2,
+   "lead": "삼성SDI, 역대 최대 ESS 입찰서 63% 수주…SK온도 선전 공유하기 X 카카오톡 페이스북 트위터 복사하기 답글쓰기 2026-11-27 15:36:14 ㅣ 2026-11-27 15:36:14 [뉴스토마토 오세은 기자] 삼성SDI(006400) 가 역대 최대 규모로 진행된 제3차 에너지저장장치(ESS) 중앙계약시장 입찰에서 전체 물량의 63%를 확보하며 수주 경쟁에서 우위를 점했습니다. SK온도 나머지 37%를 따내며 국내 배터리 양사가 물량을 나눠 가졌습니다. 삼성SDI 전력용 ESS 솔루션 배터리. (사진=삼성SDI) 27일 업계에 따르면 기후에너지환경부가 전날 발표한 3차 ESS 중앙계약시장 입찰 평가 결과에서 삼성SDI가 전체 물량(1194메가와트·㎿) 중 62.9%인 751㎿를 따냈습니다. 이에 따라 삼성SDI는 전남 영암·전북 무주 등 육지 7곳과 제주 2곳 등 총 14개 사업지 중 9곳에 배터리를 공급하게 됐습니다. SK온은 전남 해남, 전북 소성 등 육지 5곳에 443MW(37.1%)의 물량을 공급할 예정입니다. SK온은 이번 물량을 충남 서산공장의 추가 라인 전환 없이 현재 생산 역량으로 공급할 수 있는 것으로 알려졌습니다. 이번 3차 중앙계약시장은 국내 ESS 입찰 가운데 역대 최대 규모입니다. 배터리 저장용량으로 환산하면 약 7.08기가와트시(GWh)로 앞선 1·2차 입찰 물량을 더한 규모보다 더 큽니다. SK온",
+   "pre": {
+    "cat": "project",
+    "group": "all",
+    "entity": "삼성SDI",
+    "related": [
+     "SK온"
+    ],
+    "tags": [
+     "ESS",
+     "수주",
+     "RFQ"
+    ],
+    "grade": "A"
+   },
+   "status": "sameday"
+  },
+  {
+   "cid": 8,
+   "title": "삼성SDI, 3차 ESS 입찰서 63% 확보…SK온 37%",
+   "url": "https://www.newspim.com/news/view/20261127000935",
+   "src": "뉴스핌",
+   "date": "2026-11-27",
+   "rel": 4,
+   "lead": "오늘 남은 무료 질문 30 회\n    · 로그인 하면 하루 100회 본 콘텐츠는 투자 결과에 대한 법적 책임의 근거로 사용될 수 없습니다. 본 콘텐츠는 투자 결과에 대한 법적 책임의 근거로 사용될 수 없습니다. ! AI가 자동 생성한 요약으로 정확하지 않을 수 있어요. [서울=뉴스핌] 김지헌 기자= 역대 최대 규모로 진행된 제3차 에너지저장장치(ESS) 중앙계약시장 입찰에서 삼성SDI가 전체 물량의 60% 이상을 확보했다. SK온은 나머지 물량을 가져갔다. 27일 배터리업계에 따르면 기후에너지환경부가 전날 발표한 3차 ESS 중앙계약시장 입찰 평가 결과 삼성SDI는 전체 선정 물량 1194MW 가운데 62.9%인 751MW를 확보했다. 전남 영암과 전북 무주 등 육지 7곳과 제주 2곳에 배터리를 공급할 예정이다. SK온은 전남 해남과 전북 소성 등 5개 사업지에서 37.1%인 443MW의 물량을 확보했다. 이번 입찰은 국내 ESS 중앙계약시장 입찰 가운데 역대 최대 규모다. 배터리 저장용량으로 환산하면 약 7.08GWh로 앞선 1·2차 입찰 물량을 합한 것보다 크다. LG에너지솔루션은 기존 수주 물량의 공급과 중장기 경쟁력 확보에 집중하기 위해 이번 입찰에 참여하지 않았다. 삼성SDI는 지난해 1차 입찰에서 전체 물량의 76%를 확보했으나 2차 입찰에서는 36%에 그치며 SK온(50%)에 선두를 내줬다. 이번 3차 입찰에서 다시 최대",
+   "pre": {
+    "cat": "project",
+    "group": "all",
+    "entity": "삼성SDI",
+    "related": [
+     "SK온",
+     "LG에너지솔루션"
+    ],
+    "tags": [
+     "ESS",
+     "투자",
+     "수주",
+     "RFQ"
+    ],
+    "grade": "A"
+   },
+   "status": "sameday"
+  },
+  {
+   "cid": 9,
+   "title": "역대 최대 2조원 규모 ESS 입찰… 삼성SDI 63%·SK온 37% 수주",
+   "url": "https://biz.newdaily.co.kr/site/data/html/2026/11/27/2026112750204.html",
+   "src": "뉴데일리 경제",
+   "date": "2026-11-27",
+   "rel": 2,
+   "lead": "역대 최대 2조원 규모로 진행된 제3차 에너지저장장치(ESS) 중앙계약시장 입찰에서 삼성SDI와 SK온이 각각 63%, 37%의 물량을 확보했다. 27일 업계에 따르면 기후에너지환경부가 전날 발표한 3차 ESS 중앙계약시장 입찰 평가 결과에서 삼성SDI가 전체 물량(1194㎿) 중 62.9%인 751㎿를 따냈다. 삼성SDI는 전남 영암·전북 무주 등 육지 7곳과 제주 2곳 등 총 14개 사업지 중 9곳에 배터리를 공급하게 됐다. SK온은 전남 해남, 전북 소성 등 육지 5곳에 443MW(37.1%)의 물량을 공급할 예정이다. SK온은 이번 물량을 충남 서산공장의 추가 라인 전환 없이 현재 생산 역량으로 공급할 수 있는 것으로 알려졌다. LG에너지솔루션은 이번 3차 입찰에선 불참을 선언했다. 1~3차 누적 수주 물량은 삼성SDI가 60%, SK온이 31%, LG에너지솔루션이 9%로 나타났다. 업계에서는 2차 입찰부터 확대된 국내 산업·경제 기여도와 화재 안전성 등 비가격 평가가 이번 결과에도 영향을 미친 것으로 보고 있다. 배터리 업계 관계자는 \"중앙계약시장 평가 기준이 가격 중심에서 산업 기여도와 안전성 중심으로 변화하면서 배터리 업체들의 전략도 달라지고 있다\"며 \"국내 생산과 공급망 구축, 장기 운영 역량을 갖춘 기업들이 앞으로도 국내 ESS 시장에서 유리한 위치를 점할 가능성이 높다\"고 말했다.",
+   "pre": {
+    "cat": "project",
+    "group": "all",
+    "entity": "삼성SDI",
+    "related": [
+     "SK온",
+     "LG에너지솔루션"
+    ],
+    "tags": [
+     "ESS",
+     "수주",
+     "RFQ"
+    ],
+    "grade": "A"
+   },
+   "status": "sameday"
+  },
+  {
+   "cid": 10,
+   "title": "SK온, 중앙계약시장 누적 수주 총 727MW…3차 입찰서 37% 확보",
+   "url": "https://www.newsworks.co.kr/news/articleView.html?idxno=904708",
+   "src": "뉴스웍스",
+   "date": "2026-11-27",
+   "rel": 2,
+   "lead": "SK온은 3차 ESS 사업을 통해 전북 소성, 전남 강진 등에 배터리를 공급할 예정이다. SK온은 지난 2월 열린 1조원대 규모의 국내 제2차 ESS 중앙계약시장에서 전체 물량의 절반 이상을 확보한 바 있다. 총 565MW중 284MW(약 50.3%)를 차지하는 물량을 수주했으며, 전남 3개 지역(남창 96MW, 운남 92MW, 읍동 96MW)이 이에 해당된다. 제2차 ESS 입찰 물량은 2027년 이후 순차적으로 납품된다. SK온이 제2차 ESS 중앙계약시장 물량의 절반 이상을 확보한 주요 요인은 국내생산 및 핵심부품의 국산 활용으로 분석된다. SK온은 또 최근 빅테크 기업의 LFP 배터리 공급 계약도 따내고 있다.지난해 9월 재생에너지 기업 플랫아이언과 1GWh(기가와트시) 규모의 LFP ESS 배터리 공급 계약을 맺어, 플랫아이언이 추진하는 매사추세츠주 프로젝트에 LFP 배터리가 탑재된 컨테이너형 ESS 제품을 공급하게 된다. SK온은 지난 8월 미국 ESS 기업 '네오볼타 파워'와 총 9GWh 규모의 LFP 배터리 공급계약을 체결했다. 이에 따라 2027년부터 5년간 미국 조지아주 공장에서 생산한 ESS용 LFP 파우치 배터리 셀을 네오볼타 파워 측에 공급한다. SK온은 올해 글로벌 ESS 시장에서 20GWh 이상 수주를 목표했으며, 현재 복수의 미국 현지 고객사와 총 10GWh 이상 규모의 ESS 공급 계약을 논의 중인 것으",
+   "pre": {
+    "cat": "project",
+    "group": "all",
+    "entity": "SK온",
+    "related": [],
+    "tags": [
+     "ESS",
+     "수주",
+     "RFQ"
+    ],
+    "grade": "A"
+   },
+   "status": "published:2026-11-30-6"
+  },
+  {
+   "cid": 11,
+   "title": "‘2조 ESS 입찰’ 삼성SDI 63%·SK온 37% 양분…LG엔솔은 숨고르기",
+   "url": "https://www.newsian.co.kr/news/articleView.html?idxno=102158",
+   "src": "뉴시안",
+   "date": "2026-11-27",
+   "rel": 2,
+   "lead": "2조 원 규모로 추산되는 국내 제3차 에너지저장장치(ESS) 중앙계약시장 입찰에서 삼성SDI가 전체 물량의 60% 이상을 거머쥐었다. 직전 2차 입찰에서 1위에 올랐던 SK온 역시 수주 규모를 이전보다 50% 이상 키우며 국내 ESS 시장 내 존재감을 넓혔다. LG에너지솔루션은 기존 수주 물량의 안정적 공급과 중장기 경쟁력 제고를 위해 이번 입찰에 참여하지 않으며 숨고르기에 들어간 것으로 알려진다. 27일 배터리업계에 따르면, 한국전력거래소가 실시한 제3차 ESS 중앙계약시장 우선협상대상자 선정에서 삼성SDI는 전체 발주 물량 1194㎽(메가와트) 중 751㎽(62.9%)를 확보했다. ESS 중앙계약시장은 재생에너지 발전 비중 확대에 따른 전력 수급 불균형을 완화하고 전력계통 안정성을 높이기 위해 정부가 도입한 제도다. 이번 3차 입찰은 육지 12곳(1115㎽)과 제주 2곳(79㎽) 등 총 14개 사업지를 대상으로 치러졌으며, 1·2차 입찰 물량을 모두 합친 것보다 큰 역대 최대 규모다. 사업지별로 보면 삼성SDI는 전남 강진·영암·신안과 전북 무주, 충남 논산 등 육지 7곳과 제주 2곳을 합쳐 총 9개 사업지에 배터리를 납품하게 된다. SK온은 전북 소성·정주·무주, 전남 해남·강진 등 육지 5개 사업지 물량을 확보했다. 이번 결과를 더한 1~3차 ESS 중앙계약시장 누적 수주량에서는 삼성SDI가 1380㎽(59.4%)로 선두를 지",
+   "pre": {
+    "cat": "project",
+    "group": "all",
+    "entity": "LG에너지솔루션",
+    "related": [
+     "삼성SDI",
+     "SK온"
+    ],
+    "tags": [
+     "ESS",
+     "수주",
+     "RFQ"
+    ],
+    "grade": "A"
+   },
+   "status": "published:2026-11-30-7"
+  },
+  {
+   "cid": 12,
+   "title": "삼성SDI, 역대 최대 ESS 입찰서 63% 수주…SK온 37%",
+   "url": "https://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202611270067",
+   "src": "한국경제TV",
+   "date": "2026-11-27",
+   "rel": 2,
+   "lead": "한경TV는 귀하의 경제 습관에 도움을 드립니다. 지금 경제 소식 구독하고 소중한 자산을 모으고 불리세요. 삼성SDI, 역대 최대 ESS 입찰서 63% 수주…SK온 37% 삼성SDI가 국내 최대 규모로 진행된 제3차 에너지저장장치(ESS) 중앙계약시장 입찰에서 전체 물량의 60% 이상을 따냈다. 27일 업계에 따르면 기후에너지환경부가 전날 발표한 3차 ESS 중앙계약시장 입찰 결과, 삼성SDI는 전체 1,194MW 가운데 751MW(62.9%)를 확보했다. 전남 영암과 전북 무주 등 14개 사업지 중 9곳에 배터리를 공급한다. 나머지 443MW(37.1%)는 SK온이 가져갔다. SK온은 전남 해남 등 육지 5곳에 배터리를 공급한다. 충남 서산 공장에서 추가 라인 전환 없이 물량을 소화할 수 있는 것으로 알려졌다. LG에너지솔루션은 이번 입찰에 참여하지 않았다. 3차 입찰 물량은 저장용량 기준 약 7.08GWh로, 1·2차를 합친 것보다 많다. 1~3차 누적 수주 비중은 삼성SDI 60%, SK온 31%, LG에너지솔루션 9%다. 업계에서는 2차 입찰부터 비중이 커진 국내 산업 기여도와 화재 안전성 등 비가격 평가가 영향을 준 것으로 보고 있다.",
+   "pre": {
+    "cat": "project",
+    "group": "all",
+    "entity": "삼성SDI",
+    "related": [
+     "SK온",
+     "LG에너지솔루션"
+    ],
+    "tags": [
+     "ESS",
+     "수주",
+     "RFQ"
+    ],
+    "grade": "A"
+   },
+   "status": "sameday"
+  },
+  {
+   "cid": 13,
+   "title": "역대 최대 ‘정부 ESS’ 3차 입찰… 삼성SDI 63%·SK온 37% 수주",
+   "url": "https://www.kmib.co.kr/article/20261127500224",
+   "src": "국민일보",
+   "date": "2026-11-27",
+   "rel": 2,
+   "lead": "삼성SDI와 SK온이 역대 최대 규모로 진행된 제3차 에너지저장장치(ESS) 중앙계약시장 입찰에서 각각 60%대와 30%대 물량을 수주했다. 27일 기후에너지환경부·전력거래소와 배터리 업계에 따르면 전날 발표된 3차 ESS 중앙계약시장 우선협상 대상자 선정 결과 전체 물량 1194메가와트(㎿) 가운데 삼성SDI가 62.9%인 751㎿를 따냈다. 전남 영암·전북 무주 등 육지 7곳과 제주 2곳을 합쳐 전체 14개 사업지 중 9곳에 배터리를 공급한다. SK온은 전남 해남 등 육지 5곳에 나머지 443㎿(37.1%)를 공급할 예정이다. 이 회사는 충남 서산공장의 추가 라인 전환 없이 현재 생산 역량만으로 이번 수주분을 소화할 수 있는 것으로 알려졌다. 이번 3차 중앙계약시장은 국내 ESS 입찰 가운데 역대 최대 규모다. 배터리 저장용량으로 환산하면 약 7.08기가와트시(GWh)로, 앞선 1·2차 입찰 물량을 합친 것보다 크다. 최종 낙찰 물량은 다음 달 4일 확정된다. 국내 배터리 3사 중 생산능력이 가장 큰 LG에너지솔루션은 이번 입찰에 불참했다. 이미 확보한 물량의 안정적 이행에 집중해 중장기 경쟁력을 다지겠다는 이유에서다. 앞서 지난해 1차 입찰에서는 삼성SDI가 전체 물량의 76%, LG에너지솔루션이 24%를 차지했다. 그러나 비가격 평가가 확대된 2차 입찰에서는 국내 산업 기여도와 안전성을 앞세운 SK온이 절반(50%)을 거머쥐며",
+   "pre": {
+    "cat": "project",
+    "group": "all",
+    "entity": "삼성SDI",
+    "related": [
+     "SK온",
+     "LG에너지솔루션"
+    ],
+    "tags": [
+     "ESS",
+     "수주",
+     "RFQ"
+    ],
+    "grade": "A"
+   },
+   "status": "sameday"
+  },
+  {
+   "cid": 14,
+   "title": "삼성SDI, 3차 ESS 입찰 물량 63% 확보…SK온 37% 수주",
+   "url": "https://www.nocutnews.co.kr/news/6613632",
+   "src": "노컷뉴스",
+   "date": "2026-11-27",
+   "rel": 2,
+   "lead": "강원 경남 광주 대구 대전 부산 영동 울산 전남 전북 제주 청주 포항 기업/산업 생활경제 자동차 부동산 취업/직장인 IT/과학 비즈인물 산업 일반",
+   "pre": {
+    "cat": "project",
+    "group": "all",
+    "entity": "삼성SDI",
+    "related": [
+     "SK온"
+    ],
+    "tags": [
+     "ESS",
+     "수주",
+     "RFQ"
+    ],
+    "grade": "A"
+   },
+   "status": "unclassified"
+  },
+  {
+   "cid": 15,
+   "title": "역대 최대 물량 3차 ESS 입찰, 삼성SDI 63%·SK온 37% 확보 - 머니투데이",
+   "url": "https://www.mt.co.kr/index.php/industry/2026/11/27/2026112710265780306",
+   "src": "머니투데이",
+   "date": "2026-11-27",
+   "rel": 4,
+   "lead": "삼성SDI (452,500원 ▲34,500 +8.25%) 와 SK (477,000원 ▲47,000 +10.93%) 온이 역대 최대 규모의 제3차 에너지저장장치(ESS) 중앙계약시장 입찰에서 각각 60%대와 30%대의 물량을 따냈다. 27일 관련업계에 따르면 기후에너지환경부가 전날(26일) 발표한 제3차 ESS 중앙계약시장 입찰 평가 결과 삼성SDI는 전체 물량인 1194㎿(메가와트)의 62.9%인 751㎿를 수주했다. 전남 영암과 전북 무주 등 육지 7곳과 제주 2곳 등 총 14개 사업지 가운데 9곳에 배터리를 공급한다. SK온은 37.1%인 443㎿를 확보했다. 전북 소성과 전남 강진 등 육지 5곳에 배터리를 공급할 예정이다. 지난 2월 진행된 제2차 중앙계약시장에서 확보한 284㎿를 포함하면 SK온의 국내 중앙계약시장 누적 수주 물량은 727㎿에 달한다. 이번 입찰 물량을 배터리 저장용량으로 환산하면 약 7.08GWh(기가와트아워)로, 앞선 1·2차 입찰 물량을 합친 것보다 많다. LG에너지솔루션 (316,500원 ▲14,500 +4.8%) 은 기존 수주 물량의 안정적인 공급에 집중하기 위해 이번 입찰에 참여하지 않았다. 업계에서는 2차 입찰부터 비중이 확대된 국내 산업·경제 기여도와 화재 안전성 등 비가격 평가 항목이 이번 수주에도 영향을 미친 것으로 보고 있다. 삼성SDI는 각형 배터리 기술력에 시스템 단위의 안전 설계를 결합",
+   "pre": {
+    "cat": "project",
+    "group": "all",
+    "entity": "삼성SDI",
+    "related": [
+     "SK온",
+     "LG에너지솔루션"
+    ],
+    "tags": [
+     "ESS",
+     "수주",
+     "RFQ"
+    ],
+    "grade": "A"
+   },
+   "status": "sameday"
+  },
+  {
+   "cid": 16,
+   "title": "삼성SDI, 정부 3차 ESS 입찰서 63% 수주… SK온, 37% 확보",
+   "url": "https://www.seoul.co.kr/news/economy/industry/2026/11/27/20261127500105",
+   "src": "서울신문",
+   "date": "2026-11-27",
+   "rel": 2,
+   "lead": "삼성SDI가 역대 최대 규모로 진행된 정부 3차 ESS 중앙계약시장 입찰에서 전체 1194㎿ 중 62.9%인 751㎿를 따냈다. SK온은 37%인 443㎿를 확보했으며, 최종 낙찰 물량은 내달 4일 확정된다.",
+   "pre": {
+    "cat": "project",
+    "group": "all",
+    "entity": "삼성SDI",
+    "related": [
+     "SK온"
+    ],
+    "tags": [
+     "ESS",
+     "수주",
+     "RFQ"
+    ],
+    "grade": "A"
+   },
+   "status": "sameday"
+  },
+  {
+   "cid": 17,
+   "title": "3차 ESS 정부 입찰…삼성SDI 63%·SK온 37% 수주",
+   "url": "https://news.tf.co.kr/read/economy/2394196.htm",
+   "src": "더팩트",
+   "date": "2026-11-27",
+   "rel": 2,
+   "lead": "역대 최대 규모로 진행된 정부의 제3차 에너지저장장치(ESS) 중앙계약시장 입찰에서 삼성SDI가 전체 배터리 공급 물량의 60% 이상을 확보했다. LG에너지솔루션이 불참한 가운데 SK온은 나머지 물량을 모두 가져갔다. 27일 관련업계에 따르면 기후에너지환경부와 전력거래소가 전날 발표한 3차 ESS 중앙계약시장 입찰 평가 결과를 토대로 집계한 삼성SDI의 배터리 공급 물량은 751MW(메가와트)다. 전체 우선협상 대상 물량(1194MW)의 62.9%에 해당한다. SK온은 443MW로 37.1%의 점유율을 기록했다. 삼성SDI는 전남 영암과 전북 무주 등 육지 7곳에서 672MW를 확보했다. 제주에 조성되는 ESS 사업지 2곳의 물량(79MW)도 모두 가져갔다. SK온은 전남 해남과 강진, 전북 소성 등 육지 5곳에 배터리를 공급할 예정이다. 이번 입찰에서 선정된 사업지는 전남 6곳(539MW), 전북 5곳(480MW), 충남 1곳(96MW), 제주 2곳(79MW)이다. 전체 물량은 당초 정부가 공고한 1180MW보다 14MW 늘었다. 앞서 진행된 1·2차 입찰의 합산 물량(1128MW)보다도 66MW 많다. 이번 평가 결과를 반영한 양사의 중앙계약시장 누적 공급 물량은 삼성SDI 1380MW, SK온 727MW다. 누적 점유율은 삼성SDI가 약 60%로 가장 높고 SK온(31%)과 LG에너지솔루션(9%)이 뒤를 이었다.",
+   "pre": {
+    "cat": "project",
+    "group": "all",
+    "entity": "삼성SDI",
+    "related": [
+     "SK온",
+     "LG에너지솔루션"
+    ],
+    "tags": [
+     "ESS",
+     "수주",
+     "RFQ"
+    ],
+    "grade": "A"
+   },
+   "status": "sameday"
+  },
+  {
+   "cid": 18,
+   "title": "삼성SDI, 3차 ESS 입찰전 '압승'···전체 물량 63% 수주",
+   "url": "https://www.newsway.co.kr/news/view?ud=2026112710334450961",
+   "src": "뉴스웨이",
+   "date": "2026-11-27",
+   "rel": 2,
+   "lead": "역대 최대 7.08GWh 규모···1·2차 합계 웃돌아 SK온 30% 수주···서산공장 추가 전환 없이 공급 예정 국내 에너지저장장치(ESS) 시장에서 삼성SDI의 선두 입지가 한층 강화됐다. 역대 최대 규모로 진행된 3차 중앙계약시장 입찰에서 전체 물량의 60% 이상을 확보하면서다. SK온도 30%대 물량을 가져가며 양강 구도를 형성했다. 가격 경쟁력뿐 아니라 배터리 안전성과 사업 수행 경험이 수주 성적에 영향을 미친 것으로 풀이된다. 27일 업계에 따르면 제3차 에너지저장장치(ESS) 중앙계약시장 입찰 결과 삼성SDI가 전체 1194MW 가운데 62.9%인 751MW를, SK온이 37.1%인 443MW를 각각 수주했다. 삼성SDI는 전남 영암과 전북 무주 등 육지 7곳과 제주 2곳 등 총 9개 사업지에 배터리를 공급한다. SK온은 전남 해남과 전북 소성 등 육지 5곳을 맡는다. 이번 입찰은 배터리 저장용량 기준 약 7.08GWh로 국내 ESS 중앙계약시장 가운데 역대 최대 규모다. 출력 기준으로도 1194MW로, 앞선 1·2차 입찰 물량을 합친 1128MW를 웃돈다. LG에너지솔루션이 기존 수주 물량의 안정적인 이행에 집중하기 위해 이번 입찰에 참여하지 않으면서 전체 물량은 삼성SDI와 SK온이 나눠 갖게 됐다. 삼성SDI가 전체 물량의 60% 이상을 확보한 데는 안전성과 기존 ESS 사업 경험이 영향을 미친 것으로 풀이된다. 2",
+   "pre": {
+    "cat": "project",
+    "group": "all",
+    "entity": "삼성SDI",
+    "related": [
+     "LG에너지솔루션",
+     "SK온"
+    ],
+    "tags": [
+     "ESS",
+     "수주",
+     "RFQ"
+    ],
+    "grade": "A"
+   },
+   "status": "published:2026-11-30-8"
+  },
+  {
+   "cid": 19,
+   "title": "역대 최대 ESS 입찰서 삼성SDI 63%·SK온 37%",
+   "url": "https://www.newscj.com/news/articleView.html?idxno=3452595",
+   "src": "천지일보",
+   "date": "2026-11-27",
+   "rel": 2,
+   "lead": "27일 업계에 따르면 기후에너지환경부가 전날 발표한 3차 ESS 중앙계약시장 입찰 평가 결과 삼성SDI는 총 입찰 물량 1194메가와트(㎿) 가운데 751㎿를 따냈다. 전체의 62.9%에 해당하는 규모다. 삼성SDI는 전남 영암과 전북 무주 등 육지 7곳, 제주 2곳을 포함한 총 14개 사업지 중 9곳에 배터리를 공급한다. SK온은 전남 해남과 전북 소성 등 육지 5곳에서 443㎿를 확보했다. 전체 물량의 37.1%다. 이번 수주 물량은 충남 서산공장의 추가 생산라인 전환 없이 기존 생산능력으로 대응할 수 있는 것으로 알려졌다. 이번 입찰은 국내 ESS 중앙계약시장 가운데 역대 최대 규모로 진행됐다. 배터리 저장용량 기준 약 7.08기가와트시(GWh)에 달해 1·2차 입찰 물량을 합친 규모보다도 컸다. LG에너지솔루션은 이번 입찰에 참여하지 않았다. 이미 확보한 공급 물량을 안정적으로 이행하는 데 집중하고 중장기 경쟁력을 강화하겠다는 방침에 따른 것이다. 업계에서는 2차 입찰부터 강화된 국내 산업·경제 기여도와 화재 안전성 등 비가격 평가 항목이 업체별 수주 결과에 영향을 미친 것으로 보고 있다. 지난해 진행된 1차 입찰에서는 삼성SDI가 전체 물량의 76%, LG에너지솔루션이 24%를 확보했다. 이후 2차 입찰에서는 국내 산업 기여도와 안전성을 강조한 SK온이 50%를 따냈다. 삼성SDI와 LG에너지솔루션은 각각 36%, 14%를 ",
+   "pre": {
+    "cat": "project",
+    "group": "all",
+    "entity": "삼성SDI",
+    "related": [
+     "SK온",
+     "LG에너지솔루션"
+    ],
+    "tags": [
+     "ESS",
+     "수주",
+     "RFQ"
+    ],
+    "grade": "A"
+   },
+   "status": "sameday"
+  },
+  {
+   "cid": 20,
+   "title": "삼성SDI, 역대 최대 3차 ESS 입찰 63% 수주…SK온 37% 확보",
+   "url": "https://www.news1.kr/industry/general-industry/6368135",
+   "src": "뉴스1",
+   "date": "2026-11-27",
+   "rel": 4,
+   "lead": "삼성SDI, 역대 최대 3차 ESS 입찰 63% 수주…SK온 37% 확보 뉴스1",
+   "pre": {
+    "cat": "project",
+    "group": "all",
+    "entity": "삼성SDI",
+    "related": [
+     "SK온"
+    ],
+    "tags": [
+     "ESS",
+     "수주",
+     "RFQ"
+    ],
+    "grade": "A"
+   },
+   "status": "sameday"
+  },
+  {
+   "cid": 21,
+   "title": "정부 ESS 3차 입찰, 삼성SDI 63% 확보…SK온 37%",
+   "url": "https://www.g-enews.com/article/Industry/2026/11/20261127101945203139bf6e4b2_1",
+   "src": "글로벌이코노믹",
+   "date": "2026-11-27",
+   "rel": 2,
+   "lead": "정부 ESS 3차 입찰, 삼성SDI 63% 확보…SK온 37%",
+   "pre": {
+    "cat": "project",
+    "group": "all",
+    "entity": "삼성SDI",
+    "related": [
+     "SK온"
+    ],
+    "tags": [
+     "ESS",
+     "RFQ"
+    ],
+    "grade": "A"
+   },
+   "status": "sameday"
+  },
+  {
+   "cid": 22,
+   "title": "‘2조원’ 역대 최대 ESS 입찰…삼성SDI 63%·SK온 37% 수주",
+   "url": "https://www.edaily.co.kr/News/Read?newsId=01872886645649984&mediaCodeNo=257",
+   "src": "이데일리",
+   "date": "2026-11-27",
+   "rel": 4,
+   "lead": "삼성전자 역대급 배당과 강달러…환율 상승 압력[외환브리핑] 美 물가 재상승에 짙어진 긴축 경계…한은 금통위 주목[외환브리핑] 삼전닉스 ELS의 비명…하이닉스 90만원 땐 680억 날릴 판 ‘증안펀드 기대’ 코스닥 700선 회복…코스피도 4% 급등 \"출판사 아무도 안 받아주더라\"…이진우, '책팔이' 노렸나 오답률 93% 수능 킬러 문항...중국인도·AI도 갈팡질팡 李 \"부동산, 위험한 폭탄 돌리기\"…폭락 땐 공공 매입 검토",
+   "pre": {
+    "cat": "project",
+    "group": "all",
+    "entity": "삼성SDI",
+    "related": [
+     "SK온"
+    ],
+    "tags": [
+     "ESS",
+     "수주",
+     "RFQ"
+    ],
+    "grade": "A"
+   },
+   "status": "unclassified"
+  },
+  {
+   "cid": 23,
+   "title": "역대 최대 3차 ESS 정부 입찰서 삼성SDI 63%·SK온 37% 수주",
+   "url": "https://www.yna.co.kr/view/AKR20261127043500003",
+   "src": "연합뉴스",
+   "date": "2026-11-27",
+   "rel": 4,
+   "lead": "(서울=연합뉴스) 임성호 기자 = 역대 최대 규모로 진행된 제3차 에너지저장장치(ESS) 중앙계약시장 입찰에서 삼성SDI가 60%대, SK온이 30%대의 물량을 각각 수주했다. 27일 업계에 따르면 기후에너지환경부가 전날 발표한 3차 ESS 중앙계약시장 입찰 평가 결과에서 삼성SDI가 전체 물량(1천194㎿) 중 62.9%인 751㎿를 따냈다. 삼성SDI는 전남 영암·전북 무주 등 육지 7곳과 제주 2곳 등 총 14개 사업지 중 9곳에 배터리를 공급하게 됐다. SK온은 전남 해남, 전북 소성 등 육지 5곳에 443MW(37.1%)의 물량을 공급할 예정이다. SK온은 이번 물량을 충남 서산공장의 추가 라인 전환 없이 현재 생산 역량으로 공급할 수 있는 것으로 알려졌다. 이번 3차 중앙계약시장은 국내 ESS 입찰 가운데 역대 최대 규모다. 배터리 저장용량으로 환산하면 약 7.08GWh(기가와트시)로, 앞선 1·2차 입찰 물량을 더한 규모보다 더 크다. 3차 입찰에는 국내 배터리 3사 중 가장 큰 생산능력을 보유한 LG에너지솔루션이 이미 확보한 물량의 안정적 이행에 집중해 중장기 경쟁력을 다지겠다며 불참을 선언했다. 업계에서는 2차 입찰부터 확대된 국내 산업·경제 기여도와 화재 안전성 등 비가격 평가가 이번 결과에도 영향을 미친 것으로 보고 있다. 지난해 1차 입찰에서는 삼성SDI가 전체 물량의 76%를, LG에너지솔루션이 24%를 차지했",
+   "pre": {
+    "cat": "project",
+    "group": "all",
+    "entity": "삼성SDI",
+    "related": [
+     "SK온",
+     "LG에너지솔루션"
+    ],
+    "tags": [
+     "ESS",
+     "수주",
+     "RFQ"
+    ],
+    "grade": "A"
+   },
+   "status": "sameday"
+  },
+  {
+   "cid": 24,
+   "title": "수주잔고 5000억원 돌파…현대무벡스, 수익성 개선 '속도'",
+   "url": "https://daily.hankooki.com/news/articleView.html?idxno=1428912",
+   "src": "데일리한국",
+   "date": "2026-11-25",
+   "rel": 2,
+   "lead": "현대무벡스가 연이은 대규모 물류 자동화 일감 확보에 힘입어 수주잔고 5000억원을 돌파했다. 고객사 신뢰를 쌓고, 수익성 개선에 집중해 미래 성장 기반을 강화한다는 계획이다. 25일 현대무벡스 분기 보고서에 따르면 회사의 올해 3분기 매출은 938억원, 영업이익은 43억원으로, 지난해 같은 기간보다 각각 9.3%, 35.9% 줄었다. 향후 실적은 수주잔고가 실제 매출로 전환되는 시점을 기준으로 개선 여부가 갈릴 전망이다. 수주잔고는 향후 매출로 전환될 수 있는 계약 잔액을 의미하는데, 프로젝트별 매출 인식 시점에 따라 분기 실적이 크게 변동될 수 있다. 전망은 밝다. 현대무벡스는 3분기 기준 수주잔고 5156억원을 달성했다. 물류 자동화가 4609억원, 승강장 안전문이 434억원, IT 서비스가 113억원을 차지했다. 상반기 수주잔고는 3818억원이었다. 주력 사업인 물류 자동화가 효자 노릇을 했다. 물류 자동화 사업은 기업의 물류 효율성 극대화를 목표로 컨설팅, 설비 및 기계 장비, 자동화 시스템 구축, 운영 및 유지보수 서비스를 포괄적으로 제공한다. 현대무벡스는 유통, 대형 CDC, 타이어, 2차전지, 식·음료, 석유화학, 공항터미널 등 다양한 산업으로 포트폴리오를 넓히며 업계 상위권 수준의 시장 지위를 확보하고 있다. 대형 수주도 이어지는 모습이다. 지난 9월에는 금호타이어 함평 신공장 스마트 물류 구축 사업을 수주했다. 금호타",
+   "pre": {
+    "cat": "competitor",
+    "group": "grade_B",
+    "entity": "현대무벡스",
+    "related": [],
+    "tags": [
+     "수주",
+     "실적"
+    ],
+    "grade": "A"
+   },
+   "status": "published:2026-11-30-9"
+  },
+  {
+   "cid": 25,
+   "title": "반도체 관세 리스크 재부상…삼성·SK 내년 셈법 '안갯속'",
+   "url": "https://www.yna.co.kr/view/AKR20261128000200003",
+   "src": "yna.co.kr",
+   "date": "2026-11-29",
+   "rel": 4,
+   "lead": "(서울=연합뉴스) 박초롱 기자 = 인공지능(AI) 확산에 힘입어 사상 최대 실적 행진을 이어가는 국내 반도체 업계의 내년 경영 환경에 불확실성이 커지고 있다. 미국이 자국 내 반도체 생산시설 확대를 압박하는 데 이어 호남 반도체 클러스터 조성 등 정부의 반도체 산업 육성 정책까지 문제 삼으면서 삼성전자와 SK하이닉스의 국내외 투자 셈법이 한층 복잡해졌다. 여기에 중국발 수요 둔화와 미국 빅테크의 AI 투자 속도 조절로 가파르게 치솟던 메모리 반도체 가격 상승세가 내년부터 꺾일 수 있다는 전망도 나온다. 반도체 기업들은 고객사 수요가 여전히 견고하다며 업황 고점론에 선을 긋고 있지만 통상 환경과 시장 상황의 변화 가능성을 두루 고려해야 하는 상황에 놓였다. ◇ 한국 증설까지 문제 삼은 美…메모리 전공정 공장 건설 압박 29일 업계에 따르면 미국 무역대표부(USTR)가 최근 공개한 무역법 301조 조사 보고서에서 국내 반도체 업계가 주목하는 대목은 한국 정부의 반도체 산업 육성 정책을 과잉 생산의 근거로 제시했다는 점이다. USTR은 한국 기업 두 곳(삼성전자·SK하이닉스)이 세계 D램과 낸드플래시 시장의 각각 70%, 51%를 점유하는 배경으로 한국 정부의 세제 혜택과 인프라 구축 등 대규모 지원을 지목했다. USTR은 800조원 규모의 기업 투자를 바탕으로 한 호남 반도체 클러스터 조성 계획까지 구체적으로 거론하면서 한·미 무역합의 ",
+   "pre": {
+    "cat": "tech_policy",
+    "group": "all",
+    "entity": "",
+    "related": [],
+    "tags": [
+     "투자",
+     "정책",
+     "실적"
+    ],
+    "grade": "A",
+    "market_group": "semi"
+   },
+   "status": "published:2026-11-30-10"
+  },
+  {
+   "cid": 26,
+   "title": "Sany unveils autonomous electric construction machinery",
+   "url": "https://www.electrive.com/2026/11/28/sany-unveils-autonomous-electric-construction-machinery/",
+   "src": "electrive.com",
+   "date": "2026-11-28",
+   "rel": 3,
+   "lead": "At bauma China 2026 in Shanghai, Chinese construction machinery manufacturer Sany is presenting several electric machines specifically developed for autonomous operation. The new products include a battery-electric mining truck in the 100-ton class with 800-volt technology and an electric roller with over 1,000 kWh of battery capacity. With the SKT165Ei, Sany claims to have developed the industry’s first autonomous battery-electric mining truck in the 100-tonne class without a driver’s cab. According to the manufacturer, omitting the cab increases the payload capacity by twelve per cent. The vehicle is based on an 800-volt architecture and supports DC fast charging at a rate of 2C. The charg",
+   "pre": {
+    "cat": "market",
+    "group": "battery",
+    "entity": "",
+    "related": [],
+    "tags": [],
+    "grade": "B"
+   },
+   "status": "published:2026-11-30-11"
+  },
+  {
+   "cid": 27,
+   "title": "[단독] “동서울변환소 증설 성난 민심 달래자”…감일지구 가구당 年10만원 더 받는다",
+   "url": "https://www.mk.co.kr/news/economy/12220664",
+   "src": "mk.co.kr",
+   "date": "2026-11-28",
+   "rel": 4,
+   "lead": "Google 검색에서 매일경제 기사를 더 자주 볼 수 있습니다. 동해안 발전소에서 생산한 전기를 용인 반도체 클러스터로 끌어오기 위해 정부가 경기 하남시 동서울변환소 증설을 추진하는 가운데, 인근 주민들에게 지급되는 지원금이 가구당 연평균 20만원에서 30만원으로 50% 늘어날 전망이다. 하남 감일지구 주민투표가 오는 12월 7일 예정된 가운데, 정부가 당근책을 제시하고 나선 것이다. 28일 관계부처에 따르면 정부와 한전은 동서울변환소 증설 사업에 국가기간 전력망 확충 특별법상 주민지원 특례를 적용할 예정이다. 이에 따라 기존 송·변전설비 주변지역의 보상 및 지원에 관한 법률(송주법)에 따라 가구당 연평균 20만원을 받던 주민들의 지원금이 30만원으로 늘어난다. 통상 송주법에 따른 지원금의 절반은 전기요금 보조에, 나머지 절반은 주민복지시설 확충 등 공동지원사업에 쓰인다. 하지만 이번엔 특례를 적용하는 건이어서, 증가분이 온전히 가구 전기요금 지원액으로 가게 될 전망이다. 이렇게 되면 하남 감일지구 주민은 연간 전기료 지원액이 10만원 가량 더 늘어나게 된다. 다만 변환소 외곽 경계로부터 800m 이내에 있는 감일지구 13개 단지만 법정 지원 대상이다. 나머지 6개 단지는 전력망 특별법을 적용하더라도 법정 지원금을 받지 못한다. 이밖에도 앞서 기후부는 전날 건물에 전자파 차폐 소재를 적용하고 준공 후에는 주민과 함께 전자파·소음을 점",
+   "pre": {
+    "cat": "market",
+    "group": "semi",
+    "entity": "",
+    "related": [],
+    "tags": [
+     "투자"
+    ],
+    "grade": "B"
+   },
+   "status": "published:2026-11-30-12"
+  },
+  {
+   "cid": 28,
+   "title": "\"2027년 양산\"⋯삼성SDI, '게임 체인저' 전고체 배터리 승부수",
+   "url": "https://www.inews24.com/view/drld/1830077",
+   "src": "bing.com",
+   "date": "2026-11-28",
+   "rel": 2,
+   "lead": "삼성SDI가 배터리 시장의 '게임 체인저'로 불리는 전고체 배터리에 대한 과감한 투자로 승부수를 걸었다. 2027년 양산을 목표로, 배터리 시장의 판도를 바꾼다는 포부다. 2일 삼성SDI에 따르면, 회사는 현재 SDI 연구소 전고체 배터리 파일럿 라인(S라인)에서 샘플을 생산해 다수 완성차 업체(OEM)와 협업을 추진하고 있다. 2023년 말부터 고객 요청에 따라 글로벌 OEM 5개 사에 전고체 배터리 샘플을 공급하고 성능 평가를 진행 중이다. 삼성SDI는 지난 2023년 말 전고체 배터리(ASB) 사업화 추진팀을 신설했고, 전고체 배터리 사업화에 속도를 내고 있다. 양산 시점은 오는 2027년으로 못 박았다. 계획대로라면, 삼성SDI는 세계에서 가장 빨리 전고체 배터리를 양산하는 업체가 될 전망이다. 전고체 배터리는 외부 충격에 상대적으로 취약한 액체 전해질 대신 고체 전해질을 사용하는 배터리다. 화재 안전성과 에너지 밀도를 대폭 높일 수 있어 '꿈의 배터리'라고도 불린다. 실제 양산에 성공하면 전기차의 가장 중요한 특성인 주행거리와 안전성을 획기적으로 향상시킬 수 있어 CATL, BYD 등 중국 업체가 주도권을 쥔 전기차 시장의 판도를 바꿀 수 있는 '게임 체인저'로 꼽힌다. 삼성SDI는 전고체 배터리에 고유의 무음극 기술을 적용해 에너지 밀도를 크게 높일 수 있다고 설명한다. 무음극은 '음극 활물질'이 없다는 의미로, 충전 중 ",
+   "pre": {
+    "cat": "customer",
+    "group": "sdi",
+    "entity": "삼성SDI",
+    "related": [
+     "CATL",
+     "BYD"
+    ],
+    "tags": [
+     "전고체",
+     "투자"
+    ],
+    "grade": "B"
+   },
+   "status": "published:2026-11-30-13"
+  },
+  {
+   "cid": 29,
+   "title": "Jula Logistics orders 20 more battery-electric trucks from Scania",
+   "url": "https://www.electrive.com/2026/11/27/jula-logistics-orders-20-more-battery-electric-trucks-from-scania/",
+   "src": "electrive.com",
+   "date": "2026-11-28",
+   "rel": 3,
+   "lead": "Swedish logistics company Jula Logistics and transport service provider EcoLink are expanding their electric truck fleet. Following an initial batch of 20 electric trucks from Scania, they have now ordered an additional 20 vehicles. With a battery capacity of 802 kWh, the new e-trucks are also set to be used in long-haul transport across Sweden. Jula Logistics has ordered a total of 40 battery-electric trucks, all scheduled for delivery in 2027. The vehicles feature Scania’s new battery solution, which positions additional battery packs behind the cab. Depending on the vehicle configuration and operating conditions, this technology enables a range of up to 720 km on a single charge, accordin",
+   "pre": {
+    "cat": "market",
+    "group": "battery",
+    "entity": "",
+    "related": [],
+    "tags": [
+     "수주"
+    ],
+    "grade": "B"
+   },
+   "status": "published:2026-11-30-14"
+  },
+  {
+   "cid": 30,
+   "title": "CATL introduces 100kWh ’30#’ swappable battery for passenger cars",
+   "url": "https://www.electrive.com/2026/11/27/catl-introduces-100kwh-30-swappable-battery-for-passenger-cars/",
+   "src": "electrive.com",
+   "date": "2026-11-27",
+   "rel": 3,
+   "lead": "CATL has introduced a new battery pack for its battery-swapping ecosystem in China. The \"30#\" battery block offers a capacity of 100 kWh and can be swapped in under a minute. Alternatively, the swappable battery can also be fast-charged at a conventional charging station. CATL has ambitions to become the dominant player in passenger car battery-swapping technology in China: the battery giant could become the largest operator of battery-swapping stations for passenger cars in the country next year. In the middle of this month, it announced plans to expand its network to 6,000 swapping stations for passenger cars by 2027. According to Chinese industry portals, this should be enough to surpass ",
+   "pre": {
+    "cat": "customer",
+    "group": "global",
+    "entity": "CATL",
+    "related": [],
+    "tags": [],
+    "grade": "B"
+   },
+   "status": "published:2026-11-30-15"
+  },
+  {
+   "cid": 31,
+   "title": "LG엔솔 2027년 2분기 BBU용 LFP 양산…오창 라인 활용",
+   "url": "https://news.jkn.co.kr/post/1127040",
+   "src": "bing.com",
+   "date": "2026-11-27",
+   "rel": 2,
+   "lead": "LG에너지솔루션과 삼성SDI가 2027년 2분기에 인공지능(AI) 데이터센터 배터리 백업 장치(BBU)용 리튬인산철(LFP) 배터리 양산을 시작한다. 25일 배터리 업계에 따르면 양사는 기존 원통형 배터리 생산 설비와 제조 기술을 활용해 BBU 배터리 공급망을 넓힐 계획이다. LG에너지솔루션은 충북 청주시 오창 에너지플랜트에서 2027년 2분기부터 BBU용 2170 원통형 LFP 배터리를 양산하기로 했다. 삼성SDI도 말레이시아 세렘반 2공장에서 2027년 6월 BBU용 LFP 배터리 셀 양산에 돌입한다는 목표를 세웠다. BBU는 정전이나 급격한 전력 변동이 일어났을 때 전력을 공급하기 위해 서버 랙 내부나 인근에 설치하는 백업 전원 장치다. AI 데이터센터 내 서버는 고성능 반도체의 연산 작업량에 따라 전력 소비량이 급격히 변동하는 특징을 보인다. 데이터센터의 서버 집적도가 높아지면서 개별 랙 단위에서 전력 변동에 즉각 대응할 수 있는 BBU 장치 수요 역시 늘어나는 추세다.",
+   "pre": {
+    "cat": "customer",
+    "group": "lgensol",
+    "entity": "LG에너지솔루션",
+    "related": [
+     "삼성SDI"
+    ],
+    "tags": [],
+    "grade": "B"
+   },
+   "status": "published:2026-11-30-16"
+  },
+  {
+   "cid": 32,
+   "title": "[SMM 플래시] 전고체 배터리, 로봇·저고도 응용 분야부터 양산 경쟁 돌입",
+   "url": "https://news.metal.com/ko/newscontent/MJVYSOYN72SZ7EWAL42EFIWB4SA76J4SGIHKDWI-smm-%ED%94%8C%EB%9E%98%EC%8B%9C-%EC%A0%84%EA%B3%A0%EC%B2%B4-%EB%B0%B0%ED%84%B0%EB%A6%AC-%EB%A1%9C%EB%B4%87%C2%B7%EC%A0%80%EA%B3%A0%EB%8F%84-%EC%9D%91%EC%9A%A9-%EB%B6%84%EC%95%BC%EB%B6%80%ED%84%B0-%EC%96%91%EC%82%B0-%EA%B2%BD%EC%9F%81-%EB%8F%8C%EC%9E%85",
+   "src": "bing.com",
+   "date": "2026-11-27",
+   "rel": 2,
+   "lead": "데이터 출처 설명: 공개 정보를 제외한 모든 데이터는 SMM이 공개 정보, 시장 커뮤니케이션 및 SMM 내부 데이터베이스 모델을 기반으로 가공한 것입니다. 본 자료는 참고용이며 의사결정 권고를 구성하지 않습니다.",
+   "pre": {
+    "cat": "customer",
+    "group": "global",
+    "entity": "EVE",
+    "related": [
+     "Gotion"
+    ],
+    "tags": [
+     "전고체"
+    ],
+    "grade": "B"
+   },
+   "status": "published:2026-11-30-17"
+  },
+  {
+   "cid": 33,
+   "title": "스즈키, 中 핵심광물 의존 탈피해 ‘희귀금속 없는 LFP 배터리’ 양산 승부수",
+   "url": "https://www.msn.com/ko-kr/news/other/%EC%8A%A4%EC%A6%88%ED%82%A4-%E4%B8%AD-%ED%95%B5%EC%8B%AC%EA%B4%91%EB%AC%BC-%EC%9D%98%EC%A1%B4-%ED%83%88%ED%94%BC%ED%95%B4-%ED%9D%AC%EA%B7%80%EA%B8%88%EC%86%8D-%EC%97%86%EB%8A%94-lfp-%EB%B0%B0%ED%84%B0%EB%A6%AC-%EC%96%91%EC%82%B0-%EC%8A%B9%EB%B6%80%EC%88%98/ar-AA2ijiCi",
+   "src": "bing.com",
+   "date": "2026-11-27",
+   "rel": 2,
+   "lead": "중국이 코발트·니켈·흑연 등 전기차 배터리 핵심 광물 공급망을 사실상 장악하고 수출통제를 강화하는 가운데, 일본 완성차 제조사 스즈키(Suzuki Motor)가 희귀금속을 사용하지 않는 리튬인산철(LFP) 배터리의 자국 내 대량 생산에 나선다.자사 경형 전기차(경차 EV)의 가격 경쟁력을 확보하는 동시에, 핵심 배터리 조달을 중국 기업에 의존해 온 기존 공 ...",
+   "pre": {
+    "cat": "market",
+    "group": "battery",
+    "entity": "",
+    "related": [],
+    "tags": [],
+    "grade": "B"
+   },
+   "status": "published:2026-11-30-18"
+  },
+  {
+   "cid": 34,
+   "title": "中은 국가가 뛰는데…韓 반도체 지원책, 현장에선 체감할까[C쇼크, 벼랑 끝 K산업｜반도체]⑦",
+   "url": "https://view.asiae.co.kr/article/2026112610514336816",
+   "src": "bing.com",
+   "date": "2026-11-27",
+   "rel": 4,
+   "lead": "국산 소재·부품·장비(소부장)가 공급망 진입에 어려움을 겪는 상황에서 반도체 생태계를 뒷받침할 정부 지원도 실행 단계에서 과제를 안고 있다. 반도체 공장 완공 시점은 최대 12년 앞당기겠다는 계획이지만, 정작 용인 산업단지에 전기를 공급할 변환소 증설은 주민 반대로 지연돼 왔다. 중국이 국가 주도의 투자와 정책 지원으로 추격하는 동안 한국은 지원 제도와 산업 현장의 요구 사이에 간극이 크다. 반도체특별법은 시행됐으나 업계가 요구한 연구개발(R&D) 인력의 근로시간 특례는 빠졌고, 국내생산세액공제는 후속 시행령에서 지원 범위를 정해야 한다. 지원 확대와 생산거점 조성 계획을 실제 경쟁력으로 연결할 실행 속도가 시험대에 올랐다. 한국 반도체 산업은 삼성전자와 SK하이닉스 등 민간 기업이 대규모 설비투자와 기술개발을 주도하는 구조로 성장했다. 정부도 R&D와 세제 지원, 산업단지 조성 등을 뒷받침했지만 특별법과 별도 특별회계를 통한 지원 기반을 마련한 것은 최근이다. 지난 1월 국회 본회의를 통과한 '반도체산업 경쟁력 강화 및 지원에 관한 특별법'은 8월11일부터 시행됐다. 5년 단위 기본계획 수립과 대통령 소속 특별위원회 설치, R&D·인력 양성, 소부장 및 공급망 내재화 지원 등이 골자다. 전력·용수·도로 등 기반시설 확충 근거와 산업통상부 내 반도체 혁신성장지원단, 특별회계도 마련했다. 그러나 산업계가 요구해 온 R&D 인력의 주 5",
+   "pre": {
+    "cat": "tech_policy",
+    "group": "all",
+    "entity": "",
+    "related": [],
+    "tags": [
+     "투자",
+     "정책"
+    ],
+    "grade": "B",
+    "market_group": "semi"
+   },
+   "status": "published:2026-11-30-19"
+  },
+  {
+   "cid": 35,
+   "title": "성장세 꺾인 피엔티, 동박·LFP 승부수 통할까",
+   "url": "https://www.msn.com/ko-kr/news/other/%EC%84%B1%EC%9E%A5%EC%84%B8-%EA%BA%BE%EC%9D%B8-%ED%94%BC%EC%97%94%ED%8B%B0-%EB%8F%99%EB%B0%95-lfp-%EC%8A%B9%EB%B6%80%EC%88%98-%ED%86%B5%ED%95%A0%EA%B9%8C/ar-AA2ij4Mt",
+   "src": "bing.com",
+   "date": "2026-11-27",
+   "rel": 2,
+   "lead": "실적 부진에 빠진 피엔티가 신사업으로 반등 기회를 모색하고 있다. 인공지능(AI) 시대 핵심 소재로 주목받는 동박은 물론 리튬인산철(LFP) 배터리 소재·셀 사업에도 무게를 실으며 재도약을 꾀하고 있는 것이다. 신사업이 본궤도에 오르기까진 시간이 필요해 대규모 투자로 인한 수익성 압박은 숙제로 남았다. 피엔티는 정밀 공정 기술을 기반으로 이차전지 장비사업에 ...",
+   "pre": {
+    "cat": "competitor",
+    "group": "grade_B",
+    "entity": "피엔티",
+    "related": [],
+    "tags": [
+     "투자",
+     "실적"
+    ],
+    "grade": "B"
+   },
+   "status": "published:2026-11-30-20"
+  },
+  {
+   "cid": 36,
+   "title": "Mercedes-Benz GLA test drive: compact SUV with 800-volt architecture and two-tonne towing capacity",
+   "url": "https://www.electrive.com/2026/11/26/mercedes-benz-gla-test-drive-compact-suv-with-800-volt-architecture-and-two-tonne-towing-capacity/",
+   "src": "electrive.com",
+   "date": "2026-11-27",
+   "rel": 3,
+   "lead": "The new Mercedes-Benz GLA 350 4MATIC electric sets technical benchmarks in the crowded compact electric SUV segment. With its 800-volt architecture, 85-kWh battery, and two-speed transmission, the all-wheel-drive model combines high efficiency with short charging stops. A large frunk, a two-ton towing capacity, and the new MB.OS operating system also enhance its everyday practicality. The new Mercedes-Benz GLA 350 4MATIC electric sets technical benchmarks in the crowded compact electric SUV segment. With its 800-volt architecture, 85-kWh battery, and two-speed transmission, the all-wheel-drive model combines high efficiency with short charging stops. A large frunk, a two-ton towing capacity,",
+   "pre": {
+    "cat": "market",
+    "group": "battery",
+    "entity": "",
+    "related": [],
+    "tags": [],
+    "grade": "B"
+   },
+   "status": "published:2026-11-30-21"
+  },
+  {
+   "cid": 37,
+   "title": "스즈키(7269 JP), 2029년 일본서 LFP 배터리 양산…중국 의존 줄인다",
+   "url": "https://www.msn.com/ko-kr/news/other/%EC%8A%A4%EC%A6%88%ED%82%A47269-jp-2029%EB%85%84-%EC%9D%BC%EB%B3%B8%EC%84%9C-lfp-%EB%B0%B0%ED%84%B0%EB%A6%AC-%EC%96%91%EC%82%B0-%EC%A4%91%EA%B5%AD-%EC%9D%98%EC%A1%B4-%EC%A4%84%EC%9D%B8%EB%8B%A4/ar-AA2ijTZ6",
+   "src": "bing.com",
+   "date": "2026-11-27",
+   "rel": 2,
+   "lead": "[알파경제 =(고베)우소연 특파원] 일본 스즈키가 2029년 10월부터 일본 내에서 리튬인산철(LFP) 배터리를 생산한다. 전기차뿐 아니라 주택·산업용으로도 공급할 계획으로, 자체 생산을 통해 중국 등 해외 조달에 따른 지정학적 위험을 줄인다는 구상이다. 차량용 LFP 배터리의 일본 내 양산은 처음이 될 전망이다.스즈키는 26일 투자기업인 배터리 개발업체 ...",
+   "pre": {
+    "cat": "market",
+    "group": "battery",
+    "entity": "",
+    "related": [],
+    "tags": [
+     "투자"
+    ],
+    "grade": "B"
+   },
+   "status": "published:2026-11-30-22"
+  },
+  {
+   "cid": 38,
+   "title": "UK energy price cap increase could add up to £9 to EV charging costs",
+   "url": "https://www.electrive.com/2026/11/26/uk-energy-price-cap-increase-could-add-up-to-9-to-ev-charging-costs/",
+   "src": "electrive.com",
+   "date": "2026-11-26",
+   "rel": 3,
+   "lead": "Charging an electric car at home could become noticeably more expensive in the UK from January, as a sharp rise in energy prices threatens to erode some of the cost advantages of running an EV. The impact will depend heavily on the driver's energy supplier and tariff, with households on standard variable deals facing the biggest immediate challenge. Ofgem’s latest price cap announcement sets the average electricity unit rate at 32.69p p/kWh for Q1 of 2027 – up from 26.32p under the current cap, an increase of 26 per cent for a typical household. The new rates take effect on 1 January and remain in place until the end of March. The cap governs standard variable tariffs, so customers on fixed-",
+   "pre": {
+    "cat": "tech_policy",
+    "group": "all",
+    "entity": "",
+    "related": [],
+    "tags": [
+     "정책"
+    ],
+    "grade": "B",
+    "market_group": "ev"
+   },
+   "status": "published:2026-11-30-23"
+  },
+  {
+   "cid": 39,
+   "title": "Verifying Gotion High-Tech with September 2026 Data | Strengthening LFP and Developing Semi-Solid-State and All-Solid-State Batteries",
+   "url": "https://note.com/bold_fennel7169/n/n6c126fe7853d?hl=en",
+   "src": "bing.com",
+   "date": "2026-11-26",
+   "rel": 2,
+   "lead": "Gotion High-Tech Latest September 2026 Survey | Strengthening LFP and Current Status of Solid-Liquid Hybrid and All-Solid-State Gotion High-Tech is a manufacturer that focuses primarily on LFP while also investing in next-generation batteries. It has particularly deep ties with the Volkswagen Group, and in September 2026, plans were announced to expand the scope of cooperation to cell and cathode material production in Europe. We aim to evaluate technologies still at the research stage separately from those actually manufactured and delivered. [Basic Data for September 2026] Ranked 5th in China / 4.87 GWh installed capacity / 5.61% domestic market share. LFP: 4.83 GWh, NCM/ternary: 0.03 GWh ",
+   "pre": {
+    "cat": "customer",
+    "group": "global",
+    "entity": "Gotion",
+    "related": [],
+    "tags": [
+     "전고체"
+    ],
+    "grade": "B"
+   },
+   "status": "published:2026-11-30-24"
+  },
+  {
+   "cid": 40,
+   "title": "\"한국 반도체 기업, 이익 변동성 줄이고 주주 환원 늘려야\"",
+   "url": "https://biz.chosun.com/stock/stock_general/2026/11/27/MQ3DAMBZHA3DKZRXGRQTQM3EGU/",
+   "src": "bing.com",
+   "date": "2026-11-26",
+   "rel": 4,
+   "lead": "\"수년 단위 HBM(고대역폭메모리) 공급 계약으로 매출을 안정시키고, 메모리 값이 올라도 공장 투자를 늘리기보다 주주에게 더 돌려줘야 한다. 한 고객에 쏠린 HBM 고객층도 넓혀야 한다.\" 영국 자산운용사 M&G인베스트먼트의 비카스 페르샤드(Pershad) 아시아 주식 포트폴리오 매니저는 최근 본지와 서면 인터뷰에서 '한국 반도체 기업의 주가 할인이 해소되려면 무엇이 바뀌어야 하느냐'는 질문에 이렇게 답했다. 금융정보업체 야후 파이낸스에 따르면 대만 최대 파운드리(반도체 위탁생산) 기업의 내년 예상 실적 기준 주가수익비율(PER)은 26일 기준 15.3배다. 한국 메모리 반도체 양대 기업은 최근 2배 수준까지 내려갔다. 반도체 업계에서 맡은 역할이 다르다는 점을 감안해도, 시장이 매기는 몸값이 7배가량 차이 나는 셈이다. 페르샤드는 주주 환원 확대도 중요하지만, 그것만으로는 해외 기업과의 몸값 격차를 줄이기에 부족할 수 있다고 했다. 메모리 가격이 떨어지더라도 이익이 유지되려면 계약, 규율, 고객이라는 세 가지 열쇠가 필요하다는 것이다. 수년 단위 계약으로 매출 진폭을 줄이고, 호황기엔 무리한 증설 대신 주주 환원을 늘리며, 고객층을 넓혀야 한다는 얘기다. 그가 말한 '한 고객'은 HBM 최대 고객으로 꼽히는 엔비디아를 가리키는 것으로 풀이된다. 투자자들이 보는 TSMC와 삼성전자·SK하이닉스 등 한국 대표 반도체 기업의 차이는 '이",
+   "pre": {
+    "cat": "market",
+    "group": "semi",
+    "entity": "",
+    "related": [],
+    "tags": [
+     "투자",
+     "수주",
+     "실적"
+    ],
+    "grade": "B"
+   },
+   "status": "published:2026-11-30-25"
+  },
+  {
+   "cid": 41,
+   "title": "中둥펑, 반고체배터리 시제품 혹한 테스트...영하 30°C서 72% 유지",
+   "url": "https://www.msn.com/ko-kr/news/other/%E4%B8%AD%EB%91%A5%ED%8E%91-%EB%B0%98%EA%B3%A0%EC%B2%B4%EB%B0%B0%ED%84%B0%EB%A6%AC-%EC%8B%9C%EC%A0%9C%ED%92%88-%ED%98%B9%ED%95%9C-%ED%85%8C%EC%8A%A4%ED%8A%B8%EC%98%81%ED%95%98-30-c%EC%84%9C-72-%EC%9C%A0%EC%A7%80/ar-AA2ifC6R",
+   "src": "bing.com",
+   "date": "2026-11-26",
+   "rel": 2,
+   "lead": "[더구루=길소연 기자] 중국 국영 자동차 제조사 둥펑자동차(东风汽车, Dongfeng Motor)가 개발한 차세대 배터리가 섭씨 영하 30°C의 극한 환경에서도 에너지 용량을 72% 이상 유지하며 1회 충전 시 1000km 이상 주행이 가능한 성능을 입증했다. 다만 기술 분류상 100% 고체 전해질만 사용하는 순수 전고체가 아닌 액체 전해질이 일부 포함된 ...",
+   "pre": {
+    "cat": "tech_policy",
+    "group": "all",
+    "entity": "",
+    "related": [],
+    "tags": [
+     "전고체"
+    ],
+    "grade": "B",
+    "market_group": "battery"
+   },
+   "status": "published:2026-11-30-26"
+  },
+  {
+   "cid": 42,
+   "title": "美 전력 시장 흔드는 '장주기 ESS' 열풍… K-배터리, 인사·사업축 'ESS'로",
+   "url": "https://www.msn.com/ko-kr/news/other/%E7%BE%8E-%EC%A0%84%EB%A0%A5-%EC%8B%9C%EC%9E%A5-%ED%9D%94%EB%93%9C%EB%8A%94-%EC%9E%A5%EC%A3%BC%EA%B8%B0-ess-%EC%97%B4%ED%92%8D-k-%EB%B0%B0%ED%84%B0%EB%A6%AC-%EC%9D%B8%EC%82%AC-%EC%82%AC%EC%97%85%EC%B6%95-ess%EB%A1%9C/ar-AA2iftZz",
+   "src": "bing.com",
+   "date": "2026-11-26",
+   "rel": 2,
+   "lead": "재생에너지 발전량이 늘어나고 전력 수요가 증가하면서 미국 에너지저장장치(ESS) 개발사들이 4시간 이상 전력을 공급할 수 있는 장주기 ESS용 배터리 시스템 구축을 확대하고 있다. 이 같은 흐름에 따라 국내 배터리 업계 역시 ...",
+   "pre": {
+    "cat": "market",
+    "group": "battery",
+    "entity": "",
+    "related": [],
+    "tags": [
+     "ESS"
+    ],
+    "grade": "B"
+   },
+   "status": "capped"
+  },
+  {
+   "cid": 43,
+   "title": "장기 계약·설비투자 규율·고객 다변화… 한국 반도체 저평가 풀 세 가지 열쇠",
+   "url": "https://www.msn.com/ko-kr/money/%EC%9D%BC%EB%B0%98/%EC%9E%A5%EA%B8%B0-%EA%B3%84%EC%95%BD-%EC%84%A4%EB%B9%84%ED%88%AC%EC%9E%90-%EA%B7%9C%EC%9C%A8-%EA%B3%A0%EA%B0%9D-%EB%8B%A4%EB%B3%80%ED%99%94-%ED%95%9C%EA%B5%AD-%EB%B0%98%EB%8F%84%EC%B2%B4-%EC%A0%80%ED%8F%89%EA%B0%80-%ED%92%80-%EC%84%B8-%EA%B0%80%EC%A7%80-%EC%97%B4%EC%87%A0/ar-AA2ifjZh",
+   "src": "bing.com",
+   "date": "2026-11-26",
+   "rel": 2,
+   "lead": "“주주 환원 확대도 중요하지만, 그것만으로는 (한국 반도체 기업의) 밸류에이션 격차를 좁히기에 충분하지 않을 수 있다. 메모리 가격이 떨어지더라도 한국 기업들의 이익이 유지돼야 ‘주가 할인’이 해결될 것이다.” 영국계 자산운용사 M&G인베스트먼트의 비카스 페르샤드(Pershad) 아시아 주식 포트폴리오 매니저는 지난달 ...",
+   "pre": {
+    "cat": "market",
+    "group": "semi",
+    "entity": "",
+    "related": [],
+    "tags": [
+     "투자"
+    ],
+    "grade": "B"
+   },
+   "status": "published:2026-11-30-27"
+  },
+  {
+   "cid": 44,
+   "title": "Italy’s second MACSE auction clears 12% lower than first; Enel, BW ESS/A2A and Field among winners",
+   "url": "https://www.energy-storage.news/italys-second-macse-auction-clears-12-lower-than-first-enel-bw-ess-a2a-and-field-among-winners/",
+   "src": "energy-storage.news",
+   "date": "2026-11-25",
+   "rel": 3,
+   "lead": "Italy TSO Terna has concluded its second MACSE auction, procuring 16GWh of long-term BESS capacity at a lower clearing price than 2025’s auction.",
+   "pre": {
+    "cat": "market",
+    "group": "battery",
+    "entity": "",
+    "related": [],
+    "tags": [
+     "ESS"
+    ],
+    "grade": "B"
+   },
+   "status": "capped"
+  },
+  {
+   "cid": 45,
+   "title": "프랑스 탄소규제로 중국 전기차 잡았다… 한국은 여전히 보조금 퍼주기",
+   "url": "https://www.msn.com/ko-kr/autos/%EC%A0%84%EA%B8%B0%EC%B0%A8/%E4%B8%AD-%EC%A0%84%EA%B8%B0%EC%B0%A8-%EA%B3%B5%EC%84%B8%EC%97%90-%ED%94%84%EB%9E%91%EC%8A%A4-%ED%83%84%EC%86%8C%EA%B9%8C%EC%A7%80-%EB%94%B0%EC%A1%8C%EB%8B%A4-%ED%95%9C%EA%B5%AD%EC%9D%80-%EC%97%AC%EC%A0%84%ED%9E%88-%EB%B3%B4%EC%A1%B0%EA%B8%88-%ED%8D%BC%EC%A3%BC%EA%B8%B0/ar-AA2ibZ05",
+   "src": "bing.com",
+   "date": "2026-11-25",
+   "rel": 2,
+   "lead": "중국산 전기차가 국내 전기차 시장의 40% 이상을 차지하면서 국내 전기차 지원정책도 달라져야 하는 것 아니냐는 지적이 나온다. 중국산 테슬라에 이어 중국 토종 브랜드까지 공세를 확대하는 가운데, 수출 의존도가 높은 한국은 ...",
+   "pre": {
+    "cat": "tech_policy",
+    "group": "all",
+    "entity": "",
+    "related": [],
+    "tags": [
+     "정책"
+    ],
+    "grade": "B",
+    "market_group": "ev"
+   },
+   "status": "published:2026-11-30-28"
+  },
+  {
+   "cid": 46,
+   "title": "\"Tax credits are a given, but 'subsidy regulations' should be learned from France\"… What is needed to revive the Korean auto industry",
+   "url": "https://www.mt.co.kr/index.php/en/industry/2026/11/25/2026112516474918011",
+   "src": "bing.com",
+   "date": "2026-11-25",
+   "rel": 4,
+   "lead": "Tax credits are a given, but Korea should learn from France on subsidy rules to revive its auto industry The Korean auto industry is facing an unprecedented crisis next year, prompting growing calls from industry players for stronger government policy support. They say the government should introduce a domestic production tax credit that provides tax breaks in proportion to the number of electric vehicles produced in Korea, while considering various regulations to curb the unchecked spread of Chinese-made EVs. An analysis suggests that major markets where Chinese EV penetration has been limited have all implemented strong government restrictions. France is a case in point. According to globa",
+   "pre": {
+    "cat": "tech_policy",
+    "group": "all",
+    "entity": "",
+    "related": [],
+    "tags": [
+     "정책"
+    ],
+    "grade": "B",
+    "market_group": "ev"
+   },
+   "status": "published:2026-11-30-29"
+  },
+  {
+   "cid": 47,
+   "title": "프랑스에선 中전기차 점유율 반토막, 왜",
+   "url": "https://www.mk.co.kr/news/business/12218397",
+   "src": "bing.com",
+   "date": "2026-11-25",
+   "rel": 4,
+   "lead": "Google 검색에서 매일경제 기사를 더 자주 볼 수 있습니다. 현대차가 경쟁하는 프랑스 전기차 시장은 보너스에콜로지크 개편 뒤 중국산 비중이 13.4%까지 낮아졌습니다. 프랑스는 생산·운송 단계의 탄소배출량을 보조금 요건에 추가했고, EU는 중국산 전기차에 최대 45.3% 관세를 부과했습니다. 중국산과의 경쟁 구도는 바뀌지만 한국 생산 차량에도 운송 기준이 적용돼 판매 환경은 양면적으로 평가됩니다. 프랑스 시장에서 중국산 전기차 신차 점유율이 13.4% 로 하락하며 경쟁 구도가 재편되고 있습니다. 기아는 승용 전기차를 생산 및 판매하며 프랑스의 탄소배출 기준 강화와 수입 제한 조치의 영향을 받습니다. 업계에서는 규제 환경 변화가 가져올 글로벌 완성차 시장의 흐름을 지켜보고 있습니다. 중국의 전기차가 전 세계 시장에 확산되자 각국이 대응 방안을 마련하고 있으며, 특히 프랑스가 대표적인 사례로 부각되고 있다. 프랑스는 전기차 보조금 제도를 개편하고 중국산 전기차에 대한 높은 관세를 부과함으로써 시장 점유율을 줄이는 노력을 기울이고 있다. 반면, 한국의 수소전기차 예산은 감소하는 추세를 보이고 있어 우려의 목소리가 커지고 있다. 요즘 도로 위에서 중국산 전기차나 가성비가 뛰어난 차량들을 쉽게 찾아볼 수 있어요. 🚗 친환경 차량을 구매하려는 개인 소비자 입장에서는 선택의 폭이 넓어지고 초기 구입 비용을 아낄 수 있는 기회가 생기기도 해요.",
+   "pre": {
+    "cat": "tech_policy",
+    "group": "all",
+    "entity": "",
+    "related": [],
+    "tags": [
+     "정책"
+    ],
+    "grade": "B",
+    "market_group": "ev"
+   },
+   "status": "capped"
+  },
+  {
+   "cid": 48,
+   "title": "중국산 전기차 점유율 낮춘 프랑스…한국은?",
+   "url": "https://www.mediapen.com/news/view/1140018",
+   "src": "bing.com",
+   "date": "2026-11-25",
+   "rel": 2,
+   "lead": "글로벌 주요 자동차 생산국들이 중국산 전기차의 시장 침투에 대응해 자국 산업 보호 정책을 강화하고 있다. 프랑스가 전기차 구매보조금 개편과 관세 정책을 통해 중국산 전기차의 시장 점유율을 크게 낮춘 가운데 국내에서도 자동차 산업의 생산 기반과 부품 생태계를 보호하기 위한 정책적 지원이 필요하다는 목소리가 나온다. 25일 글로벌 시장조사기관 벤치마크미네랄인텔리전스(BMI)에 따르면 프랑스 전기차 신차 시장에서 중국산 전기차가 차지하는 비중은 2023년 31.4%에서 2024년 16.4%, 2025년 13.4%로 2년 새 18.0%포인트 하락했다. 같은 기간 프랑스의 전기차 신차 판매량은 29만8522대에서 32만7234대로 9.6% 증가했다. 전체 전기차 시장이 성장하는 상황에서도 중국산 전기차의 입지는 오히려 좁아진 것이다. 이 같은 변화의 배경으로는 프랑스 정부의 전기차 구매보조금 지급 기준 개편과 유럽연합(EU)의 중국산 전기차에 대한 상계관세 부과가 꼽힌다. 프랑스 정부는 지난 2023년 12월 전기차 구매보조금 제도인 '보너스 에콜로지크'의 지급 요건을 강화했다. 차량 가격과 중량 등 기존 평가 요소에 더해 차량 생산 및 운송 과정에서 발생하는 탄소배출량을 새로운 기준으로 추가했다. ▲ 더 기아 PV7 카고·패신저./사진=기아 제공 이는 생산 과정에서 친환경 에너지 활용도가 상대적으로 낮고 유럽까지 장거리 해상운송을 거쳐야 하",
+   "pre": {
+    "cat": "tech_policy",
+    "group": "all",
+    "entity": "",
+    "related": [],
+    "tags": [
+     "정책"
+    ],
+    "grade": "B",
+    "market_group": "ev"
+   },
+   "status": "capped"
+  },
+  {
+   "cid": 49,
+   "title": "삼성SDI 울산공장, 녹색경영 대상…차세대 배터리 거점 도약",
+   "url": "https://www.fntimes.com/html/view.php?ud=2026112510201024707492587736_18",
+   "src": "bing.com",
+   "date": "2026-11-25",
+   "rel": 2,
+   "lead": "삼성SDI 울산공장, 녹색경영 대상…차세대 배터리 거점 도약",
+   "pre": {
+    "cat": "customer",
+    "group": "sdi",
+    "entity": "삼성SDI",
+    "related": [],
+    "tags": [
+     "투자"
+    ],
+    "grade": "B"
+   },
+   "status": "published:2026-11-30-30"
+  },
+  {
+   "cid": 50,
+   "title": "중국산 전기차 점유율 프랑스 31.4%서 13.4%로",
+   "url": "https://news.jkn.co.kr/post/1121032",
+   "src": "bing.com",
+   "date": "2026-11-25",
+   "rel": 2,
+   "lead": "프랑스에서 중국산 전기차의 신차 판매 점유율이 2023년 31.4%에서 올해 13.4%로 떨어졌다. 전기차 시장 자체는 커졌지만, 프랑스의 탄소배출량 연계 보조금과 유럽연합의 중국산 전기차 관세가 잇따라 영향을 준 것으로 분석된다. 프랑스에서 판매된 전기차 신차는 2023년 29만8천522대에서 2025년 32만7천234대로 9.6% 늘었다. 시장이 확대되는 동안 중국산 전기차 점유율은 2년 사이 18.0%포인트 하락해 절반 이하 수준이 됐다. 독일과 스페인에서는 같은 기간 흐름이 달랐다. 독일의 중국산 전기차 점유율은 18.0%에서 15.8%로 소폭 감소했고, 스페인은 29.6%에서 35.9%로 오히려 상승했다. 세 나라 모두 유럽연합의 관세 조치를 적용받지만, 프랑스는 중국산 차량에 불리한 별도의 보조금 기준을 함께 운용한 점이 차이로 꼽힌다. 프랑스 정부는 2023년 12월 전기차 구매보조금 제도를 손질하면서 차량 가격과 중량에 더해 생산·운송 과정에서 발생하는 탄소배출량을 평가하기 시작했다. 차량이 판매되기 전 단계에서 배출한 탄소까지 환경점수에 반영하는 방식이다. 중국에서 생산한 전기차는 중국 내 생산 과정의 에너지 사용과 프랑스까지 선박으로 운송되는 과정이 함께 계산된다. 이에 따라 중국산 차량 일부는 프랑스 보조금 대상에서 제외됐다. 중국에서 생산되는 테슬라 모델3도 새 기준에 따라 보조금을 받지 못하는 차종에 포함됐다.",
+   "pre": {
+    "cat": "tech_policy",
+    "group": "all",
+    "entity": "",
+    "related": [],
+    "tags": [
+     "정책"
+    ],
+    "grade": "B",
+    "market_group": "ev"
+   },
+   "status": "capped"
+  },
+  {
+   "cid": 51,
+   "title": "보조금 문턱 높인 프랑스서 중국 전기차 점유율 '뚝'",
+   "url": "https://www.sidae.com/article/2026112510201283206",
+   "src": "bing.com",
+   "date": "2026-11-25",
+   "rel": 2,
+   "lead": "생산·배송 탄소배출도 보조금 기준 중국산 전기차에 최대 45.3% 관세 국내 차 산업 고강도 정책 지원 절실 <보도자료 및 기사 제보 ( [email protected] )>",
+   "pre": {
+    "cat": "tech_policy",
+    "group": "all",
+    "entity": "",
+    "related": [],
+    "tags": [
+     "정책"
+    ],
+    "grade": "B",
+    "market_group": "ev"
+   },
+   "status": "capped"
+  },
+  {
+   "cid": 52,
+   "title": "삼성SDI, ESS 설계인력 보강…북미 수주 확대에 경쟁력 강화",
+   "url": "https://www.msn.com/ko-kr/%EA%B8%B0%EC%88%A0/%EA%B8%B0%EC%88%A0-%ED%9A%8C%EC%82%AC/%EC%82%BC%EC%84%B1sdi-ess-%EC%84%A4%EA%B3%84%EC%9D%B8%EB%A0%A5-%EB%B3%B4%EA%B0%95-%EB%B6%81%EB%AF%B8-%EC%88%98%EC%A3%BC-%ED%99%95%EB%8C%80%EC%97%90-%EA%B2%BD%EC%9F%81%EB%A0%A5-%EA%B0%95%ED%99%94/ar-AA2ibu1q",
+   "src": "bing.com",
+   "date": "2026-11-25",
+   "rel": 2,
+   "lead": "[이데일리 송재민 기자] 삼성SDI가 에너지저장장치(ESS) 사업 확대에 맞춰 전문 설계인력 보강에 나섰다. 북미 시장을 중심으로 대규모 ESS 수주가 이어지는 가운데 냉각공조부터 배관, 전장·배전까지 시스템 전반의 기술 경쟁력을 강화하려는 움직임이다. 전기차 배터리 수요 둔화 속 ESS를 새로운 성장동력으로 키우면서 관련 인력 확보에도 속도를 내고 있다.",
+   "pre": {
+    "cat": "customer",
+    "group": "sdi",
+    "entity": "삼성SDI",
+    "related": [],
+    "tags": [
+     "ESS",
+     "수주"
+    ],
+    "grade": "B"
+   },
+   "status": "published:2026-11-30-31"
+  },
+  {
+   "cid": 53,
+   "title": "보스턴다이내믹스, 통합형 이동식 로봇 팔 특허 획득…믈류작업 효율↑",
+   "url": "https://www.msn.com/ko-kr/news/other/%EB%B3%B4%EC%8A%A4%ED%84%B4%EB%8B%A4%EC%9D%B4%EB%82%B4%EB%AF%B9%EC%8A%A4-%ED%86%B5%ED%95%A9%ED%98%95-%EC%9D%B4%EB%8F%99%EC%8B%9D-%EB%A1%9C%EB%B4%87-%ED%8C%94-%ED%8A%B9%ED%97%88-%ED%9A%8D%EB%93%9D-%EB%AF%88%EB%A5%98%EC%9E%91%EC%97%85-%ED%9A%A8%EC%9C%A8/ar-AA2i9QnZ",
+   "src": "bing.com",
+   "date": "2026-11-25",
+   "rel": 2,
+   "lead": "[더구루=길소연 기자] 현대자동차그룹 미국 로보틱스 자회사 보스턴 다이내믹스가 중국에서 통합형 이동 로봇 팔(Integrated Mobile Manipulator Robot)이 운반하는 물체의 동적 질량 특성을 실시간으로 추정하고 제어 정확도를 높이는 특허를 획득했다. 특허 기술로 물류 자동화 경쟁력을 강화하고, 물류 로봇 시장이 급성장하고 모방 우려가 큰 ...",
+   "pre": {
+    "cat": "tech_policy",
+    "group": "all",
+    "entity": "",
+    "related": [],
+    "tags": [
+     "특허"
+    ],
+    "grade": "B",
+    "market_group": null
+   },
+   "status": "capped"
+  },
+  {
+   "cid": 54,
+   "title": "삼성SDI 전고체·우주항공 배터리로 새 수익원 확보하나, 최주선 임기 후반 ESS 경쟁 격화 속 미래 기술 사업화 박차",
+   "url": "https://www.msn.com/ko-kr/money/%EC%9D%BC%EB%B0%98/%EC%82%BC%EC%84%B1sdi-%EC%A0%84%EA%B3%A0%EC%B2%B4-%EC%9A%B0%EC%A3%BC%ED%95%AD%EA%B3%B5-%EB%B0%B0%ED%84%B0%EB%A6%AC%EB%A1%9C-%EC%83%88-%EC%88%98%EC%9D%B5%EC%9B%90-%ED%99%95%EB%B3%B4%ED%95%98%EB%82%98-%EC%B5%9C%EC%A3%BC%EC%84%A0-%EC%9E%84%EA%B8%B0-%ED%9B%84%EB%B0%98-ess-%EA%B2%BD%EC%9F%81-%EA%B2%A9%ED%99%94-%EC%86%8D-%EB%AF%B8%EB%9E%98-%EA%B8%B0%EC%88%A0-%EC%82%AC%EC%97%85%ED%99%94-%EB%B0%95%EC%B0%A8/ar-AA2ib0Lx",
+   "src": "bing.com",
+   "date": "2026-11-25",
+   "rel": 2,
+   "lead": "최주선 삼성SDI 대표이사 사장이 첫 임기의 마지막 해인 내년에는 실적 회복세를 이어가는 동시에 차별화된 기술력을 앞세워 새로운 배터리 시장을 개척하는 데 힘을 쏟을 것으로 보인다. 최 사장은 취임 이후 2년 동안 사업구조 개선을 통해 실적 반등을 이끌어냈지만 전기자동차 수요 부진이 지속되는 가운데 에너지저장장치(ESS)용 배터리 시장에서도 경쟁이 한층 치 ...",
+   "pre": {
+    "cat": "customer",
+    "group": "sdi",
+    "entity": "삼성SDI",
+    "related": [],
+    "tags": [
+     "ESS",
+     "전고체",
+     "실적"
+    ],
+    "grade": "B"
+   },
+   "status": "capped"
+  },
+  {
+   "cid": 55,
+   "title": "CNT 소재 포트폴리오 넓힌 이케이씨, 단일벽 탄소나노튜브 국내 공급",
+   "url": "https://www.batterynews.co.kr/news/articleView.html?idxno=838",
+   "src": "batterynews.co.kr",
+   "date": "2026-11-24",
+   "rel": 3,
+   "lead": "첨단산업의 고기능성 소재 수요가 확대되면서 탄소나노튜브(CNT)가 차세대 기능성 소재로 주목받고 있다. 특히 우수한 전기적 특성과 다양한 소재에 적용할 수 있는 활용성을 바탕으로 배터리뿐 아니라 전자·반도체, 자동차, 산업용 부품 등으로 적용 분야가 넓어지는 추세다. 이러한 시장 흐름 속에서 이케이씨(EKC)가 산업용 단일벽 탄소나노튜브(SWCNT) ‘GT-1002’를 국내에 공급하며 첨단소재 사업 확대에 나섰다. 이번에 공급되는 GT-1002는 중국 Shanghai Dazhan Nanotechnology가 2026년 10월 양산을 시작한 일반 산업용 단일벽 탄소나노튜브다. 이케이씨는 해당 제조사의 한국 독점 총판으로서 국내 판매와 기술 상담을 담당한다. 이번 제품 공급은 기존 배터리 음극재용 SWCNT ‘GT-1001’에 이어 일반 산업용 제품군까지 확보했다는 점에서 의미가 있다. Shanghai Dazhan Nanotechnology는 2024년 10월 GT-1001 양산을 시작했으며, 현재 연간 40톤의 생산능력을 보유하고 있다. 이번 GT-1002 양산을 통해 배터리용과 일반 산업용으로 SWCNT 제품군을 확대했다. GT-1002의 주요 특징은 전도성과 색상을 함께 고려해야 하는 산업 분야에 적용할 수 있다는 점이다. 도료와 코팅, 바닥재, 장갑, 타이어, 복합재, 컴파운딩 등 다양한 소재 분야를 대상으로 하며, 정전기 방지와",
+   "pre": {
+    "cat": "market",
+    "group": "battery",
+    "entity": "",
+    "related": [],
+    "tags": [],
+    "grade": "B"
+   },
+   "status": "capped"
+  },
+  {
+   "cid": 56,
+   "title": "Chinese listed energy storage firms Chint Power, EVE Energy announce UPS, LFP capacity additions",
+   "url": "https://www.energy-storage.news/chinese-listed-energy-storage-firms-chint-power-eve-energy-announce-ups-lfp-capacity-additions/",
+   "src": "energy-storage.news",
+   "date": "2026-11-24",
+   "rel": 3,
+   "lead": "Chint Power and EVE Energy have unveiled revised capacity investment plans, pursuing a UPS production facility and pivoting ternary battery production to LFP.",
+   "pre": {
+    "cat": "customer",
+    "group": "global",
+    "entity": "EVE",
+    "related": [],
+    "tags": [
+     "ESS",
+     "투자"
+    ],
+    "grade": "B"
+   },
+   "status": "published:2026-11-30-32"
+  },
+  {
+   "cid": 57,
+   "title": "[예산돋보기] 2조원대 전기차 보조금 공방…野 \"43만대 목표 근거 있나\"",
+   "url": "https://www.msn.com/ko-kr/news/other/%EC%98%88%EC%82%B0%EB%8F%8B%EB%B3%B4%EA%B8%B0-2%EC%A1%B0%EC%9B%90%EB%8C%80-%EC%A0%84%EA%B8%B0%EC%B0%A8-%EB%B3%B4%EC%A1%B0%EA%B8%88-%EA%B3%B5%EB%B0%A9-%E9%87%8E-43%EB%A7%8C%EB%8C%80-%EB%AA%A9%ED%91%9C-%EA%B7%BC%EA%B1%B0-%EC%9E%88%EB%82%98/ar-AA2i4E4e",
+   "src": "bing.com",
+   "date": "2026-11-24",
+   "rel": 2,
+   "lead": "정부가 내년도 전기차 보조금 예산을 역대 최대인 2조원대로 늘린 가운데, 국회에서 보급 목표의 실현 가능성을 둘러싼 공방이 벌어졌다. 정부·여당은 전기차 산업 생태계 유지를 위해 원안 통과가 필요하다고 주장한 반면, 야당은 반복된 불용과 지방비 매칭 부담을 들어 보급 목표부터 재검증해야 한다고 맞섰다. 23일 국회 예산결산특별위원회 예산안조정소위원회에 따르 ...",
+   "pre": {
+    "cat": "tech_policy",
+    "group": "all",
+    "entity": "",
+    "related": [],
+    "tags": [
+     "정책"
+    ],
+    "grade": "B",
+    "market_group": "ev"
+   },
+   "status": "capped"
+  },
+  {
+   "cid": 58,
+   "title": "워트, 삼성·하이닉스 설비투자 수혜에 대만 고객사 확보까지…\"반도체 호황 속 숨은 강자\"",
+   "url": "https://www.msn.com/ko-kr/money/%EA%B8%B0%EC%88%A0/%EC%9B%8C%ED%8A%B8-%EC%82%BC%EC%84%B1-%ED%95%98%EC%9D%B4%EB%8B%89%EC%8A%A4-%EC%84%A4%EB%B9%84%ED%88%AC%EC%9E%90-%EC%88%98%ED%98%9C%EC%97%90-%EB%8C%80%EB%A7%8C-%EA%B3%A0%EA%B0%9D%EC%82%AC-%ED%99%95%EB%B3%B4%EA%B9%8C%EC%A7%80-%EB%B0%98%EB%8F%84%EC%B2%B4-%ED%98%B8%ED%99%A9-%EC%86%8D-%EC%88%A8%EC%9D%80-%EA%B0%95%EC%9E%90/ar-AA2i4Gcc",
+   "src": "bing.com",
+   "date": "2026-11-24",
+   "rel": 2,
+   "lead": "HBM·EUV에 하이브리드 본더까지 정조준…차세대 반도체 시장 선점 '시동'[프라임경제] 독립리서치 아리스(ARIS)는 24일 워트(396470)에 대해 삼성전자와 SK하이닉스 설비투자의 직접적인 수혜를 받고 ...",
+   "pre": {
+    "cat": "market",
+    "group": "semi",
+    "entity": "",
+    "related": [],
+    "tags": [
+     "투자"
+    ],
+    "grade": "B"
+   },
+   "status": "published:2026-11-30-33"
+  },
+  {
+   "cid": 59,
+   "title": "[배터리 체력 점검①] LG엔솔, 투자비 46% 줄였지만…현금창출력 부진",
+   "url": "https://theviewers.co.kr/View.aspx?No=4328386",
+   "src": "뷰어스",
+   "date": "2026-11-30",
+   "rel": 2,
+   "lead": "영업현금흐름 6290억원 순유출…투자 축소로 현금 부족폭은 감소 혼다 공장 자산 매각으로 유동성 확보…순차입금 21조원 부담 LG에너지솔루션이 설비투자를 대폭 줄이며 현금 지출을 축소하고 있다. 올해 1~9월 유형자산 취득액은 전년 동기보다 46% 감소했다. 다만 영업활동현금흐름은 적자로 돌아서면서 자체 현금창출력은 여전히 회복되지 못하고 있다. 25일 LG에너지솔루션의 3분기 분기보고서에 따르면 올해 1~9월 연결 기준 영업활동현금흐름은 마이너스 6290억원을 기록했다. 지난해 같은 기간 2조6793억원이 유입된 것과 비교하면 약 3조3083억원 감소했다. 3분기 실적과 현금흐름의 차이도 컸다. LG에너지솔루션은 3분기 매출 9조6434억원, 영업이익 7560억원을 기록했다. 영업이익은 전년 동기보다 25.7% 증가했지만, 같은 기간 영업활동현금흐름은 3380억원 순유출을 기록했다. 지난해 3분기에는 1조2670억원이 유입됐다. ■ 영업익 7560억원에도 현금흐름 악화…운전자본 부담 실적 개선에는 북미 생산 세액공제와 일회성 보상금이 영향을 미쳤다. 3분기 영업이익 7560억원 가운데 미국 첨단제조생산세액공제(AMPC)는 4169억원이다. 이를 제외한 영업이익은 3391억원으로, 고객사로부터 받은 일회성 물량 보상금도 포함돼 있다. 회사는 폴란드 공장의 가동률 개선과 원통형 배터리 판매 확대, 북미 ESS 신규 생산시설의 생산성 향",
+   "pre": {
+    "cat": "customer",
+    "group": "lgensol",
+    "entity": "LG에너지솔루션",
+    "related": [],
+    "tags": [
+     "투자",
+     "정책",
+     "실적"
+    ],
+    "grade": "A"
+   },
+   "status": "published:2026-11-30-34"
+  },
+  {
+   "cid": 60,
+   "title": "LG엔솔, ‘선택과 집중’으로 실적 개선…ESS 성장세 확대",
+   "url": "https://www.edaily.co.kr/News/Read?newsId=01108646645650968&mediaCodeNo=257",
+   "src": "이데일리",
+   "date": "2026-11-30",
+   "rel": 4,
+   "lead": "삼성전자 역대급 배당과 강달러…환율 상승 압력[외환브리핑] 美 물가 재상승에 짙어진 긴축 경계…한은 금통위 주목[외환브리핑] 삼전닉스 ELS의 비명…하이닉스 90만원 땐 680억 날릴 판 ‘증안펀드 기대’ 코스닥 700선 회복…코스피도 4% 급등 \"출판사 아무도 안 받아주더라\"…이진우, '책팔이' 노렸나 오답률 93% 수능 킬러 문항...중국인도·AI도 갈팡질팡 李 \"부동산, 위험한 폭탄 돌리기\"…폭락 땐 공공 매입 검토",
+   "pre": {
+    "cat": "customer",
+    "group": "lgensol",
+    "entity": "LG에너지솔루션",
+    "related": [],
+    "tags": [
+     "ESS",
+     "실적"
+    ],
+    "grade": "B"
+   },
+   "status": "unclassified"
+  },
+  {
+   "cid": 61,
+   "title": "LG에너지솔루션, 46시리즈 수주잔고 440GWh 넘어⋯BMW·리비안 북미 공급 확대",
+   "url": "https://www.autodaily.co.kr/news/articleView.html?idxno=602540",
+   "src": "엠투데이",
+   "date": "2026-11-29",
+   "rel": 2,
+   "lead": "이 차세대 원통형 배터리인 46시리즈를 앞세워 북미 전기차 시장에서 고객사를 확대하고 있다. 지난 4월 말 기준 46시리즈 배터리 수주잔고는 440GWh를 넘어섰다. 미국 전기차 업체 리비안과 67GWh 규모의 장기 공급계약을 체결한 데 이어 최근 BMW의 차세대 전기차용 배터리 미국 공급사로도 선정됐다. LG에너지솔루션은 미국 애리조나 공장의 생산 준비를 진행하며 늘어나는 공급 물량에 대응하고 있다. 29일 업계에 따르면 LG에너지솔루션은 최근 전기차 제조사들이 대형 원통형 배터리 채택을 늘리는 흐름에 맞춰 4680·4695·46120 등 46시리즈 제품군을 확대하고 있다. 셀 크기와 내부 구조를 개선해 배터리 팩의 공간 활용도와 제조 효율을 높이려는 완성차 업체들의 요구에 대응하기 위해서다. 46시리즈는 지름이 약 46mm인 원통형 배터리를 가리킨다. 높이에 따라 4680은 80mm, 4695는 95mm, 46120은 120mm로 구분된다. 기존 전기차에 널리 사용된 21700 배터리보다 지름이 크고 셀 하나에 저장할 수 있는 에너지 용량도 많다. 배터리 셀의 대형화는 차량 설계와 생산 비용에도 영향을 준다. 동일한 에너지 용량의 배터리 팩을 구성할 때 필요한 셀 수를 줄일 수 있고, 셀 사이의 연결 부품과 조립 공정도 단순화할 여지가 있기 때문이다. 완성차 업체들이 셀 크기뿐 아니라 배터리 팩과 차체 구조를 함께 개발하는 이유다",
+   "pre": {
+    "cat": "customer",
+    "group": "lgensol",
+    "entity": "LG에너지솔루션",
+    "related": [],
+    "tags": [
+     "46시리즈",
+     "수주"
+    ],
+    "grade": "B"
+   },
+   "status": "published:2026-11-30-35"
+  },
+  {
+   "cid": 62,
+   "title": "'삼성SDI가 웃었다' ESS 중앙계약 1~3차 60% 수주",
+   "url": "https://economist.co.kr/article/view/ecn202611270056",
+   "src": "이코노미스트",
+   "date": "2026-11-27",
+   "rel": 2,
+   "lead": "배터리 업계의 화두였던 제3차 에너지저장장치(ESS) 중앙계약시장 입찰 결과가 나왔다. 삼성SDI가 약 63%를 수주하면서 웃었다. 1~3차 누적 입찰 경쟁에서도 삼성SDI가 60%로 배터리 3사 중 1위를 달렸다. 27일 업계에 따르면 기후에너지환경부가 전날 발표한 3차 ESS 중앙계약시장 입찰 평가 결과에서 삼성SDI가 전체 물량(1194㎿) 중 62.9%인 751㎿를 따냈다. 삼성SDI는 전남 영암·전북 무주 등 육지 7곳과 제주 2곳 등 총 14개 사업지 중 9곳에 배터리를 공급하게 됐다. 입찰에 앞서 LG에너지솔루션의 불참으로 수주전이 2파전으로 진행된 가운데 SK온은 전남 해남, 전북 소성 등 육지 5곳에 443MW(37.1%)의 물량을 확보했다. SK온은 이번 물량을 충남 서산공장의 추가 라인 전환 없이 현재 생산 역량으로 공급할 수 있는 것으로 알려졌다. 이번 3차 중앙계약시장은 국내 ESS 입찰 가운데 역대 최대 규모다. 배터리 저장용량으로 환산하면 약 7.08GWh(기가와트시)로 앞선 1·2차 입찰 물량을 더한 규모보다 더 크다. 국내 배터리 3사 중 가장 큰 생산능력을 보유한 LG에너지솔루션이 이미 확보한 물량의 안정적 이행에 집중해 중장기 경쟁력을 다지겠다며 불참을 선언한 바 있다. 업계에서는 배터리 3사의 가격 경쟁이 치열해진 가운데 저가 수주에 대한 우려가 제기된 바 있다. 하지만 LG에너지솔루션이 빠지면서 ",
+   "pre": {
+    "cat": "project",
+    "group": "all",
+    "entity": "삼성SDI",
+    "related": [
+     "LG에너지솔루션",
+     "SK온"
+    ],
+    "tags": [
+     "ESS",
+     "수주",
+     "RFQ"
+    ],
+    "grade": "A"
+   },
+   "status": "published:2026-11-30-36"
+  },
+  {
+   "cid": 63,
+   "title": "삼성SDI, '역대 최대' ESS 정부계약 63% 수주",
+   "url": "https://www.hankyung.com/article/2026112753461",
+   "src": "한국경제",
+   "date": "2026-11-27",
+   "rel": 4,
+   "lead": "Google 검색에서 한국경제 기사를 더 자주 볼 수 있습니다. LG에너지솔루션이 17일(현지시간) 미국 라스베이거스에서 열린 북미 최대 에너지산업 전시회 ‘RE+ 2026’에 참가해 에너지저장장치(ESS) 제품 등을 선보였다. LG에너지솔루션 전시 부스를 찾은 관람객이 회사의 ... 삼성SDI가 미국 에너지저장장치(ESS) 업체 주피터파워에 2029년부터 3년간 16GWh(기가와트시) 규모의 리튬·인산철(LFP) 배터리를 공급한다. 북미 ESS 시장 성장에 힘입어 삼원계뿐 아니라 LFP까지 제품... LG에너지솔루션과 삼성SDI가 북미 최대 에너지산업 전시회에서 차세대 에너지저장장치(ESS) 및 인공지능(AI) 데이터센터용 배터리 솔루션을 공개한다.양사는 오는 17~19일 미국 라스베이거스에서 열리는 북미 최대 ...",
+   "pre": {
+    "cat": "customer",
+    "group": "sdi",
+    "entity": "삼성SDI",
+    "related": [
+     "LG에너지솔루션"
+    ],
+    "tags": [
+     "ESS",
+     "수주"
+    ],
+    "grade": "B"
+   },
+   "status": "capped"
+  },
+  {
+   "cid": 64,
+   "title": "역대 최대 ESS 수주전…삼성SDI 63%·SK온 37% 확보",
+   "url": "https://news.mtn.co.kr/article/2026112716535619772",
+   "src": "MTN 머니투데이방송",
+   "date": "2026-11-27",
+   "rel": 2,
+   "lead": "AI가 생성한 요약으로 부정확할 수 있습니다. 정확한 내용은 본문을 확인해 주세요. 역대 최대 규모로 진행된 정부의 에너지저장장치(ESS) 중앙계약시장 사업 3차전에서 삼성SDI가 전체 물량의 60% 이상을 확보하며 승기를 잡았다. SK온은 남은 물량인 37%를 확보했다. 27일 배터리 업계에 따르면 기후에너지환경부와 전력거래소가 발표한 제3차 ESS 중앙계약시장 우선협상 대상 사업자 선정 결과 삼성SDI는 전체 물량 119MW(메가와트) 가운데 751MW(62.9%)를 확보했다. SK온은 나머지 443MW(37.1%)를 따냈다. 전체 14개 사업지 중 삼성SDI는 전남 영암·신안, 전북 무주, 충남 논산을 포함한 육지 7곳과 제주 2곳 등 9곳에, SK온은 전남 해남, 전북 소성 등 육지 5곳에 배터리를 공급할 혜정이다. 이번 3차 입찰은 1·2차 물량을 합친 것보다 큰 역대급 규모로 진행됐다. 앞서 LG에너지솔루션은 기존 수주 물량을 안정적으로 공급하고 중장기 경쟁력 강화에 집중하겠다며 이번 입찰에 불참을 선언했고, 삼성SDI와 SK온의 2파전 경쟁으로 압축됐다. 삼성SDI의 경우 앞서 1차 427MW, 2차 202MW에 이번 공급 예정 물량까지 더하면 누적 규모는 1380MW다. SK온의 경우 2차 284MW를 포함해 누적 규모는 총 727MW로 집계됐다. 1~3차 누적 수주 물량으로 보면 삼성SDI 60%, SK온 31%, L",
+   "pre": {
+    "cat": "project",
+    "group": "all",
+    "entity": "삼성SDI",
+    "related": [
+     "SK온",
+     "LG에너지솔루션"
+    ],
+    "tags": [
+     "ESS",
+     "수주",
+     "RFQ"
+    ],
+    "grade": "A"
+   },
+   "status": "capped"
+  },
+  {
+   "cid": 65,
+   "title": "삼성SDI 전고체 배터리 특허, 토요타 제치고 글로벌 출원 1위",
+   "url": "https://www.lkp.news/news/articleView.html?idxno=86585",
+   "src": "리버티코리아포스트",
+   "date": "2026-11-27",
+   "rel": 2,
+   "lead": "전고체 배터리 분야의 원천 기술과 특허를 장악해 온 일본을 한국이 추월했다. 삼성SDI가 최근 수년간 전고체 배터리 관련 특허 출원을 매년 두 배 안팎으로 늘리며 한국 전체 출원량의 3분의 1 이상을 견인한 결과다. 기초 소재를 넘어 무음극 설계와 전용 양산 공정까지 권리망을 넓히면서 2027년 하반기 상용화 목표 달성에도 속도가 붙고 있다. ◆ 한국, 일본 제치고 전고체 특허 1위 도약…삼성SDI 출원 급증 주도 차세대 배터리 기술 패권 경쟁에서 한국이 오랜 특허 강국인 일본을 추월하며 글로벌 전고체 배터리 기술 개발의 중심축으로 부상했다. 영국의 지식재산권(IP) 전문 로펌 애플야드 리스(Appleyard Lees)는 지난 20일 발간한 여섯 번째 연례 보고서 '인사이드 그린 이노베이션: 진행 보고서(Inside Green Innovation: Progress Report)'를 통해 한국이 일본을 제치고 전고체 배터리 특허 출원 1위에 올랐다고 밝혔다. 이 같은 분석 결과는 같은 날 에너지·배터리 전문 외신인 베스트 매거진(BEST Magazine)과 ESS 뉴스(ESS News) 등이 일제히 인용 보도하면서 국내 산업계에도 빠르게 확산됐다. 특허 출원 공개 시차인 18개월을 반영한 2024년 출원 기준 데이터에 따르면 삼성SDI의 고체 전해질 관련 특허 출원 건수는 2021년 20건에서 2022년 73건, 2023년 165건으로",
+   "pre": {
+    "cat": "customer",
+    "group": "sdi",
+    "entity": "삼성SDI",
+    "related": [],
+    "tags": [
+     "ESS",
+     "전고체",
+     "특허"
+    ],
+    "grade": "B"
+   },
+   "status": "capped"
+  },
+  {
+   "cid": 66,
+   "title": "삼성SDI 3차 ESS 물량 63% 확보…누적 수주 비중은?",
+   "url": "https://www.todayenergy.kr/news/articleView.html?idxno=306194",
+   "src": "투데이에너지",
+   "date": "2026-11-27",
+   "rel": 2,
+   "lead": "정부의 제3차 에너지저장장치(ESS) 중앙계약시장 우선협상대상자가 가려졌다. 역대 최대 규모로 열린 이번 입찰에서 삼성SDI가 전체 물량의 63%를, SK온이 37%를 가져갔다. 국내 배터리 3사 가운데 LG에너지솔루션은 입찰에 참여하지 않았다. 기후에너지환경부와 전력거래소는 26일 14개 사업지, 총 1194MW를 우선협상대상자로 선정했다고 밝혔다. 공고 물량은 육지 1100MW, 제주 80MW 등 1180MW였으나 육지는 공고 물량의 105%까지 선정할 수 있게 해 물량이 늘었다. 육지에서 1115MW, 제주에서 79MW가 선정됐다. 저장용량으로는 약 7.08GWh로, 1차(563MW)와 2차(565MW) 물량을 합친 것보다 많다. 업계는 사업 규모를 2조원대로 추산한다 선정 물량은 호남에 몰렸다. 전남 6곳(539MW)과 전북 5곳(480MW)을 합친 1019MW로 전체의 85%, 육지 선정 물량의 91%다. 나머지는 충남 논산 1곳(96MW)과 제주 표선 2곳(79MW)이다. 재생에너지 출력제어가 호남에 집중된 현실이 반영됐다는 평가가 나온다. 기후부는 이번에 평가 방식을 바꿨다고 설명했다. 기존에는 계통관리변전소를 중심으로 평가했지만, 이번에는 관계기관과 전문가가 전국의 계통 여건을 종합 분석해 ESS 연계 필요성과 계통 안정화 효과를 중점 검토했다. 화재 안전성과 산업 경쟁력 기여도의 평가 비중은 이전과 같이 유지했다. 배",
+   "pre": {
+    "cat": "project",
+    "group": "all",
+    "entity": "삼성SDI",
+    "related": [
+     "LG에너지솔루션",
+     "SK온"
+    ],
+    "tags": [
+     "ESS",
+     "수주",
+     "RFQ"
+    ],
+    "grade": "A"
+   },
+   "status": "capped"
+  },
+  {
+   "cid": 67,
+   "title": "2조원 ESS 물량 양분…삼성SDI·SK온, 국내 공장 가동 탄력",
+   "url": "https://zdnet.co.kr/view/?no=20261127160222",
+   "src": "지디넷코리아",
+   "date": "2026-11-27",
+   "rel": 2,
+   "lead": "2조원 안팎 배터리 발주가 예상되는 정부 에너지저장장치(ESS) 사업에서 삼성SDI와 SK온이 대규모 수주에 성공하면서 국내 생산라인의 안정적인 가동 기반을 마련했다. 국내 배터리 소재업계의 낙수효과가 기대되는 가운데 향후 양사의 설비투자 향방에도 관심이 쏠린다. 27일 배터리 업계에 따르면 전력거래소 제3차 ESS 중앙계약시장 사업 우선협상대상 사업자 선정 결과에서 삼성SDI는 751MW, SK온은 443MW를 수주했다. 삼성SDI와 SK온의 이번 수주 물량을 배터리 저장용량으로 환산하면 각각 약 4.5GWh, 2.7GWh 규모다. 각사 국내 ESS 생산라인 상황을 고려하면 ESS 중앙계약시장 사업이 지속 발주되면서 안정적으로 라인을 가동할 만큼 수주가 채워졌다는 분석이 나온다. 업계에 따르면 삼성SDI의 울산 공장 내 니켈코발트알루미늄(NCA) ESS 배터리 잔여 생산능력(CAPA)은 5GWh 가량으로 추정된다. 이번 사업 수주량인 4.5GWh와 근접한 규모다. SK온도 서산 공장에 확보할 리튬인산철(LFP) ESS 배터리 생산능력을 3GWh로 계획 중인 점을 고려하면, 상황이 비슷하다. 그동안 ESS 중앙계약시장 사업에서 누적한 배터리 수주량만 종합해도 삼성SDI는 1380MW, SK온은 727MW까지 늘어났다. 특히 이번 사업은 정부가 이전 사업 대비 발주 물량을 두 배로 늘리고, LG에너지솔루션이 사업 입찰에 불참하면서 양사",
+   "pre": {
+    "cat": "project",
+    "group": "all",
+    "entity": "삼성SDI",
+    "related": [
+     "SK온"
+    ],
+    "tags": [
+     "ESS",
+     "투자",
+     "수주"
+    ],
+    "grade": "A"
+   },
+   "status": "capped"
+  },
+  {
+   "cid": 68,
+   "title": "삼성SDI, ESS 수주 ‘선두 탈환’…SK온도 물량 확대",
+   "url": "https://www.sisajournal.com/news/articleView.html?idxno=395539",
+   "src": "시사저널",
+   "date": "2026-11-27",
+   "rel": 2,
+   "lead": "역대 최대 규모로 진행된 국내 제3차 에너지저장장치(ESS) 중앙계약시장 입찰에서 삼성SDI가 전체 물량의 60% 이상을 확보하며 선두 자리를 되찾았다. 지난 2차 입찰에서 가장 많은 물량을 따냈던 SK온도 직전 입찰보다 수주 물량을 50% 이상 늘렸다. 27일 배터리업계에 따르면, 기후에너지환경부가 전날 발표한 제3차 ESS 중앙계약시장 입찰 평가에 따른 우선협상대상자 선정 결과 삼성SDI는 전체 물량 1194MW(메가와트) 가운데 751MW(62.9%)를 확보했다. SK온은 나머지 443MW(37.1%)를 따냈다. 직전 입찰에서 확보한 284MW보다 약 56% 늘어난 규모다. LG에너지솔루션은 기존 수주 물량의 안정적인 공급과 중장기 경쟁력 강화에 집중하겠다는 이유로 이번 입찰에는 불참한 것으로 알려졌다. ESS 중앙계약시장은 재생에너지 발전 확대에 따른 전력 수급 불균형을 해소하고 전력계통의 안정성을 높이기 위해 정부가 도입한 제도다. 약 2조원 규모로 추산되는 이번 입찰은 육지 12곳(1115MW)과 제주 2곳(79MW) 등 총 14개 사업지를 대상으로 진행됐다. 앞선 1·2차 입찰 물량을 합친 것보다 큰 규모다. 삼성SDI는 1~3차 누적 수주 물량에서도 1380MW(59.4%)로 선두를 달리고 있다. SK온이 727MW(31.3%), LG에너지솔루션이 215MW(9.3%)로 뒤를 이었다. 삼성SDI는 지난해 7월 1차 입찰",
+   "pre": {
+    "cat": "project",
+    "group": "all",
+    "entity": "삼성SDI",
+    "related": [
+     "SK온",
+     "LG에너지솔루션"
+    ],
+    "tags": [
+     "ESS",
+     "수주",
+     "RFQ"
+    ],
+    "grade": "A"
+   },
+   "status": "capped"
+  },
+  {
+   "cid": 69,
+   "title": "LG엔솔, 연 12GWh 폴란드 '46시리즈' 라인 개조 착수",
+   "url": "https://www.creditnews.kr/news/articleView.html?idxno=33002",
+   "src": "한국신용신문",
+   "date": "2026-11-27",
+   "rel": 2,
+   "lead": "LG에너지솔루션이 폴란드 브로츠와프 공장에 차세대 원통형 배터리 '46시리즈' 생산을 위한 설비 개조 공사에 착수했다. 유럽 내 프리미엄 전기차 고객사 수요에 대응하고 생산 품목을 다변화해 가동률을 끌어올리기 위한 조치다. 27일 폴란드 매체 WNP에 따르면 LG에너지솔루션은 브로츠와프 공장 내 유휴 공간을 활용해 46시리즈 전용 생산라인을 구축하고 있다. 지난해 12월부터 개조 공사가 시작됐으며, 전기차 배터리 수요 감소로 가동을 멈춘 기존 파우치형 생산 구역 일부를 차세대 원통형 배터리 라인으로 바꾸는 작업이 진행 중이다. 목표 양산 시점은 2028년 말에서 2029년 초다. 계획대로 완공되면 연간 12GWh(기가와트시) 규모(약 9000만 셀)의 46시리즈 생산 능력을 갖추게 된다. 46시리즈는 지름 46㎜의 원통형 배터리로, 기존 2170(지름 21㎜·높이 70㎜) 제품보다 에너지 용량을 5배 이상 키운 폼팩터(형태)다. 니켈·코발트·망간·알루미늄(NCMA) 양극재와 고효율 실리콘 음극재를 적용해 에너지 밀도를 높이고, 충전 속도와 안전성을 향상했다. 회사는 유럽 내 익명의 프리미엄 자동차 제조업체로부터 첫 주문을 확보한 상태다. 글로벌 시장조사업체 S&P 글로벌에 따르면 메르세데스-벤츠가 2028년부터 차세대 전기차에 이 배터리를 탑재할 것으로 전해졌다. 전기차 수요 정체로 폴란드 공장의 가동률이 하락하자, LG에너지솔루션은",
+   "pre": {
+    "cat": "customer",
+    "group": "lgensol",
+    "entity": "LG에너지솔루션",
+    "related": [],
+    "tags": [
+     "46시리즈"
+    ],
+    "grade": "B"
+   },
+   "status": "capped"
+  },
+  {
+   "cid": 70,
+   "title": "정부 ESS 중앙계약시장 '엎치락뒤치락' : 삼성SDI 제주 포함 63% 차지, SK온 수주물량 늘리며 37% 확보",
+   "url": "https://www.huffingtonpost.kr/article/262458",
+   "src": "허프포스트코리아",
+   "date": "2026-11-27",
+   "rel": 2,
+   "lead": "정부의 에너지저장장치(ESS) 중앙계약시장에서 국내 배터리 기업들의 수주 경쟁 판도가 입찰 때마다 달라지고 있다. 역대 최대 규모로 진행된 이번 3차 입찰에서는 LG에너지솔루션이 기존 수주물량 공급에 집중하기 위해 불참한 가운데 삼성SDI가 직전 입찰에서 SK온에 내줬던 최대 공급사 자리를 되찾았다. SK온은 삼성SDI에 밀려 수주 비중이 낮아졌지만 대규모 3차 시장이 열린 상황에서 자체 수주물량을 늘리며 국내 ESS 배터리 시장에서 입지를 넓힌 것으로 평가된다. 27일 배터리업계에 따르면 전날 기후에너지환경부와 전력거래소가 발표한 제3차 ESS 중앙계약시장 입찰 우선협상대상자 선정 결과 삼성SDI가 전체 물량의 63%인 751MW(메가와트)를, SK온이 37%인 443MW를 따냈다. 삼성SDI는 전남 강진과 신안 및 전북 무주 등 육지 7곳과 제주 2곳을 포함해 모두 사업지 9곳에 배터리를 공급할 것으로 전해졌다. SK온은 전남 해남과 전북 소성 등 육지 사업지 5곳에 배터리를 공급할 것으로 알려졌다. 이번 결과는 제2차 ESS 중앙계약시장 입찰 때와 다른 양상을 보였다. 당시 SK온에 최대 공급사 자리를 내줬던 삼성SDI가 다시 그 자리를 되찾은 것이다. 다만 SK온도 수주 비중은 낮아졌지만 입찰 규모가 커진 데 힘입어 이전보다 많은 물량을 확보하는 데 성공했다. 앞서 2차 입찰에서는 1차 입찰 때 물량을 확보하지 못했던 SK온이",
+   "pre": {
+    "cat": "project",
+    "group": "all",
+    "entity": "삼성SDI",
+    "related": [
+     "SK온",
+     "LG에너지솔루션"
+    ],
+    "tags": [
+     "ESS",
+     "수주",
+     "RFQ"
+    ],
+    "grade": "A"
+   },
+   "status": "capped"
+  },
+  {
+   "cid": 71,
+   "title": "\"ESS 대박 바람 타고 날아오르나\" 대성하이텍·하나기술 폭등랠리…배터리 장비 투심 '후끈' |",
+   "url": "https://www.pinpointnews.co.kr/news/articleViewAmp.html?idxno=508778",
+   "src": "핀포인트뉴스",
+   "date": "2026-11-27",
+   "rel": 2,
+   "lead": "2차전지 장비 관련주가 27일 상승하고 있다. 글로벌 배터리 시장의 투자 재개 기대와 함께 생산공정 자동화, 차세대 배터리 제조 기술 확보를 위한 설비 수요가 부각되면서 관련 기업들로 매수세가 확산하는 모습이다. 한국거래소에 따르면 오전 10시 44분 현재 2차전지 장비 테마는 전 거래일 대비 상승 흐름을 나타내고 있다. 배터리 전극 제조와 조립, 충·방전 활성화 공정에 필요한 장비 기업부터 검사·레이저 가공 및 물류 자동화 업체까지 폭넓게 상승세에 동참하고 있다. 이번 강세는 배터리 제조업체들의 중장기 설비투자와 공정 효율화 기대가 맞물린 결과로 풀이된다. 전기차 시장 성장 속도와 고객사 재고 조정에 따라 배터리 업계의 투자 일정은 달라질 수 있지만, 고성능 배터리 생산을 위한 공정 정밀화와 생산라인 자동화는 지속적인 투자 요인으로 꼽힌다. 차세대 배터리 폼팩터 변화와 에너지저장장치(ESS) 시장 확대도 장비업계의 새로운 기회로 거론된다. 생산라인 전환과 신규 공정 도입 과정에서 기존 설비 교체와 검사장비 수요가 발생할 수 있기 때문이다. 개별 종목에서는 대성하이텍의 상승세가 두드러진다. 대성하이텍은 정밀 부품 가공과 공작기계 사업을 기반으로 자동화 및 2차전지 관련 설비 분야로 사업 영역을 넓히고 있다. 관련 장비와 정밀 가공 기술에 대한 기대가 유입되면서 전 거래일 대비 29.90% 상승한 7950원에 거래되고 있다. SFA넥셀",
+   "pre": {
+    "cat": "competitor",
+    "group": "grade_A",
+    "entity": "하나기술",
+    "related": [],
+    "tags": [
+     "ESS",
+     "투자"
+    ],
+    "grade": "B"
+   },
+   "status": "published:2026-11-30-37"
+  },
+  {
+   "cid": 72,
+   "title": "삼성SDI·SK온, 2조원 ESS 물량 양분",
+   "url": "https://www.mydailybyte.com/littlebit/news/c3c38cae-3999-4b07-9975-9484ef569d97?iscd=006400",
+   "src": "데일리바이트(DAILY BYTE)",
+   "date": "2026-11-27",
+   "rel": 2,
+   "lead": "삼성SDI·SK온, 2조원 ESS 물량 양분 데일리바이트(DAILY BYTE)",
+   "pre": {
+    "cat": "customer",
+    "group": "sdi",
+    "entity": "삼성SDI",
+    "related": [
+     "SK온"
+    ],
+    "tags": [
+     "ESS"
+    ],
+    "grade": "B"
+   },
+   "status": "capped"
+  },
+  {
+   "cid": 73,
+   "title": "삼성SDI, 3차 ESS 중앙계약시장서 63% 수주…SK온 37%",
+   "url": "https://biz.heraldcorp.com/article/10951387",
+   "src": "헤럴드경제",
+   "date": "2026-11-27",
+   "rel": 4,
+   "lead": "삼성SDI가 역대 최대 규모로 열린 제3차 에너지저장장치(ESS) 중앙계약시장에서 낙찰 물량의 60% 이상을 확보했다. 나머지 물량은 SK온이 가져갔다. 27일 배터리업계에 따르면 삼성SDI는 제3차 ESS 중앙계약시장 우선협상 대상 물량 1194㎿ 가운데 63%인 751㎿를 수주했다. SK온은 나머지 37%인 443㎿를 확보했다. 업계에 따르면 삼성SDI는 육지 7곳과 제주 2곳 등 모두 9개 사업지에 배터리를 공급하는 것으로 알려졌다. 전남 강진·신안·영암·읍동과 전북 무주, 충남 논산 등이다. 이번 수주로 삼성SDI의 중앙계약시장 누적 수주 물량은 1380㎿로 늘었다. SK온은 육지 5개 사업지를 따냈다. 업계에서는 LG에너지솔루션과 손잡았던 발전사업자가 배터리 공급사를 SK온으로 바꾼 것으로 알려졌다. 이 사업자가 낙찰받은 전남 해남과 전북 소성·정주·무주 등 4곳, 384㎿가 SK온 몫이 됐다. 여기에 전남 강진의 59㎿ 사업지에도 SK온 배터리가 들어간다. 2차 입찰 물량 284㎿를 포함하면 SK온의 누적 수주량은 727㎿다. SK온은 1차 입찰에서는 물량을 따내지 못했으나, 2차에서 전체 565㎿의 50.3%를 수주해 최대 공급사에 올랐다. SK온은 연말까지 서산공장 전환 라인의 시범 생산을 마치고 2027년 상반기부터 납품을 시작할 예정이다. SK온 측은 이번 수주 물량이 추가 투자를 통한 라인 전환 없이도 대응할 수 ",
+   "pre": {
+    "cat": "project",
+    "group": "all",
+    "entity": "삼성SDI",
+    "related": [
+     "SK온",
+     "LG에너지솔루션"
+    ],
+    "tags": [
+     "ESS",
+     "수주",
+     "RFQ"
+    ],
+    "grade": "A"
+   },
+   "status": "capped"
+  },
+  {
+   "cid": 74,
+   "title": "LG 빠진 ESS 큰판…삼성·SK 싹쓸이",
+   "url": "https://biz.sbs.co.kr/article/20000349286",
+   "src": "SBS Biz",
+   "date": "2026-11-27",
+   "rel": 4,
+   "lead": "LG 빠진 ESS 큰판…삼성·SK 싹쓸이 SBS Biz",
+   "pre": {
+    "cat": "market",
+    "group": "battery",
+    "entity": "",
+    "related": [],
+    "tags": [
+     "ESS"
+    ],
+    "grade": "B"
+   },
+   "status": "capped"
+  },
+  {
+   "cid": 75,
+   "title": "SK온, ESS 수주 영토 확장…국내 3차 ESS 443㎿ 확보",
+   "url": "https://www.fnnews.com/news/202611270921104203",
+   "src": "파이낸셜뉴스",
+   "date": "2026-11-27",
+   "rel": 4,
+   "lead": "SK온이 에너지저장장치(ESS) 시장에서 잇따라 대규모 수주에 성공하며 사업 포트폴리오 다변화에 속도를 내고 있다. 국내 ESS 중앙계약시장에서 누적 727㎿ 규모의 수주 실적을 확보한 데 이어 미국에서도 대형 공급계약을 따냈다. 한국과 미국의 전기차 배터리 생산라인 일부를 ESS용 리튬인산철(LFP) 배터리 전용으로 전환하며 생산기반 구축에도 속도를 내고 있다. 27일 배터리 업계에 따르면 SK온은 이달 국내 역대 최대 규모로 진행된 제3차 ESS 중앙계약시장에서 전체 입찰 물량 1194㎿ 가운데 37%에 달하는 443㎿를 수주했다. 이에 따라 전북 소성, 전남 강진 등에 ESS용 배터리를 공급할 예정이다. 앞서 SK온은 지난 2월 1조원대 규모의 제2차 ESS 중앙계약시장에서도 전체 물량(565㎿)의 절반 이상인 284㎿를 확보했다. 국내 생산과 핵심 소재의 국산화 전략이 주효했다는 평가다. 북미 시장에서도 수주 실적을 쌓고 있다. 지난해 9월 미국 재생에너지 기업 플랫아이언과 1GWh 규모의 LFP ESS 배터리 공급계약을 체결한 데 이어 지난 8월 미국 ESS 기업 네오볼타 파워와 9GWh 규모의 LFP 배터리 공급계약을 맺었다. 오는 2027년부터 5년간 미국 조지아주 공장에서 생산한 ESS용 LFP 파우치 배터리 셀을 공급할 예정이다. SK온은 올해 글로벌 ESS 시장에서 20GWh 이상 수주를 목표로 세웠다. 복수의 미국",
+   "pre": {
+    "cat": "project",
+    "group": "all",
+    "entity": "SK온",
+    "related": [],
+    "tags": [
+     "ESS",
+     "수주",
+     "RFQ",
+     "실적"
+    ],
+    "grade": "A"
+   },
+   "status": "capped"
+  },
+  {
+   "cid": 76,
+   "title": "삼성SDI, '정부 ESS 3차전' 63% 수주…SK온 37% 확보",
+   "url": "https://zdnet.co.kr/view/?no=20261126190726",
+   "src": "지디넷코리아",
+   "date": "2026-11-27",
+   "rel": 2,
+   "lead": "정부 대규모 배터리 발주 사업으로 업계 수주전이 치열한 에너지저장장치(ESS) 중앙계약시장 사업 3차전에서 삼성SDI가 63%을 수주해 승기를 잡았다. SK온은 잔여 물량인 37%를 확보했다. 27일 배터리 업계에 따르면 기후에너지환경부와 전력거래소가 발표한 제3차 ESS 중앙계약시장 우선협상 대상 사업자 선정 결과, 양사가 이같은 수주 실적을 거뒀다. 이번 3차 중앙계약시장은 ESS를 조기 확보하기 위해 역대 최대 규모인 육지 1100MW, 제주 80MW 등 총 1180MW의 물량을 입찰 공고한 바 있다. 입찰 평가결과, 전남 6개소·전북 5개소·충남 1개소 및 제주 2개소 등 14개소에 대해 총 1194MW의 ESS 물량이 낙찰됐다. 최종 낙찰 물량은 우선협상 대상 사업자와 협의를 통해 내달 4일 최종 발표한다. 앞서 진행된 1, 2차 사업은 LG에너지솔루션까지 포함한 국내 주요 리튬 배터리 기업 3사 수주전으로 진행됐으나, 이번 사업에선 LG에너지솔루션이 수주전에 불참했다. LG에너지솔루션은 가격 경쟁을 통한 단기적인 물량 확보 대신 사업 운영 효율성과 중장기 경쟁력을 높이기 위해 사업에 불참한다고 밝힌 바 있다. 이번 사업 전체 물량 중 삼성SDI는 63%에 해당하는 751MW를 수주했다. 이에 따라 전남 강진·신안·읍동·영암, 전북 무주, 충남 논산, 제주 표선 등에 배터리를 공급할 전망이다. 중앙계약시장 누적 수주 규모는 ",
+   "pre": {
+    "cat": "project",
+    "group": "all",
+    "entity": "삼성SDI",
+    "related": [
+     "SK온",
+     "LG에너지솔루션"
+    ],
+    "tags": [
+     "ESS",
+     "수주",
+     "RFQ",
+     "실적"
+    ],
+    "grade": "A"
+   },
+   "status": "capped"
+  },
+  {
+   "cid": 77,
+   "title": "[배터리 ESS 빌드업] [삼성SDI] 美 주문 몰리는데 남은 전기차 라인 유지·전환 갈림길 : 네이버 블로그",
+   "url": "https://blog.naver.com/PostView.naver?blogId=dealsite&logNo=224496377556&redirect=Dlog",
+   "src": "Naver Blog",
+   "date": "2026-11-27",
+   "rel": 2,
+   "lead": "[삼성SDI] 美 주문 몰리는데 남은 전기차 라인 유지·전환 갈림길 미국 라인 ESS 전환 속 시너지셀즈 가동 전 생산능력 부족 우려 삼성SDI가 미국 공장의 전기차 배터리 라인을 에너지저장장치(ESS)용으로 전환하고 있지만, 수주가 빠르게 늘면서 2028년부터 생산능력이 부족해질 전망입니다. 남은 전기차 라인까지 ESS용으로 전환할지, 전기차 수요 회복에 대비해 유지할지가 미국 내 공급 대응을 가를 변수라는 분석입니다. 업계에 따르면 삼성SDI와 스텔란티스의 미국 합작법인 스타플러스에너지(SPE) 인디애나주 코코모 공장은 4개 라인 가운데 3개를 ESS용으로 가동하거나 전환하고 있습니다. 전기차용으로 남은 라인은 1개입니다. 삼성SDI는 지난 10월 초 이곳에서 ESS용 리튬인산철(LFP) 배터리 라인의 양산을 시작했고, 추가로 바꾸고 있는 2개 라인은 내년 상반기부터 단계적으로 가동할 계획입니다. 다만 회사는 라인별 현황과 생산능력은 공개하지 않고 있습니다. SPE 라인 3개가 ESS용으로 넘어간 건 전기차와 ESS 수요가 엇갈렸기 때문입니다. 북미 전기차 수요가 둔화하면서 기존 전기차 라인의 가동률은 낮아진 반면, 미국 ESS 주문은 빠르게 늘었습니다. 삼성SDI는 올해 10월까지 미국 전력용 ESS 시장을 중심으로 60GWh가 넘는 물량을 수주했고, 최근에도 주피터 파워, AOP 등 미국 ESS 프로젝트를 잇달아 따냈습니다. ",
+   "pre": {
+    "cat": "customer",
+    "group": "sdi",
+    "entity": "삼성SDI",
+    "related": [],
+    "tags": [
+     "ESS",
+     "수주"
+    ],
+    "grade": "B"
+   },
+   "status": "capped"
+  },
+  {
+   "cid": 78,
+   "title": "[배터리 ESS 빌드업] [삼성SDI] 美 주문 몰리는데 남은 전기차 라인 유지·전환 갈림길",
+   "url": "https://dealsite.co.kr/articles/173526",
+   "src": "딜사이트",
+   "date": "2026-11-27",
+   "rel": 2,
+   "lead": "삼성SDI는 미국 ESS 수주가 60GWh를 넘어서며 2028년부터 생산능력이 부족해질 것으로 전망된다. 북미 전기차 수요 둔화로 스타플러스에너지(SPE)의 4개 라인 중 3개를 ESS용으로 전환했으며, 남은 1개 전기차 라인의 유지 또는 전환 여부가 주요 변수다. 시너지셀즈를 통한 ESS 생산은 2028년 하반기~2029년 초에 시작될 예정이며, 삼성SDI는 시장 상황에 맞춰 대응 방안을 검토하고 있다. 업계에 따르면 삼성SDI와 스텔란티스의 미국 합작법인 스타플러스에너지(SPE) 인디애나주 코코모 공장은 4개 라인 가운데 3개를 ESS용으로 가동하거나 전환하고 있다. 전기차용으로 남은 라인은 1개다. 삼성SDI는 지난 10월 초 이곳에서 ESS용 리튬인산철(LFP) 배터리 라인의 양산을 시작했고, 추가로 바꾸고 있는 2개 라인은 내년 상반기부터 단계적으로 가동할 계획이다. 다만 회사는 라인별 현황과 생산능력은 공개하지 않고 있다. SPE 라인 3개가 ESS용으로 넘어간 건 전기차와 ESS 수요가 엇갈렸기 때문이다. 북미 전기차 수요가 둔화하면서 기존 전기차 라인의 가동률은 낮아진 반면, 미국 ESS 주문은 빠르게 늘었다. 삼성SDI는 올해 10월까지 미국 전력용 ESS 시장을 중심으로 60GWh가 넘는 물량을 수주했고, 최근에도 주피터 파워, AOP 등 미국 ESS 프로젝트를 잇달아 따냈다. ESS와 전기차 배터리는 기본 구조가 ",
+   "pre": {
+    "cat": "customer",
+    "group": "sdi",
+    "entity": "삼성SDI",
+    "related": [],
+    "tags": [
+     "ESS",
+     "수주"
+    ],
+    "grade": "B"
+   },
+   "status": "capped"
+  },
+  {
+   "cid": 79,
+   "title": "[판도] \"전고체는 양치기 소년\"…삼성SDI 내년 양산, 이제는 증명해야 한다 (박철완 교수 1편)",
+   "url": "https://theguru.co.kr/mobile/article.html?no=110231",
+   "src": "더구루",
+   "date": "2026-11-26",
+   "rel": 2,
+   "lead": "특히 전고체 배터리의 기술적 과제를 충분히 해결하지 못한 채 상용화 기대만 앞서고 있다는 게 박 교수의 진단인데요. 그는 전고체 배터리를 둘러싼 상황을 두고 \"양치기 소년과 비슷하다\" 고 표현했습니다. 삼성SDI가 내세운 2027년 하반기 전고체 배터리 양산 계획도 주목할 부분입니다. 박 교수는 이제는 양산 가능성을 말하는 데 그치지 않고, 실제로 기술이 제대로 구현되고 있는지 철저히 점검해야 한다고 강조합니다. 이번 <판도> 에서는 전고체 배터리가 아직 해결하지 못한 기술적 난제와 상용화의 현실을 살펴봅니다. 삼성SDI의 2027년 양산 계획은 실현 가능할까요? 박철완 교수와 함께 짚어보겠습니다.",
+   "pre": {
+    "cat": "customer",
+    "group": "sdi",
+    "entity": "삼성SDI",
+    "related": [],
+    "tags": [
+     "전고체"
+    ],
+    "grade": "B"
+   },
+   "status": "capped"
+  },
+  {
+   "cid": 80,
+   "title": "미국 ESS 시장 장시간 방전 제품 수요 확대, LG엔솔·삼성SDI·SK온 대응 주목",
+   "url": "https://www.businesspost.co.kr/BP?command=article_view&num=453024",
+   "src": "비즈니스포스트",
+   "date": "2026-11-26",
+   "rel": 4,
+   "lead": "미국 ESS 시장 장시간 방전 제품 수요 확대, LG엔솔·삼성SDI·SK온 대응 주목 비즈니스포스트",
+   "pre": {
+    "cat": "customer",
+    "group": "lgensol",
+    "entity": "LG에너지솔루션",
+    "related": [
+     "삼성SDI",
+     "SK온"
+    ],
+    "tags": [
+     "ESS"
+    ],
+    "grade": "B"
+   },
+   "status": "capped"
+  },
+  {
+   "cid": 81,
+   "title": "탄소배출 따져 보조금 줬더니…프랑스서 중국산 전기차 점유율 ‘반토막’",
+   "url": "https://www.sedaily.com/article/20118838",
+   "src": "서울경제",
+   "date": "2026-11-25",
+   "rel": 4,
+   "lead": "프랑스에서 중국산 전기차 신차 점유율이 2년 새 18.0%포인트 급감한 것으로 나타났다. 전체 전기차 시장이 커지는 가운데서도 중국산 점유율만 절반 아래로 떨어진 배경에는 탄소배출량을 반영한 보조금 개편과 유럽연합(EU)의 관세가 있다는 분석이다. 25일 글로벌 시장조사기관 벤치마크미네랄인텔리전스(BMI)에 따르면 프랑스 신차 시장에서 중국산 전기차 점유율은 2023년 31.4%에서 2024년 16.4%, 2025년 13.4%로 하락했다. 같은 기간 프랑스의 전기차 신차 판매량은 29만 8522대에서 32만 7234대로 9.6% 늘었다. 프랑스는 2023년 12월 전기차 구매보조금 ‘보너스 에콜로지크’의 지급 요건을 바꿔 차량 가격과 중량에 더해 생산·운송 과정에서 나온 탄소배출량을 평가 기준에 넣었다. 중국은 완성차 생산에서 친환경 에너지 활용도가 유럽·일본보다 낮은 편이고, 선박 등으로 장거리 운송을 거쳐야 해 불리하다는 설명이다. 실제 중국에서 생산한 테슬라 모델 3와 중국 상하이자동차(SAIC) 소속 브랜드 MG의 일부 모델이 보조금 대상에서 제외됐다. EU가 2024년 10월 반보조금 조사 결과를 바탕으로 중국산 전기차에 부과한 관세도 영향을 미쳤다. 기본관세 10%에 상계관세를 더해 조사에 협조하지 않은 SAIC 등은 45.3%, 지리자동차는 28.8%, BYD는 27.0%를 적용받고 있다. 프랑스 사례는 독일·스페인과 뚜",
+   "pre": {
+    "cat": "tech_policy",
+    "group": "all",
+    "entity": "",
+    "related": [],
+    "tags": [
+     "정책"
+    ],
+    "grade": "B",
+    "market_group": "ev"
+   },
+   "status": "capped"
+  },
+  {
+   "cid": 82,
+   "title": "[배터리 ESS 빌드업][SK온] 그룹 반도체 투자 후광 기대…ESS 사업 확장 잰걸음 : 네이버 블로그",
+   "url": "https://blog.naver.com/PostView.naver?blogId=dealsite&logNo=224492106398&redirect=Dlog",
+   "src": "Naver Blog",
+   "date": "2026-11-25",
+   "rel": 2,
+   "lead": "[SK온] 그룹 반도체 투자 후광 기대…ESS 사업 확장 잰걸음 SK텔레콤 등 계열 시너지 모색, 네오볼타 9GWh 계약 성과…36%대 공장 가동률 개선 과제 미국 조지아주에 있는 SK온 배터리 공장 전경. (사진=SK온) SK그룹의 서남권 반도체 투자 확대는 SK온의 배터리 사업 확장과 맞닿아 있습니다. 전기차용 배터리 시장 공략에 어려움을 겪는 가운데 그룹 차원의 반도체·인공지능(AI) 인프라 투자는 에너지저장장치(ESS) 사업에 우호적인 환경을 조성하고 있어서입니다. 전기차 배터리에 집중됐던 사업 포트폴리오를 ESS로 다변화할 기회로 평가됩니다. SK그룹은 올해 6월 서남권에 약 470조원을 투자해 메모리 반도체 생산시설 2기와 1GW 규모의 AI 데이터센터를 구축하겠다는 계획을 발표했습니다. SK하이닉스를 축으로 전남·광주 일대에 새로운 반도체 생산거점을 조성하는 구상입니다. 삼성전자까지 포함하면 서남권 반도체 관련 투자는 900조원에 육박합니다. 반도체 생산시설과 AI 데이터센터가 들어서면 대규모 전력 인프라 구축은 필수적입니다. 반도체 팹과 AI 데이터센터는 안정적인 전력 공급이 중요합니다. ESS는 전기를 저장했다가 수요가 집중되는 시간대에 공급하고 재생에너지 발전량의 변동성을 보완합니다. 전력 수요가 커질수록 ESS 활용 가능성도 확대되는 구조입니다. SK온은 그룹 계열사와 협업으로 시장 기회를 선점한다는 구상입니다. ",
+   "pre": {
+    "cat": "customer",
+    "group": "skon",
+    "entity": "SK온",
+    "related": [],
+    "tags": [
+     "ESS",
+     "투자"
+    ],
+    "grade": "A"
+   },
+   "status": "published:2026-11-30-38"
+  },
+  {
+   "cid": 83,
+   "title": "김동명 LG에너지솔루션 사장, 中 ESS 1위 하이퍼스트롱과 전략협력…美 애리조나 거점도 증설",
+   "url": "https://www.ceojhn.com/news/articleView.html?idxno=11094",
+   "src": "CEO저널",
+   "date": "2026-11-25",
+   "rel": 2,
+   "lead": "김동명 사장이 이끄는 LG에너지솔루션이 중국 에너지저장장치(ESS) 시스템통합 1위 업체 하이퍼스트롱과 글로벌 전략협력 협약을 맺었다. 미국에서는 ESS 시스템통합 자회사의 조립 거점에 설비를 더 들이고 있다. ESS 사업을 두 축으로 넓히는 모습이다. LG에너지솔루션은 베이징에서 하이퍼스트롱과 협약을 맺었다. 하이퍼스트롱의 누적 공급량은 70GWh가 넘는다. 두 회사는 배터리 표준 개발과 공동 연구개발, ESS 안전기술에서 협력하고, 생산능력 협력도 검토하기로 했다. ESS 시스템통합(SI)은 배터리와 전력변환장치, 제어 소프트웨어 등을 묶어 하나의 저장 시스템으로 만들어 공급하는 사업이다. 배터리 제조사는 셀을 만들고, SI 업체는 이를 고객이 쓸 수 있는 완성된 시스템으로 만든다. 미국에서는 ESS 시스템통합 자회사 버테크가 설비를 늘리고 있다. 한 보도에 따르면 버테크는 애리조나주 피닉스의 산업시설(약 1만6,800평)에 설비를 추가로 들이고 있다. 올해 초 조립라인과 자동 창고를 갖췄고, 지난달 무인 지게차 설비를 더했으며, 이달에는 발전기와 연료탱크 인허가를 마쳤다. ESS는 배터리 업계의 새로운 성장 동력으로 떠올랐다. 전기차 수요 둔화로 배터리 업체들의 실적이 흔들리는 가운데, 재생에너지와 데이터센터의 전력 저장 수요가 빠르게 늘고 있다. 특히 미국 시장의 ESS 수요가 크다. LG에너지솔루션은 ESS용 리튬인산철(LF",
+   "pre": {
+    "cat": "customer",
+    "group": "lgensol",
+    "entity": "LG에너지솔루션",
+    "related": [],
+    "tags": [
+     "ESS",
+     "투자"
+    ],
+    "grade": "B"
+   },
+   "status": "capped"
+  },
+  {
+   "cid": 84,
+   "title": "[배터리 ESS 빌드업] [SK온] 그룹 반도체 투자 후광 기대…ESS 사업 확장 잰걸음",
+   "url": "https://dealsite.co.kr/articles/173282",
+   "src": "딜사이트",
+   "date": "2026-11-25",
+   "rel": 2,
+   "lead": "SK그룹은 올해 6월 서남권에 약 470조원을 투자해 메모리 반도체 생산시설 2기와 1GW 규모의 AI 데이터센터를 구축하겠다는 계획을 발표했다. SK하이닉스를 축으로 전남·광주 일대에 새로운 반도체 생산거점을 조성하는 구상이다. 삼성전자까지 포함하면 서남권 반도체 관련 투자는 900조원에 육박한다. 반도체 생산시설과 AI 데이터센터가 들어서면 대규모 전력 인프라 구축은 필수적이다. 반도체 팹과 AI 데이터센터는 안정적인 전력 공급이 중요하다. ESS는 전기를 저장했다가 수요가 집중되는 시간대에 공급하고 재생에너지 발전량의 변동성을 보완한다. 전력 수요가 커질수록 ESS 활용 가능성도 확대되는 구조다. SK온은 그룹 계열사와 협업으로 시장 기회를 선점한다는 구상이다. SK텔레콤을 중심으로 AI 데이터센터 사업을 확대하는 만큼 그룹 차원의 전력 인프라 구축 과정에서 ESS 공급 기회를 모색할 수 있다. 데이터센터의 전력 수요 패턴을 분석해 비상전력 공급과 부하 대응 기능을 통합한 ESS 솔루션 개발도 추진하고 있다. 김영광 SK온 재무관리실장은 3분기 실적 설명회에서 \"SK그룹의 AI 데이터센터 추진 방향과 연계해 그룹 시너지를 활용한 사업 기회 및 제품 경쟁력 강화를 함께 모색하고 있다\"며 \"SK텔레콤을 비롯해 관련 네트워크와 협업해 데이터센터의 전력 수요 패턴을 분석하고 있으며 이를 기반으로 AI 데이터센터형 다기능 통합 ESS 제",
+   "pre": {
+    "cat": "customer",
+    "group": "skon",
+    "entity": "SK온",
+    "related": [],
+    "tags": [
+     "ESS",
+     "투자",
+     "실적"
+    ],
+    "grade": "A"
+   },
+   "status": "sameday"
+  },
+  {
+   "cid": 85,
+   "title": "세계 ESS 배터리 수요 2035년 2.8배…AI 데이터센터 25배",
+   "url": "https://www.snmnews.com/news/articleView.html?idxno=577882",
+   "src": "철강금속신문",
+   "date": "2026-11-24",
+   "rel": 2,
+   "lead": "유료회원으로 가입하시면 전체 기사와 사진을 보실 수 있습니다.",
+   "pre": {
+    "cat": "market",
+    "group": "battery",
+    "entity": "",
+    "related": [],
+    "tags": [
+     "ESS"
+    ],
+    "grade": "B"
+   },
+   "status": "capped"
+  },
+  {
+   "cid": 86,
+   "title": "배터리업계, 전기차 부진한 실적 북미 ESS 시장 공략으로 만회",
+   "url": "https://www.womentimes.co.kr/news/articleView.html?idxno=108214",
+   "src": "우먼타임스",
+   "date": "2026-11-24",
+   "rel": 2,
+   "lead": "삼성SDI와 LG에너지솔루션·SK온 등 배터리업계 ‘빅3’는 전기차용 배터리 사업의 부진을 북미 ESS(에너지저장장치) 시장에 대한 적극적인 공략을 통해 만회하고 있다. 24일 산업계에 따르면 배터리 3사는 미국 내 전기차 보조금 축소와 중국 업체들의 글로벌 점유율 확대로 인해 주춤했던 상황에서 벗어나 급증하는 북미 ESS 수요로 돌파구를 찾고 있다. 우선 삼성SDI는 최근 미국 블랙록 계열 주피터파워와 수조원규모에 달하는 LFP(리튬인산철) 배터리 장기 공급계약을 체결했는데 대규모 수주에 따른 향후 실적 상승 기대를 높이고 있다. LG에너지솔루션도 기존 북미 지역 전기차용 배터리 생산라인을 ESS용으로 전환하면서 현지 수요처를 적절히 공략해 공장 가동률을 57%까지 끌어올렸다. SK온 역시 미국 조지아 공장에서 운용하던 일부 EV 전용 생산라인을 ESS용 LFP 라인으로 개조하며 성과를 창출하고 있다. 배터리업계가 ESS 생산라인 전환·LFP 배터리 현지화에 나선 배경은 도널드 트럼프 미국 행정부의 전기차 구매 보조금 폐지로 북미 EV 배터리 사용량이 급감한 데 따른 것이다. 또 중국계 배터리 기업의 국외 시장 점유율이 56%를 넘어 한국 기업의 입지가 좁아졌기 때문이다. 반면 AI 데이터센터 증설과 재생에너지 확대로 미국 내 전력망 안정화를 위한 대용량 ESS 수요가 가파른 성장세를 거듭하고 있다. 더욱이 미국 정부의 강력한 대중",
+   "pre": {
+    "cat": "customer",
+    "group": "lgensol",
+    "entity": "LG에너지솔루션",
+    "related": [
+     "삼성SDI",
+     "SK온"
+    ],
+    "tags": [
+     "ESS",
+     "수주",
+     "정책",
+     "실적"
+    ],
+    "grade": "B"
+   },
+   "status": "capped"
+  },
+  {
+   "cid": 87,
+   "title": "마이크론, 싱가포르·대만서 HBM 라인 공격적 증설… “내년 장비까지 선주문”",
+   "url": "https://biz.chosun.com/it-science/ict/2026/11/24/TQ6YSP26YFGP7DOWVBLEIFJGKY/",
+   "src": "Chosunbiz",
+   "date": "2026-11-24",
+   "rel": 4,
+   "lead": "미국 마이크론이 싱가포르와 대만을 중심으로 차세대 고대역폭메모리(HBM) 생산설비 증설에 속도를 내며 6세대 HBM(HBM4) 시장에서 삼성전자·SK하이닉스를 추격하고 있다. 후공정(패키징) 선투자와 열압착(TC) 본더 등 필수 양산 장비 주문도 빠르게 진행되고 있으며, 국내 핵심 협력사인 한미반도체의 장비 공급도 바빠지고 있다. 24일 업계에 따르면 마이크론은 지난 19일 싱가포르 HBM 패키징 공장에 첫 생산 장비를 반입했고 2027년 초 초기 생산에 들어갈 예정이다. 처음으로 투입된 장비는 한미반도체의 HBM 생산용 TC본더인 것으로 알려졌다. 전체 투자 규모는 70억달러(약 9조4000억원)로 추정된다. 마이크론은 이번 싱가포르 생산라인이 내년 상반기부터 HBM 패키징 생산능력(CAPA)에 의미 있게 기여할 것으로 관측한 바 있다. 마이크론은 지난 분기 실적 발표에서 2027 회계연도(2026년 9월~2027년 8월) 상반기 설비투자를 약 250억달러(약 33조5000억원)로 제시했고 하반기에는 더 늘리겠다고 밝혔다. 증액분 대부분은 2028년 말 이후 클린룸 건설비이며 일부 장비 지출은 앞당겨 집행하는 것으로 알려졌다. 엔비디아, 구글 등 인공지능(AI) 업계 '큰손'과 어느 정도 공급 물량 합의가 이뤄졌을 것이라는 해석이 나온다. 업계에서는 마이크론의 HBM 생산능력이 올해 말 월 10만장(웨이퍼 투입 기준) 안팎으로 전년",
+   "pre": {
+    "cat": "market",
+    "group": "semi",
+    "entity": "",
+    "related": [],
+    "tags": [
+     "투자",
+     "실적"
+    ],
+    "grade": "A"
+   },
+   "status": "published:2026-11-30-39"
+  },
+  {
+   "cid": 88,
+   "title": "ESS로 충전한 K배터리…내년 반등 가속페달 밟나",
+   "url": "https://news.bizwatch.co.kr/article/industry/2026/11/23/0029",
+   "src": "비즈워치",
+   "date": "2026-11-24",
+   "rel": 2,
+   "lead": "중국 배터리 기업들의 저가 공세에 밀려온 국내 배터리 업계가 반격에 나섰다. 전기차 시장의 성장 둔화가 길어지자 에너지저장장치(ESS)로 사업 영역을 넓히고 차세대 배터리 개발에 속도를 내고 있다. 중국 정부의 수출 지원 축소와 유럽연합(EU)의 역내 생산 확대 움직임도 국내 기업에 새로운 기회가 될 전망이다. 다만 중국 업체들이 가격 경쟁력을 앞세워 세계 시장을 빠르게 잠식하고 있어 내년이 K배터리의 재도약을 가를 중요한 해가 될 것으로 보인다. 24일 시장조사업체 SNE리서치에 따르면, 올해 1~9월 중국을 제외한 세계 전기차 배터리 시장에서 CATL과 비야디(BYD) 등 중국 6개사의 합산 점유율은 56.4%로 집계됐다. 지난해 같은 기간보다 13.3%포인트(p) 높아진 수치다. 반면 LG에너지솔루션과 삼성SDI, SK온 등 국내 3사의 점유율은 38.2%에서 26.5%로 떨어졌다. 중국 기업들이 자국 시장을 넘어 해외에서도 한국 업체들의 입지를 빠르게 잠식하고 있는 것이다. 완성차 업체들의 배터리 공급망에서도 변화가 뚜렷하다. 삼성증권에 따르면 지난 9월 기준 현대자동차그룹 전기차에 탑재된 CATL 배터리 비중은 29%로 1년 새 16%p 상승했다. 같은 기간 SK온은 52%에서 38%로, LG에너지솔루션은 32%에서 30%로 낮아졌다. 폭스바겐그룹에서도 중국산 배터리 점유율이 45%까지 올라 한국 업체(53%)를 바짝 추격하",
+   "pre": {
+    "cat": "customer",
+    "group": "lgensol",
+    "entity": "LG에너지솔루션",
+    "related": [
+     "삼성SDI",
+     "SK온"
+    ],
+    "tags": [
+     "ESS"
+    ],
+    "grade": "B"
+   },
+   "status": "capped"
+  },
+  {
+   "cid": 89,
+   "title": "태국 수입 전기차 소비세 35% 인상…토요타·BYD 현지 투자 유지",
+   "url": "https://www.g-enews.com/article/Global-Biz/2026/11/2026112321141320702bd56fbc3c_1",
+   "src": "글로벌이코노믹",
+   "date": "2026-11-24",
+   "rel": 2,
+   "lead": "태국 수입 전기차 소비세 35% 인상…토요타·BYD 현지 투자 유지",
+   "pre": {
+    "cat": "customer",
+    "group": "global",
+    "entity": "BYD",
+    "related": [],
+    "tags": [
+     "투자"
+    ],
+    "grade": "B"
+   },
+   "status": "published:2026-11-30-40"
+  },
+  {
+   "cid": 90,
+   "title": "매경이 전하는 세상의 지식 (매-세-지, 11월 30일)",
+   "url": "https://www.mk.co.kr/news/economy/12221198",
+   "src": "mk.co.kr",
+   "date": "2026-11-30",
+   "rel": 4,
+   "lead": "Google 검색에서 매일경제 기사를 더 자주 볼 수 있습니다. 1. 이재명 대통령이 호남 반도체 공장 건설에 대해 “나의 정치적 운명을 걸고 반드시 한다”고 말했습니다. 지역균형발전과 첨단미래산업 육성을 위해 호남팹에 강하게 힘을 실어준 것으로 해석됩니다. 이 대통령은 29일 청와대 출입기자단과 북악산 산행을 한 후 춘추관에서 기자간담회를 갖고 “수도권 1극 체제는 나라 망하는 길”이라며 이같이 밝혔습니다. 2. 금융당국과 보험업계가 간병보험의 대표 특약인 ‘간병인사용일당’의 과잉보상을 막기 위해 실제 지출한 간병비를 기준으로 보험금을 지급하는 실손보상 전환을 추진합니다. 정부가 간병비 건강보험 급여화를 추진하는 가운데 민간보험의 고액 정액보상이 유지되면 과잉보상과 불필요한 입원 문제가 심화할 수 있다는 판단에서입니다. 3. 국제 해커들이 활동하는 암시장에서 한국 기업과 공공기관을 노린 탈취 정보가 빠르게 늘고 있습니다. 매일경제가 다크웹 사이트인 다크포럼스를 분석한 결과 한국을 키워드로 작성된 게시글은 지난해 상반기 1건에서 하반기 22건, 올해 상반기 23건, 하반기 68건으로 급증했습니다. 올해 4분기에는 27일까지 37건이 올라와 한 달 넘게 남기고도 3분기 전체를 이미 넘어섰습니다. 4. 김정은 북한 국무위원장의 중국 방문이 임박한 것으로 보이는 정황이 북·중 접경지역에서 잇달아 포착됐습니다. 정부 소식통과 현지발 보도에 ",
+   "pre": {
+    "cat": "market",
+    "group": "semi",
+    "entity": "",
+    "related": [],
+    "tags": [],
+    "grade": "C"
+   },
+   "status": "capped"
+  },
+  {
+   "cid": 91,
+   "title": "POSTECH 교수 나란히 과기정통부 장관상· 산업통산부 장관 표창 수상",
+   "url": "https://www.ynenews.kr/news/articleView.html?idxno=85961",
+   "src": "bing.com",
+   "date": "2026-11-29",
+   "rel": 2,
+   "lead": "전기차와 인공지능 등 미래 첨단 산업을 이끌어갈 핵심 인재와 연구자들이 나란히 정부 표창을 받았다. POSTECH(포항공과대학교)은 박규영 배터리공학과·신소재공학과 교수와 정대성 화학공학과 교수가 각각 이차전지 인재 양성과 나노·소재 연구개발 활성화에 기여한 공로로 장관 표창을 수상했다고 밝혔다. 박규영 교수는 지난 19일 서울 SETEC에서 열린 '청년뉴턴 2026 산업혁신 우수인재 통합시상식'에서 산업통상부 장관 표창을 받았다. 박 교수는 산업통상부의 이차전지 특성화대학원 사업을 이끌며 산업계 수요를 반영한 실무형 인재와 연구형 인재를 함께 길러낸 공로를 인정받았다. 박규영 교수는 \"이번 수상은 POSTECH이 오랜 기간 축적해 온 우수한 이차전지 연구 역량과 인재 양성 노력의 결실\"이라며, \"앞으로도 학문적 깊이와 산업 현장 이해를 두루 갖춘 미래 전문 인재를 양성하는 데 최선을 다하겠다\"고 소감을 밝혔다. 이어서 정대성 교수는 지난 24일 호텔나루 서울 엠갤러리에서 개최된 '2026년 과기정통부·산업부 공동 나노융합성과전'에서 부총리 겸 과학기술정보통신부 장관 표창을 받았다. 정 교수는 차세대 유기·산화물 반도체 원천 연구를 수행하며 국내 나노·소재 연구개발 생태계 활성화에 기여한 점을 높이 평가받았다. 과학기술정보통신부와 산업통상부가 공동 주최했으며, 나노기술 분야의 연구개발 성과를 공유하고 발전 방향을 논의하기 위해 마련됐",
+   "pre": {
+    "cat": "tech_policy",
+    "group": "all",
+    "entity": "",
+    "related": [],
+    "tags": [],
+    "grade": "C",
+    "market_group": "battery"
+   },
+   "status": "capped"
+  },
+  {
+   "cid": 92,
+   "title": "로봇에 숙련공 '손끝 감각'…엡손, 크리스탈 압전 포스센서로 정밀 공정 공략",
+   "url": "https://www.etnews.com/20261127000256",
+   "src": "etnews.com",
+   "date": "2026-11-29",
+   "rel": 4,
+   "lead": "엡손이 독자 크리스탈 압전 기술을 적용한 로봇용 포스센서를 앞세워 숙련도가 필요한 정밀 공정으로 자동화 영역을 넓히고 있다. 접촉 과정에서 생기는 미세한 힘의 변화를 데이터로 읽어 로봇 동작에 반영하는 방식이다. 시각 정보에 더해 힘·압력 같은 물리 정보를 다루는 피지컬 AI가 제조 분야 핵심 흐름으로 떠오르면서 관련 센싱·제어 기술의 중요성도 커지고 있다. 포스센서는 로봇이 작업물과 접촉할 때 발생하는 힘과 회전 모멘트를 측정한다. 부품 조립 시 미세한 저항부터 작업물에 가해지는 과도한 힘까지 수치화해 작업자 감각에 의존하던 힘 조절을 데이터 기반으로 관리하게 한다. 엡손 포스센서 차별점은 높은 강성과 감도를 동시에 구현한 데 있다. 통상 센서 강성과 감도는 상충하기 쉽지만 엡손은 독자 크리스탈 기술로 외부 힘에 의한 변형을 최소화하면서도 미세한 힘 변화를 잡아내도록 설계했다. XYZ 세 방향의 힘과 각 축 회전 모멘트를 함께 재는 6축 구조로 복잡한 접촉 상황에도 대응한다. 정밀 부품 조립은 물론 작은 충격에도 손상될 수 있는 작업물을 다루는 공정에서 활용도가 높다. 측정한 힘 정보는 제어 기능 '포스 가이드'를 거쳐 로봇 움직임에 반영된다. 미세 부품 조립, 커넥터 삽입, 정밀 나사 체결, 연마·폴리싱 등에 적용할 수 있다. 커넥터 삽입 중 부품 위치가 어긋나거나 예상보다 큰 저항이 생기면 로봇이 힘 정보를 바탕으로 동작을 조정",
+   "pre": {
+    "cat": "market",
+    "group": "fa",
+    "entity": "",
+    "related": [],
+    "tags": [],
+    "grade": "C"
+   },
+   "status": "published:2026-11-30-41"
+  },
+  {
+   "cid": 93,
+   "title": "[지방시대 新성장엔진]〈4〉제조업 비중 9%에 머문 강원…바이오·의료기기에 세제·금융 지원",
+   "url": "https://www.etnews.com/20261129000007",
+   "src": "etnews.com",
+   "date": "2026-11-29",
+   "rel": 4,
+   "lead": "정부가 꼽은 강원의 성장엔진은 스마트 바이오·의료기기, 특수 반도체·세라믹, 청정 자원·관광 세 분야다. 의료기기 생산 비중이 22.9%로 비수도권 1위이고, 의료기기는 지난해 수출액 6억7984만달러로 도 전체 수출의 22.0%를 차지한다. 이 역량을 높이고 AI데이터센터를 조성해 'AI·청정산업 혁신거점'으로 육성하는 방향이다. 스마트 바이오에는 AI·첨단 의료기기, AI 신약 개발·제조 플랫폼(중소형 CDMO), 차세대 백신·항체, 로컬 푸드테크가 들어간다. 특수 반도체·세라믹은 의료기기용 반도체와 센서, 반도체용 세라믹 소재가, 청정 자원·관광은 청정수소와 탄소광물, 고부가 전력케이블이 핵심이다. 춘천바이오산업진흥원이 대기업 대신 앵커 역할을 맡는 점이 5극과 다른 모델이다. 진흥원에는 84개 기업이 입주해 있고 이 중 7곳이 상장사다. 정부가 이런 전략을 세운 이유는 도내 대다수 기업이 서비스업을 제공하는 중소기업인 점도 한몫을 했다. 강원은 지역내총생산에서 제조업 비중이 9% 안팎으로 전국 평균(27%)의 3분의 1 수준이고 서비스업이 68.6%를 차지한다. 중소기업중앙회 강원본부에 따르면 중소기업이 도내 고용의 94.1%, 매출의 80.7%를 맡지만, 제조 중소기업은 영세하고 스마트공장 지원기업 비중은 10.0%로 전국 평균(14.6%)에 못 미친다. 최근 5년간 제조업 생산도 정체돼 있다. 이에 정부는 세제부터 지원키로",
+   "pre": {
+    "cat": "market",
+    "group": "semi",
+    "entity": "",
+    "related": [],
+    "tags": [
+     "실적"
+    ],
+    "grade": "B"
+   },
+   "status": "capped"
+  },
+  {
+   "cid": 94,
+   "title": "BYD, 900km 달리는 대형 MPV '웨일' 공개…6000만원대 시장 공략",
+   "url": "https://www.wolyo.co.kr/news/articleView.html?idxno=321190",
+   "src": "bing.com",
+   "date": "2026-11-29",
+   "rel": 2,
+   "lead": "중국 전기차 업체 BYD가 대형 다목적차량(MPV) '웨일(Whale)'을 공개하며 고급 패밀리카 시장 공략에 나섰다. 최대 900km 이상의 주행거리와 초고속 충전 기술을 앞세워 기존 전기차와 스포츠유틸리티차량(SUV) 중심의 제품군을 확대한다는 전략이다. BYD는 지난 27일 중국 광저우에서 열린 '2026 광저우 국제모터쇼'에서 새로운 플래그십 MPV 웨일을 세계 최초로 공개했다. 웨일은 BYD의 오션 시리즈에서 선보이는 첫 번째 MPV이자 다섯 번째 모델 패밀리다. 2027년 1분기 중국 시장에 정식 출시할 예정이며, 30만위안(약 6000만원)급 패밀리 MPV 시장을 겨냥한다. BYD는 출범 5년 만에 누적 판매량 800만대를 넘어선 오션 시리즈에 대형 MPV를 추가해 제품군을 고급화할 계획이다. 이번 모델은 BYD가 자체 개발한 차세대 MPV 전용 플랫폼을 기반으로 제작됐다. 가족 단위 이동에 필요한 넓은 공간과 편안한 승차감에 초점을 맞추면서 운전자가 혼자 탑승할 때도 부담 없이 운전할 수 있도록 설계했다. 차체 크기는 전장 5270mm, 전폭 1996mm, 전고 1815mm이며 휠베이스는 3130mm다. 대형 MPV에 걸맞은 실내 공간을 확보했으며, 7명이 모두 탑승한 상태에서도 승객마다 캐리어를 최소 한 개씩 실을 수 있도록 적재 공간을 구성했다는 설명이다. 좌석 배열을 변경하면 자전거와 유모차, 캠핑 장비 등 부피가",
+   "pre": {
+    "cat": "customer",
+    "group": "global",
+    "entity": "BYD",
+    "related": [],
+    "tags": [],
+    "grade": "C"
+   },
+   "status": "capped"
+  },
+  {
+   "cid": 95,
+   "title": "한은 \"반도체 호황이 더한 576조원…내년부터 내수 뒷받침\"",
+   "url": "https://www.yna.co.kr/view/AKR20261127144900002",
+   "src": "yna.co.kr",
+   "date": "2026-11-29",
+   "rel": 4,
+   "lead": "(서울=연합뉴스) 한지훈 기자 = 올해 반도체 호황에 힘입어 국내 기업의 부가가치가 과거 추세보다 약 576조원 늘어나고, 이로 인한 소득 개선 효과가 내년부터 시차를 두고 내수를 뒷받침할 것이라는 한국은행 분석이 나왔다. 기업에 축적된 자금은 향후 투자 재원으로 활용되고, 가계와 정부에 돌아가는 몫은 성과급·배당 지급과 예산 집행 등을 통해 소비와 투자 확대로 이어질 수 있다는 설명이다. 한은은 이날 발표한 '반도체발(發) 소득개선의 분배 및 지출 파급경로' 보고서에서 국민계정과 기업 재무제표 등을 토대로 반도체 호황으로 늘어난 소득의 흐름을 추적했다. 연구진은 반도체 호황이 없었다면 비금융 법인(기업)의 부가가치가 최근 10년의 평균 증가세를 이어갔을 것으로 보고, 이 추세를 웃도는 576조원을 '초과 부가가치'로 규정했다. 올해 기업 전체 부가가치의 약 4분의 1에 해당하는 규모다. 2000∼2024년 기업 부가가치는 평균적으로 임금 등 피용자보수와 기업 몫인 총 영업잉여로 대략 절반씩 나뉘었지만, 올해 초과분은 총 영업잉여 520조원(약 90%), 피용자보수 55조원(약 10%) 등으로 나뉠 전망이다. 연구진은 \"임금과 고용은 단기간에 조정되기 어려워 이례적인 부가가치 증가분의 대부분은 우선 기업이익으로 돌아가기 때문\"이라고 설명했다. 배당 지급과 세금 납부까지 거치면 기업에 최종적으로 남는 돈은 328조원(57%)이다. 정부",
+   "pre": {
+    "cat": "market",
+    "group": "semi",
+    "entity": "",
+    "related": [],
+    "tags": [
+     "투자"
+    ],
+    "grade": "A"
+   },
+   "status": "capped"
+  },
+  {
+   "cid": 96,
+   "title": "SK온, 헝가리서 발달장애인 음악축제 3년 연속 개최",
+   "url": "https://www.yna.co.kr/view/AKR20261129020900003",
+   "src": "yna.co.kr",
+   "date": "2026-11-29",
+   "rel": 4,
+   "lead": "(서울=연합뉴스) 박초롱 기자 = SK온이 SK이노베이션과 함께 27일(현지시간) 헝가리 부다페스트에서 제3회 '헝가리 발달장애인 음악축제(GMF in Hungary)'를 개최했다고 29일 밝혔다. 올해 공연은 헝가리 발달장애인 음악협회 '어 제네 민덴키에(A zene mindenkie Egyesulet)'와 장애인 지원 비영리단체 '넴 아돔 펠 재단(Nem Adom Fel Foundation)'이 함께 기획했으며 부다페스트 5구역과 주헝가리 한국문화원이 협력 기관으로 참여했다. 공연에는 SK이노베이션이 지원하는 발달장애 아동·청소년 오케스트라 '파라필리크(Parapillek)', 헝가리 대표 발달장애인 앙상블 '파라포니아(Parafonia)', 장애인 음악인 밴드 '네버기브업파티밴드(Never Give Up Party Band)' 등이 참여했다. SK이노베이션은 발달장애인의 음악적 재능 발굴과 사회적 인식 개선을 위해 국내에서 10년간 '그레이트 뮤직 페스티벌(Great Music Festival)'을 개최해왔다. SK온은 이 취지를 헝가리 지역사회로 확산하기 위해 SK이노베이션과 함께 2024년부터 3년 연속 현지 행사를 열고 있다. SK온은 헝가리에 유럽 전기차 배터리 생산 거점을 두고 있다. 코마롬 1공장(7.5GWh)과 2공장(10GWh), 이반차 공장(30GWh) 등에서 총 47.5GWh의 연간 생산능력을 확보하고 있다.",
+   "pre": {
+    "cat": "customer",
+    "group": "skon",
+    "entity": "SK온",
+    "related": [],
+    "tags": [],
+    "grade": "C"
+   },
+   "status": "published:2026-11-30-42"
+  },
+  {
+   "cid": 97,
+   "title": "삼성 반도체 전열 정비에 SK하이닉스도 AI 메모리 조직 강화하나",
+   "url": "https://www.yna.co.kr/view/AKR20261127101700003",
+   "src": "yna.co.kr",
+   "date": "2026-11-29",
+   "rel": 4,
+   "lead": "(서울=연합뉴스) 강태우 기자 = 삼성전자가 메모리 개발 지휘체계를 일원화하는 등 반도체 사업 전열을 재정비한 가운데 임원인사와 조직개편을 앞둔 SK하이닉스가 어떤 변화를 꾀할지 관심이 쏠린다. 반도체 업계의 기술 경쟁이 미세공정을 넘어 로직 설계와 첨단 패키징, 고객 맞춤형 제품 개발 등으로 확대되면서 양사의 조직 운영에도 변화가 나타나는 모습이다. 29일 업계에 따르면 SK하이닉스는 이번 주 2027년도 정기 임원인사와 조직개편을 단행할 예정이다. 앞서 삼성전자는 지난 26일 후속 임원인사와 조직개편을 통해 메모리와 파운드리(반도체 위탁생산), 시스템LSI 등 반도체 사업 전반의 조직을 재정비했다. 특히 메모리사업부는 기존 메모리개발담당 직책을 없애고 사업부장이 각 개발실을 직접 이끄는 체제로 전환했다. 의사결정 단계를 줄여 차세대 메모리 개발에 속도를 내려는 것으로 풀이된다. 차세대 D램 제품의 경쟁력을 강화하고 낸드플래시·솔루션과 기술 시너지를 확보하기 위해 솔루션개발실 산하에 로직개발팀도 신설했다. 파운드리사업부에서는 첨단 패키징 조직을 개발실 단위로 부활시켰다. 개발실장은 구자흠 부사장이 맡은 것으로 알려졌다. 최근 AI 반도체 시장에서 여러 반도체 칩을 연결하거나 적층해 성능을 높이는 첨단 패키징 기술이 핵심 경쟁력으로 부상하면서 관련 개발 역량을 강화하겠다는 취지다. 설계를 담당하는 시스템LSI사업부는 기존 3개 사업팀",
+   "pre": {
+    "cat": "market",
+    "group": "semi",
+    "entity": "",
+    "related": [],
+    "tags": [],
+    "grade": "C"
+   },
+   "status": "capped"
+  },
+  {
+   "cid": 98,
+   "title": "英 ID테크엑스, 서비스 로봇·휴머노이드·협동로봇 기술 발전 방향 제시",
+   "url": "https://www.irobotnews.com/news/articleView.html?idxno=49851",
+   "src": "bing.com",
+   "date": "2026-11-29",
+   "rel": 2,
+   "lead": "로봇 산업은 창고 및 물류에서부터 건설, 사회적 교류에 이르기까지 광범위하고 다양한 분야를 아우르고 있다. 영국 시장조사 전문기관 ID테크엑스(IDTechEx)는 로봇 및 자율시스템 관련 연구보고서와 구독 서비스를 통해 서비스 로봇, 협동로봇, 휴머노이드 등 다양한 로봇 분야를 분석하고 있다. 서비스 로봇은 청소 및 배송 로봇에서부터 건설 로봇, 주방 및 음식점 로봇에 이르기까지 다양한 유형의 로봇을 포괄한다. ID테크엑스의 연구 포트폴리오에는 물류 서비스용 휴머노이드와 농업용 드론 등도 포함돼 있다. 서비스 로봇은 인간과 함께 작업하면서 일상적인 활동을 지원하도록 설계됐다는 점에서 산업용 제조 로봇과는 상당히 다른 특성을 지닌다. 부분 자율 또는 완전 자율 방식으로 작동할 수 있으며, 작업 수행 과정에서 인간의 일부 지원을 받거나 인간의 개입 없이 임무를 완수할 수 있다. ID테크엑스는 보고서 ‘서비스 로봇 2026~2036: 기술, 주요 기업 및 시장(Service Robots 2026-2036: Technologies, Players, and Markets)’에서 다양한 유형의 서비스 로봇에 대한 기술 성숙도를 비교·분석했다. 분석 결과 서비스 로봇의 적용 분야에 따라 기술 성숙도와 상용화 수준에 상당한 차이가 있는 것으로 나타났다. 청소 로봇과 배송 로봇은 상대적으로 상용화가 활발하게 이뤄진 분야로 꼽혔다. 청소 로봇은 높은 ",
+   "pre": {
+    "cat": "market",
+    "group": "fa",
+    "entity": "",
+    "related": [],
+    "tags": [],
+    "grade": "C"
+   },
+   "status": "published:2026-11-30-43"
+  },
+  {
+   "cid": 99,
+   "title": "[시간들] '공대 가라' 대신 '공대 나오면…' 약속을",
+   "url": "https://www.yna.co.kr/view/AKR20261127106400546",
+   "src": "yna.co.kr",
+   "date": "2026-11-28",
+   "rel": 4,
+   "lead": "(서울=연합뉴스) 김재현 선임기자 = 올해 대입에서 속칭 '삼전닉스'(삼성전자-하이닉스) 입사가 보장되는 반도체 계약학과로 지원자가 몰리는 등 '공대 열풍'이 불고 있다. 정부와 학계는 상위 1% 인재들이 돌아왔다며 반색하지만, 공대에 간 자녀의 취업난을 지켜보는 부모들 속내는 착잡하다 못해 '무슨 생각으로 저러나' 싶을 만큼 안쓰럽기만 하다. 인공지능(AI) 시대의 냉혹한 일자리 재편과 한국 이공계의 구조적 모순을 외면한 채, 반도체 '반짝 특수'라는 신기루만으로 수험생들을 떠밀고 있다는 느낌을 지울 수 없다. 바다 건너 미국 현실만 들여다봐도 기술 인재 시장이 AI 여파로 얼마나 극단적으로 변했는지 알 수 있다. 최근 월스트리트저널(WSJ)은 명문 프린스턴대에서 화학공학 박사학위를 받은 30대 청년의 충격적인 취업난을 조명했다. 2년간 2천300곳 넘게 이력서를 내고도 양질의 일자리를 얻지 못해 로스쿨 진학까지 고민한다는 사연이다. 채용 시장이 얼어붙으며 세계 최고 학벌 인재마저 실업자로 전락한 것이다. 실제로 미국 공대생들에게 꿈의 직장으로 불리는 가상자산 거래소 코인베이스에는 연간 수백명 모집에 전 세계에서 170만명(2024년 기준)이 지원해 합격률이 0.1% 미만에 그친다. AI 신규 박사 초봉이 10억원이 넘는 오픈AI, 앤트로픽 등 최상위 프론티어 기업은 신입 대신 검증된 최정예 인재 영입에만 혈안이 돼 있다. 한국 공",
+   "pre": {
+    "cat": "market",
+    "group": "semi",
+    "entity": "",
+    "related": [],
+    "tags": [
+     "채용"
+    ],
+    "grade": "B"
+   },
+   "status": "capped"
+  },
+  {
+   "cid": 100,
+   "title": "250 new EZO charging locations planned in Scotland",
+   "url": "https://www.electrive.com/2026/11/27/250-new-ezo-charging-locations-planned-in-scotland/",
+   "src": "electrive.com",
+   "date": "2026-11-28",
+   "rel": 3,
+   "lead": "EZO is set to develop over 250 new public EV charging locations across northern Scotland by 2030, as part of an expansion programme covering Aberdeen City, Aberdeenshire, Highland and Moray. The first new site at Aviemore Community and Leisure Centre is now operational, featuring one 50 kW DC charger and two 11 kW AC charging points. The new rollout forms part of a 20-year partnership between EZO and the four local authorities, supported by over £7 million from the Scottish Government’s Electric Vehicle Infrastructure Fund. EZO is also developing a further 51 sites through its own investments outside of the publicly funded project. The precise charger configuration at each location is yet to",
+   "pre": {
+    "cat": "market",
+    "group": "ev",
+    "entity": "",
+    "related": [],
+    "tags": [
+     "투자"
+    ],
+    "grade": "C"
+   },
+   "status": "capped"
+  },
+  {
+   "cid": 101,
+   "title": "Porsche Boxster goes electric: our test drive of the prototype",
+   "url": "https://www.electrive.com/2026/11/27/porsche-boxster-goes-electric-our-test-drive-of-the-prototype/",
+   "src": "electrive.com",
+   "date": "2026-11-27",
+   "rel": 3,
+   "lead": "On the first test drive, the electric Porsche Boxster demonstrates how it aims to win the hearts of petrolheads as the brand’s first E-Roadster. With over 500 hp, a sprint in under three seconds, and a battery replacing the mid-engine, it navigates through the city, countryside, and mountain passes. Added to this are sound and shifting scenarios – and a price that is set to be significantly lower than that of the 911. On the first test drive, the electric Porsche Boxster demonstrates how it aims to win the hearts of petrolheads as the brand’s first E-Roadster. With over 500 hp, a sprint in under three seconds, and a battery replacing the mid-engine, it navigates through the city, countryside",
+   "pre": {
+    "cat": "market",
+    "group": "battery",
+    "entity": "",
+    "related": [],
+    "tags": [],
+    "grade": "C"
+   },
+   "status": "capped"
+  },
+  {
+   "cid": 102,
+   "title": "Continued operating losses for Narada Power as battery OEM falls to lowest Bankability rating",
+   "url": "https://www.energy-storage.news/continued-operating-losses-for-narada-power-as-battery-oem-falls-to-lowest-bankability-rating/",
+   "src": "energy-storage.news",
+   "date": "2026-11-27",
+   "rel": 3,
+   "lead": "The financial picture for China-based battery OEM Narada Power has continued to worsen, and this year saw it fall to the lowest rating in the Battery StorageTech Bankability Ratings Report.",
+   "pre": {
+    "cat": "market",
+    "group": "battery",
+    "entity": "",
+    "related": [],
+    "tags": [],
+    "grade": "C"
+   },
+   "status": "capped"
+  },
+  {
+   "cid": 103,
+   "title": "BYD, 중국서 플래그십 MPV '웨일' 최초 공개",
+   "url": "https://www.etnews.com/20261127000342",
+   "src": "bing.com",
+   "date": "2026-11-27",
+   "rel": 4,
+   "lead": "BYD가 27일 개막한 '2026 광저우 국제모터쇼'에서 '웨일(Whale)'을 세계 최초로 공개했다. 웨일은 오션 시리즈의 첫 번째 플래그십 다목적차(MPV)로 내년 1분기 공식 출시될 예정이다. 출범 5년 만에 누적 판매 800만대를 돌파한 오션 시리즈에 MPV 라인업을 더하며 패밀리 수요에 대응한다는 구상이다. 웨일은 BYD 차세대 MPV 플랫폼을 바탕으로 전장 5270㎜, 전폭 1996㎜, 전고 1815㎜로 7인승 공간을 확보했다. 탑승객이 적을 때 대형 SUV에 버금가는 주행 감각을, 온가족이 이동할 때 뛰어난 공간성을 확보한 것이 특징이다. BYD는 시트 배열을 유연하게 바꿀 수 있어 자전거나 유모차, 캠핑 장비같이 부피가 큰 짐을 실을 수 있다고 설명했다. 파워트레인은 전기차와 플러그인 하이브리드(PHEV) 두 가지다. 중국 기준 주행거리는 전기차가 900㎞ 이상, PHEV가 전기 모드로 400㎞ 이상이다. 플래시 차징 기술로 잔량 10%에서 완충까지 9분이 소요되며 영하 30도에서도 충전 시간이 약 3분 늘어나는 데 그친다. 가격은 30만 위안(약 6000만원) 수준이다. 구체적인 판매 가격은 추후 공개된다.",
+   "pre": {
+    "cat": "customer",
+    "group": "global",
+    "entity": "BYD",
+    "related": [],
+    "tags": [],
+    "grade": "C"
+   },
+   "status": "capped"
+  },
+  {
+   "cid": 104,
+   "title": "BESS Industry Buzz: Battery tests questioned, hugs at RE+, IPP exit crisis and Europe’s battery race loss",
+   "url": "https://www.energy-storage.news/bess-industry-buzz-battery-tests-questioned-hugs-at-re-ipp-exit-crisis-and-europes-battery-race-loss/",
+   "src": "energy-storage.news",
+   "date": "2026-11-27",
+   "rel": 3,
+   "lead": "Another edition of our BESS Industry Buzz, rounding up some of the hot takes, analysis and gossip from the past week on our feeds.",
+   "pre": {
+    "cat": "market",
+    "group": "battery",
+    "entity": "",
+    "related": [],
+    "tags": [],
+    "grade": "C"
+   },
+   "status": "capped"
+  },
+  {
+   "cid": 105,
+   "title": "글로벌 전동화 차량 \"3분기 판매 비중 35%…사상 최고치\"",
+   "url": "https://www.yna.co.kr/view/AKR20261127043400003",
+   "src": "bing.com",
+   "date": "2026-11-27",
+   "rel": 4,
+   "lead": "(서울=연합뉴스) 장하나 기자 = 올해 3분기 글로벌 자동차 시장에서 전동화 차량의 판매 비중이 사상 최고치를 기록한 것으로 나타났다. 27일 시장조사업체 트렌드포스에 따르면 3분기 글로벌 신에너지차(NEV) 판매량은 순수전기차(BEV)와 플러그인 하이브리드 자동차(PHEV), 수소연료전지차(FCV)를 포함해 총 579만대를 기록하며 전년 동기 대비 7.6% 증가했다. 여기에 하이브리드 자동차(HEV)까지 포함할 경우 이들 4개 차종이 글로벌 자동차 판매에서 차지하는 비중은 35.2%로 사상 최고치를 기록했다. 트렌드포스는 3분기 글로벌 전기차 시장의 주요 특징으로 BEV 강세, PHEV 수요 둔화, HEV 판매 안정세를 꼽았다. 중국에서 PHEV에 대한 소비자 관심이 식으면서 BEV가 전체 판매에서 차지하는 비중이 확대된 가운데 높은 유가와 BEV의 주행거리 연장, 여러 국가의 정부 보조금 정책이 BEV 중심으로 재편되는 점도 순수 전기차로의 전환을 뒷받침했다는 분석이다. 글로벌 BEV 상위 10개 브랜드의 합산 시장 점유율은 2분기 52.5%에서 3분기 57.1%로 4.6%포인트 상승했다. 중국의 BYD는 시장 점유율 15.5%로 세계 1위 BEV 브랜드 자리를 유지했으며, 테슬라(11.1%)가 그 뒤를 이었다. 중국 전기차 스타트업 리프모터(6.1%)는 지속적인 신차 출시와 제품 포트폴리오 강화로 글로벌 3위 자리를 지켰다. 샤",
+   "pre": {
+    "cat": "customer",
+    "group": "global",
+    "entity": "BYD",
+    "related": [],
+    "tags": [
+     "정책"
+    ],
+    "grade": "B"
+   },
+   "status": "capped"
+  },
+  {
+   "cid": 106,
+   "title": "Nissan recognises Aviloo’s battery tests",
+   "url": "https://www.electrive.com/2026/11/26/nissan-recognises-aviloos-battery-tests/",
+   "src": "electrive.com",
+   "date": "2026-11-27",
+   "rel": 3,
+   "lead": "Nissan Automotive Europe has recognised Austrian battery diagnostics specialist Aviloo as an independent provider for assessing the battery condition of used EVs. The company's battery certificates can thus be used as part of Nissan's Certified Pre-Owned (CPO) used car program. As part of its used vehicle programme, Nissan provides an independent certificate for the state of health (SoH) of the traction battery in used electric vehicles. By recognising Aviloo, the Japanese automaker now also accepts the company’s testing methodology and certification process as compliant with the programme’s requirements. The process uses Aviloo’s so-called Flash Test, which can be completed in three minutes",
+   "pre": {
+    "cat": "market",
+    "group": "battery",
+    "entity": "",
+    "related": [],
+    "tags": [],
+    "grade": "C"
+   },
+   "status": "capped"
+  },
+  {
+   "cid": 107,
+   "title": "Stagecoach brings 21 electric buses into service in North Devon",
+   "url": "https://www.electrive.com/2026/11/26/stagecoach-brings-21-electric-buses-into-service-in-north-devon/",
+   "src": "electrive.com",
+   "date": "2026-11-27",
+   "rel": 3,
+   "lead": "Stagecoach South West has introduced 21 battery-electric buses to the southwestern UK county, thus marking the first phase of its electric bus rollout across the county. The new vehicles have entered service from the operator's Barnstaple depot, following earlier deployments in Exeter and Torbay. According to a press release from Devon County Council, the new fleet is comprised of 16 Alexander Dennis Enviro400 EV double-deckers and five Enviro100 EV single-deckers. Together, they are expected to cover more than one million miles annually, with Stagecoach estimating that each vehicle could avoid around 95 tonnes of CO2 emissions per year. The new buses meet Enhanced Accessibility Standards an",
+   "pre": {
+    "cat": "market",
+    "group": "ev",
+    "entity": "",
+    "related": [],
+    "tags": [],
+    "grade": "C"
+   },
+   "status": "capped"
+  },
+  {
+   "cid": 108,
+   "title": "‘An early Christmas present’: European Energy takes delivery of 88MWh battery storage units in Australia",
+   "url": "https://www.energy-storage.news/european-energy-88mwh-battery-storage-australia/",
+   "src": "energy-storage.news",
+   "date": "2026-11-26",
+   "rel": 3,
+   "lead": "The first units of a BESS have arrived at European Energy's operational Mokoan solar PV plant in northern Victoria, Australia.",
+   "pre": {
+    "cat": "market",
+    "group": "battery",
+    "entity": "",
+    "related": [],
+    "tags": [],
+    "grade": "C"
+   },
+   "status": "capped"
+  },
+  {
+   "cid": 109,
+   "title": "포항공과대학교 박규영 교수 산업통상부 장관 표창.. '이차전지 인재양성/산학협력 공로'",
+   "url": "https://www.veritas-a.com/news/articleView.html?idxno=639398",
+   "src": "bing.com",
+   "date": "2026-11-26",
+   "rel": 2,
+   "lead": "포항공과대학교(POSTECH) 배터리공학과/신소재공학과 박규영 교수가 이차전지 분야 전문인력 양성과 산학협력 발전에 기여한 공로를 인정받아 산업통상부 장관 표창을 받았다. 시상은 19일 서울 SETEC에서 열린 '청년뉴턴(NEW:TURN) 2026 산업혁신 우수인재 통합시상식'에서 이뤄졌다. 박 교수는 산업통상부 산업혁신인재성장지원사업 가운데 하나인 이차전지 특성화대학원 사업을 이끌어 왔다. 대학의 연구 역량과 산업 현장의 수요를 연결하는 데 주력했으며, 산업계가 요구하는 기술을 교육과정에 담아 현장 문제를 해결할 실무형 인재를 키웠다. 새로운 기술을 개척할 연구형 인재 양성에도 힘썼다. 박 교수가 직접 수행해 온 차세대 이차전지 소재/전극 기술 연구는 학생들이 산업계의 최신 기술 흐름을 익히는 교육의 장으로 활용됐다. 이번 표창은 교육과 연구, 산학협력을 하나로 묶어 이차전지 기술 발전과 산학협력 활성화에 이바지한 점을 정부가 인정한 것이다. 산업 현장에 필요한 인재를 대학이 직접 길러 내는 모델을 꾸준히 만들어 온 점이 높게 평가됐다. 청년뉴턴 2026은 산업통상부가 주최하고 한국산업기술진흥원(KIAT)이 주관한 산업혁신 우수인재 통합행사다. 산업부 인재양성사업의 성과를 공유하는 자리로, 사업에 참여하는 학생 400여 명과 산업계/정부 관계자가 참석했다. 행사에서는 인재양성 유공자 포상과 함께 산학프로젝트 우수성과 전시, 기업과 ",
+   "pre": {
+    "cat": "tech_policy",
+    "group": "all",
+    "entity": "",
+    "related": [],
+    "tags": [],
+    "grade": "C",
+    "market_group": "battery"
+   },
+   "status": "capped"
+  },
+  {
+   "cid": 110,
+   "title": "Who is SunGrid? Yukon Energy terminates elusive contractor for Canada BESS",
+   "url": "https://www.energy-storage.news/who-is-sungrid-yukon-energy-terminates-elusive-contractor-for-canada-bess/",
+   "src": "energy-storage.news",
+   "date": "2026-11-25",
+   "rel": 3,
+   "lead": "A grid-scale battery energy storage system (BESS) planned for the Yukon Territory of northern Canada has lost its contractor, Canadian battery storage engineering and construction company SunGrid.",
+   "pre": {
+    "cat": "market",
+    "group": "battery",
+    "entity": "",
+    "related": [],
+    "tags": [
+     "ESS",
+     "수주"
+    ],
+    "grade": "C"
+   },
+   "status": "capped"
+  },
+  {
+   "cid": 111,
+   "title": "Trina Storage launches genset-battery hybrid solution targeting AI data centre power demand",
+   "url": "https://www.energy-storage.news/trina-storage-launches-genset-battery-hybrid-solution-targeting-ai-data-centre-power-demand/",
+   "src": "energy-storage.news",
+   "date": "2026-11-25",
+   "rel": 3,
+   "lead": "Energy-Storage.news speaks with Trina Storage’s Mike Watson about the company’s genset-BESS solution and its approach to safety.",
+   "pre": {
+    "cat": "market",
+    "group": "battery",
+    "entity": "",
+    "related": [],
+    "tags": [],
+    "grade": "C"
+   },
+   "status": "capped"
+  },
+  {
+   "cid": 112,
+   "title": "Why Has Chinese EV Market Share in France Halved?",
+   "url": "https://www.mk.co.kr/en/business/12218397",
+   "src": "bing.com",
+   "date": "2026-11-25",
+   "rel": 4,
+   "lead": "This article has been translated by GripLabs Mingo AI.",
+   "pre": {
+    "cat": "market",
+    "group": "ev",
+    "entity": "",
+    "related": [],
+    "tags": [],
+    "grade": "C"
+   },
+   "status": "capped"
+  },
+  {
+   "cid": 113,
+   "title": "삼성SDI, 2027년 정기 임원 인사… 제조 경쟁력·글로벌 역량 강화 초점",
+   "url": "https://www.batterynews.co.kr/news/articleView.html?idxno=839",
+   "src": "batterynews.co.kr",
+   "date": "2026-11-25",
+   "rel": 3,
+   "lead": "삼성SDI가 2026년 11월 24일 2027년 정기 임원 인사를 단행했다. 이번 인사에서는 부사장 4명, 상무 6명, Master 1명 등 총 11명이 승진했다. 회사는 이번 인사의 주요 방향으로 품질 경쟁력 제고, 글로벌 생산거점 운영 확대 준비, 미래 기술력 확보 등을 제시했다. 승진 인사의 주요 특징은 제조기술과 생산 품질, 글로벌 사업 운영 및 경영전략 분야의 성과를 고려한 인재 발탁으로 요약된다. 특히 극판 생산기술과 신공법 적용, 핵심 전지 제품의 품질 확보 등 제조 현장의 경쟁력과 관련된 분야에서 성과를 낸 인물들이 부사장으로 승진했다. 이는 향후 배터리 시장의 수요 변화와 경쟁 심화에 대응하기 위해 생산 안정성과 제조 효율을 중요한 경영 과제로 고려하고 있음을 보여주는 인사로 분석된다. 부사장 승진자 가운데 강용해 부사장은 중대형사업부 극판센터 극판2팀장을 맡아 극판 상품화 품질 확보와 신공법 적용을 통한 적기 양산, 생산거점 간 극판 생산 동질성 확보 등에 기여한 것으로 평가됐다. 이경근 부사장은 소형사업부 제조기술센터장으로서 원형·파우치전지 핵심 기종의 품질 확보와 신공법 도입을 통한 기술 경쟁력 강화에 기여했다. 정태영 부사장은 경영지원담당 기획팀장으로 미래 성장동력 확보를 위한 전략 수립과 파트너십 확대, 글로벌 거점 운영 최적화 등을 추진했다. 정훈 부사장은 중대형사업부 제조기술센터 SDIHU(헝가리)법인장으",
+   "pre": {
+    "cat": "customer",
+    "group": "sdi",
+    "entity": "삼성SDI",
+    "related": [],
+    "tags": [],
+    "grade": "B"
+   },
+   "status": "capped"
+  },
+  {
+   "cid": 114,
+   "title": "Chinese EV Share in France Halves in Two Years as Subsidies Tighten",
+   "url": "https://www.businesskorea.co.kr/news/articleView.html?idxno=282142",
+   "src": "bing.com",
+   "date": "2026-11-25",
+   "rel": 2,
+   "lead": "According to global market research firm Benchmark Mineral Intelligence (BMI), the market share of Chinese-made electric vehicles in France fell from 31.4% in 2023 to 16.4% in 2024 and 13.4% in 2025, a decline of 18.0 percentage points over two years. Even as the French EV market expanded 9.6%, from 298,522 units in 2023 to 327,234 units in 2025, Chinese-made vehicles' market share fell to less than half its 2023 level. The decline is attributed to the combined impact of France's subsidy overhaul in December 2023 and the European Union's (EU) countervailing duties on Chinese-made EVs. France added carbon emissions from vehicle production and transportation to its existing price and weight cr",
+   "pre": {
+    "cat": "tech_policy",
+    "group": "all",
+    "entity": "",
+    "related": [],
+    "tags": [
+     "정책"
+    ],
+    "grade": "B",
+    "market_group": "ev"
+   },
+   "status": "capped"
+  },
+  {
+   "cid": 115,
+   "title": "조이팩토리, ‘SMATEC 2026’서 제조 DX·AX 기술력 선보여",
+   "url": "https://www.msn.com/ko-kr/news/other/%EC%A1%B0%EC%9D%B4%ED%8C%A9%ED%86%A0%EB%A6%AC-smatec-2026%EC%84%9C-%EC%A0%9C%EC%A1%B0-dx-ax-%EA%B8%B0%EC%88%A0%EB%A0%A5-%EC%84%A0%EB%B3%B4%EC%97%AC/ar-AA2iak6m",
+   "src": "bing.com",
+   "date": "2026-11-25",
+   "rel": 2,
+   "lead": "스마트팩토리 전문기업 조이팩토리㈜(대표 이병민)가 지난 11월 18일부터 20일까지 사흘간 수원컨벤션센터에서 열린 ‘제8회 국제 스마트제조·AI 기술전(SMATEC 2026)’에 참가해 제조기업을 위한 디지털 전환(DX) 및 ...",
+   "pre": {
+    "cat": "market",
+    "group": "fa",
+    "entity": "",
+    "related": [],
+    "tags": [],
+    "grade": "C"
+   },
+   "status": "capped"
+  },
+  {
+   "cid": 116,
+   "title": "자국 산업 지키며 전기차 보급 늘렸다…프랑스의 비결은",
+   "url": "https://www.edaily.co.kr/News/Read?newsId=04139366645649328",
+   "src": "bing.com",
+   "date": "2026-11-25",
+   "rel": 4,
+   "lead": "삼성전자 역대급 배당과 강달러…환율 상승 압력[외환브리핑] 美 물가 재상승에 짙어진 긴축 경계…한은 금통위 주목[외환브리핑] 삼전닉스 ELS의 비명…하이닉스 90만원 땐 680억 날릴 판 ‘증안펀드 기대’ 코스닥 700선 회복…코스피도 4% 급등 \"출판사 아무도 안 받아주더라\"…이진우, '책팔이' 노렸나 오답률 93% 수능 킬러 문항...중국인도·AI도 갈팡질팡 李 \"부동산, 위험한 폭탄 돌리기\"…폭락 땐 공공 매입 검토",
+   "pre": {
+    "cat": "market",
+    "group": "ev",
+    "entity": "",
+    "related": [],
+    "tags": [],
+    "grade": "C"
+   },
+   "status": "unclassified"
+  },
+  {
+   "cid": 117,
+   "title": "산업부, 기술유출 방지 대책 연내 발표…핵심인력 관리·수사 공조 강화",
+   "url": "https://www.ajunews.com/view/20261124181002403",
+   "src": "bing.com",
+   "date": "2026-11-25",
+   "rel": 4,
+   "lead": "정부가 반도체와 이차전지 등 첨단산업의 핵심기술 유출을 막기 위한 종합대책 마련에 속도를 낸다. 기술유출 예방부터 핵심인력 관리, 수사·처벌까지 관계부처의 정책수단을 연계해 산업기술 보호체계의 실효성을 높인다는 구상이다. 산업통상부는 25일 제10회 산업기술보호 정책협의회를 개최하고 연말 발표 예정인 '제6차 산업기술보호 종합계획' 잠정안의 부처별 실행과제를 최종 점검했다. 이번 회의에는 과학기술정보통신부와 재정경제부, 지식재산처, 경찰청, 중대범죄수사청, 공소청 등 관계기관이 참여한다. 제6차 산업기술보호 종합계획은 산업기술보호법에 따라 3년마다 수립하는 법정계획이다. 이번 계획은 급변하는 기술안보 환경에 대응하기 위해 당초 일정보다 1년 앞당겨 올해 안에 마련하기로 했다. 정부는 기술유출을 막기 위해서는 개별 기업의 보안관리뿐 아니라 인력과 연구개발, 투자, 수사·처벌에 이르는 정책수단이 유기적으로 작동해야 한다고 보고 있다. 관련기사 공급망·통상·자원안보 중요성 커지자…산업부, 정책 조정체계 연구 착수 산업부, 日 떠난 베트남 원전 수주 총력…한·베 FTA 개정도 검토 특히 핵심인력을 통한 기술유출을 예방하기 위한 관계부처 협력 방안을 집중적으로 논의한다. 산업부가 기술보호를 위한 제도적 기반을 마련하더라도 핵심인력의 이직 동향 파악과 인력 지원 등을 위해서는 다른 부처의 전문성과 정책수단이 필요하다는 판단에서다. 이에 정부는 ",
+   "pre": {
+    "cat": "tech_policy",
+    "group": "all",
+    "entity": "",
+    "related": [],
+    "tags": [
+     "투자",
+     "수주"
+    ],
+    "grade": "B",
+    "market_group": "battery"
+   },
+   "status": "capped"
+  },
+  {
+   "cid": 118,
+   "title": "Panasonic : Energy Named to IAM’s Asia IP Elite 2026 for the First Time, Recognized for Its Advanced IP Strategy",
+   "url": "https://www.marketscreener.com/news/panasonic-energy-named-to-iama-s-asia-ip-elite-2026-for-the-first-time-recognized-for-its-advanc-ce7851dbde8af223",
+   "src": "bing.com",
+   "date": "2026-11-25",
+   "rel": 2,
+   "lead": "Osaka, Japan - November 25, 2026 - Panasonic Energy Co., Ltd., a Panasonic Group Company, today announced that it has been selected for Asia IP Elite 2026, marking the first time Panasonic Energy has ...",
+   "pre": {
+    "cat": "customer",
+    "group": "global",
+    "entity": "Panasonic Energy",
+    "related": [],
+    "tags": [],
+    "grade": "C"
+   },
+   "status": "capped"
+  },
+  {
+   "cid": 119,
+   "title": "South Korea's EV Production Tax Credit Hits a Roadblock... France, Where China's EV Share Has Fallen, 'Protects Domestic Production'",
+   "url": "https://view.asiae.co.kr/en/article/automobile/2026112509340314372",
+   "src": "bing.com",
+   "date": "2026-11-25",
+   "rel": 4,
+   "lead": "Countries around the world are deploying a range of policy tools to counter Chinese-made electric vehicles as they expand globally. Some are imposing tariffs on the grounds that the vehicles benefit from Chinese government subsidies, while others are overhauling their purchase subsidy systems to strongly protect their domestic industries. South Korea, by contrast, faces the risk of ceding its market to the Chinese EV offensive without being able to respond, as the government is reluctant to offer tax credits for EVs produced and sold domestically. According to industry sources on November 25, the United States, the European Union (EU), India and other markets are strengthening protectionist ",
+   "pre": {
+    "cat": "tech_policy",
+    "group": "all",
+    "entity": "",
+    "related": [],
+    "tags": [
+     "정책"
+    ],
+    "grade": "B",
+    "market_group": "ev"
+   },
+   "status": "capped"
+  },
+  {
+   "cid": 120,
+   "title": "전기차 미보유자 절반 \"5년 내 구매 의향\"…평균 구입 의향가 약 700만원 상승",
+   "url": "https://www.cstimes.com/news/articleView.html?idxno=729105",
+   "src": "bing.com",
+   "date": "2026-11-24",
+   "rel": 2,
+   "lead": "컨슈머타임스=이정화 기자 | 한국수입자동차협회(KAIDA)의 '2026 국내 전기차 시장 진단 조사'에 따르면 현재 전기차를 보유하지 않은 소비자의 49%가 향후 5년 내 구매 의향이 있는 것으로 나타났다. 24일 한국수입자동차협회(KAIDA)의 '2026 국내 전기차 시장 진단 조사'에 따르면 일반 소비자 중 1년 전보다 전기차에 대한 관심이 증가했다는 응답은 59%로 집계됐다. 이는 지난해(26%)의 2배를 웃도는 수치다. 관심이 비슷하다는 응답은 34%, 감소했다는 응답은 7%였다. 집단별 관심 증가율은 전기차 보유자(73%), 월평균 가구소득 800만 원 이상(66%), 수입차 보유자(65%), 차량 2대 이상 보유자(64%) 순으로 높았다. 이번 조사는 지난 8월 17일부터 9월 10일까지 전국 운전면허 보유 성인 4866명(일반 소비자 2025명·구매 의향자 1518명·보유자 1808명, 중복 제외)을 대상으로 진행됐다. 전기차 미보유자 중 구매 의향 시점은 '2년 내' 17%, '2년 초과~5년 이내' 32%로 절반가량이 5년 내 진입 의사를 보였다. '5년 초과~10년 이내' 응답도 31%에 달해 중장기 잠재 수요가 두터운 것으로 분석됐다. 전기차 평균 구입 의향 가격은 일반 소비자 5173만 원, 구매 의향자 5656만 원, 보유자 5983만 원으로 조사됐다. 모든 집단에서 전년 대비 700만원 이상 오르며 가격 수용",
+   "pre": {
+    "cat": "market",
+    "group": "ev",
+    "entity": "",
+    "related": [],
+    "tags": [],
+    "grade": "C"
+   },
+   "status": "capped"
+  },
+  {
+   "cid": 121,
+   "title": "CMBLU highlights community participation in California long-duration non-lithium battery project for tribal and desert community resilience",
+   "url": "https://www.energy-storage.news/cmblu-highlights-community-participation-in-california-long-duration-non-lithium-battery-project-for-tribal-and-desert-community-resilience/",
+   "src": "energy-storage.news",
+   "date": "2026-11-24",
+   "rel": 3,
+   "lead": "Flow battery company CMBLU Energy and California public utility Imperial Irrigation District (IID) have announced a 10MW/100MWh energy storage project that will mark IID's first deployment of a non-lithium battery system.",
+   "pre": {
+    "cat": "market",
+    "group": "battery",
+    "entity": "",
+    "related": [],
+    "tags": [
+     "ESS"
+    ],
+    "grade": "C"
+   },
+   "status": "capped"
+  },
+  {
+   "cid": 122,
+   "title": "산업용 전기요금이 포항 철강·이차전지 목줄…지역차등제, ‘쇠락의 길’ 끊을 승부수",
+   "url": "https://www.hidomin.com/news/articleView.html?idxno=730722",
+   "src": "bing.com",
+   "date": "2026-11-24",
+   "rel": 2,
+   "lead": "이전 기사보기 다음 기사보기 산업용 전기요금이 포항 철강·이차전지 목줄…지역차등제, ‘쇠락의 길’ 끊을 승부수 가 가 기사의 본문 내용은 이 글자크기로 변경됩니다. 스크롤 이동 상태바 한은 포항본부 정책 보고서 “전기요금 10% 오르면 철강 1,867억 추가 부담” 경북 전력자급률 252%, 차등요금제 최대 수혜지로 포항 주력 산업이 전기요금에 목줄이 잡혀 있다. 한국은행 포항본부는 24일 ‘산업용 전기요금 인상에 따른 포항지역 주요 산업의 영향과 정책 대응방향’ 보고서(최태경 과장·윤호영 조사역·여소영 청년인턴)를 내놓았다. 산업용 전기요금이 10% 오르면 포항 철강업체의 추가 부담은 약 1867억원에 이른다. 업체별로는 포스코 552억원, 현대제철 906억원, 동국제강·동국씨엠 409억원이다. 문제는 이 부담이 전기를 ‘많이 써서’가 아니라 ‘단가가 올라서’ 생긴다는 점이다. 포항의 전력 사용량은 2020~2025년 큰 변화가 없었지만 전기요금 총액은 8712억원에서 1조6850억원으로 두 배 가까이 뛰었다. 철강은 포항 부가가치의 27.6%를 만드는데 전력은 57.9%를 쓴다. 이차전지 소재 업종도 부가가치 6.2%에 전력 사용 9.6%를 차지하는 전력 다소비 구조다. 산업용 전기요금 인상의 타격은 업체마다 다르다. 부생가스로 자체 발전을 하는 포스코는 한전 전기 의존도가 3.1%에 그쳐 영업이익 감소폭이 3.1%에 그친다. 반",
+   "pre": {
+    "cat": "market",
+    "group": "battery",
+    "entity": "",
+    "related": [],
+    "tags": [],
+    "grade": "C"
+   },
+   "status": "capped"
+  },
+  {
+   "cid": 123,
+   "title": "과기정통부, 차세대 이차전지 성과공유회 개최…원천기술 사업화 모색",
+   "url": "https://www.msn.com/ko-kr/news/other/%EA%B3%BC%EA%B8%B0%EC%A0%95%ED%86%B5%EB%B6%80-%EC%B0%A8%EC%84%B8%EB%8C%80-%EC%9D%B4%EC%B0%A8%EC%A0%84%EC%A7%80-%EC%84%B1%EA%B3%BC%EA%B3%B5%EC%9C%A0%ED%9A%8C-%EA%B0%9C%EC%B5%9C-%EC%9B%90%EC%B2%9C%EA%B8%B0%EC%88%A0-%EC%82%AC%EC%97%85%ED%99%94-%EB%AA%A8%EC%83%89/ar-AA2i5zGA",
+   "src": "bing.com",
+   "date": "2026-11-24",
+   "rel": 2,
+   "lead": "정부와 산·학·연이 차세대 이차전지 기술 경쟁력 확보를 위해 머리를 맞댔다. 인공지능(AI), 휴머노이드, 전기차 등 이차전지 활용 분야가 확대되는 가운데 산업계 기술 수요를 반영한 연구개발(R&D) 방향과 원천기술 사업화 방안을 논의했다. 과학기술정보통신부는 24일 서울 강남구 한국과학기술회관에서 한국연구재단, 한국과학기술연구원(KIST)과 함께 '202 ...",
+   "pre": {
+    "cat": "market",
+    "group": "ev",
+    "entity": "",
+    "related": [],
+    "tags": [],
+    "grade": "C"
+   },
+   "status": "capped"
+  },
+  {
+   "cid": 124,
+   "title": "US-made battery material set to power next-gen cells in Sila-Panasonic deal",
+   "url": "https://www.msn.com/en-us/news/other/us-made-battery-material-set-to-power-next-gen-cells-in-sila-panasonic-deal/ar-AA2i8rAz",
+   "src": "bing.com",
+   "date": "2026-11-24",
+   "rel": 2,
+   "lead": "Panasonic Energy has signed a multi-year agreement to buy silicon-carbon battery material from Sila’s ...",
+   "pre": {
+    "cat": "customer",
+    "group": "global",
+    "entity": "Panasonic Energy",
+    "related": [],
+    "tags": [],
+    "grade": "C"
+   },
+   "status": "capped"
+  },
+  {
+   "cid": 125,
+   "title": "\"전기차 미보유자 49%, 5년 내 구매 의향\" KAIDA, 2026 국내 전기차 시장 진단 조사 발표",
+   "url": "https://www.mobilitypost.co.kr/news/articleView.html?idxno=4776",
+   "src": "bing.com",
+   "date": "2026-11-24",
+   "rel": 2,
+   "lead": "이번 조사는 올해 8월17일부터 9월10일까지 전국 운전면허 보유 성인을 대상으로 이메일 및 모바일 설문 방식으로 진행했다. 운전면허를 보유한 일반 소비자 2,025명, 전기차 구매 의향자 1,518명, 전기차 보유자 1,808명이 참여했으며, 중복을 제외한 총 응답자는 4,866명이다. 소비자 59% \"전기차 관심 커졌다\"... 미보유자 49%는 5년 내 구매 의향 조사 결과 일반 소비자 중 1년 전보다 전기차에 대한 관심이 증가했다는 응답은 59%로, 2025년(26%)의 2배를 웃돌았다. 관심이 비슷하다는 응답은 34%, 감소했다는 응답은 7%로 나타났다. 집단별 관심 증가 비율은 월평균 가구소득 800만원 이상 집단에서 66%, 차량 2대 이상 보유자에서 64%, 수입차 보유자에서 65%, 전기차 보유자에서 73%로 상대적으로 높았다. 일반 소비자 중 전기차 미보유자를 대상으로 한 조사에서는 응답자의 49%가 5년 내 전기차를 구매할 의향이 있다고 답했다. 구체적인 희망 시점은 2년 내 17%, 2년 초과~5년 이내 32%, 5년 초과~10년 이내 31%로 집계됐다. 전기차 평균 구입 의향 가격은 일반 소비자 5,173만원, 전기차 구매 의향자 5,656만원, 전기차 보유자 5,983만원으로 나타났다. 특히 전기차 보유자의 평균 구입 의향 가격이 일반 소비자보다 800만원 이상 높았으며, 모든 그룹에서 평균 구입 의향 가격이 ",
+   "pre": {
+    "cat": "market",
+    "group": "ev",
+    "entity": "",
+    "related": [],
+    "tags": [],
+    "grade": "C"
+   },
+   "status": "capped"
+  },
+  {
+   "cid": 126,
+   "title": "Part 7 [ Storage Battery Revolution! Finding the Winners of 2030] | Toyota (7203) × Idemitsu Kosan (5019) — 1,200 km on All-Solid-State Batteries! Can They Beat China's ...",
+   "url": "https://note.com/kenkeninvest/n/n477b0c420313?hl=en",
+   "src": "bing.com",
+   "date": "2026-11-24",
+   "rel": 2,
+   "lead": "In Part 7 of the Storage Battery Revolution series, we look at all-solid-state batteries , which are widely expected to be the winning technology for next-generation EVs! The key players this time are Toyota Motor Corporation (7203) and Idemitsu Kosan (5019). The performance Toyota is aiming for is astounding. 🚗 Cruising Range: Approx. 1,200 km ⚡ Fast Charging: 10% to 80% in under 10 minutes 🔋 Approx. 1,500 km also in sight for future high-performance specs They are aiming for practical commercialization between 2027 and 2028. However, China's BYD has already launched an EV with a cruising range of 1,100 km in 2026. Furthermore, CATL has announced ultra-fast charging technology for existing ",
+   "pre": {
+    "cat": "customer",
+    "group": "global",
+    "entity": "BYD",
+    "related": [],
+    "tags": [
+     "전고체"
+    ],
+    "grade": "C"
+   },
+   "status": "capped"
+  },
+  {
+   "cid": 127,
+   "title": "Japan’s expanding BESS market and its uncertain progress",
+   "url": "https://www.energy-storage.news/japans-expanding-bess-market-and-its-uncertain-progress/",
+   "src": "energy-storage.news",
+   "date": "2026-11-24",
+   "rel": 3,
+   "lead": "As Japan’s battery storage market expands, BloombergNEF's Umer Sadiq discusses its nuances and uncertainties with ESN Premium.",
+   "pre": {
+    "cat": "market",
+    "group": "battery",
+    "entity": "",
+    "related": [],
+    "tags": [],
+    "grade": "C"
+   },
+   "status": "capped"
+  },
+  {
+   "cid": 128,
+   "title": "BYD Ti7 banned from the EU for copying the Land Rover Defender’s design",
+   "url": "https://electrek.co/2026/11/23/byd-ti7-banned-eu-land-rover-defender-design/",
+   "src": "bing.com",
+   "date": "2026-11-23",
+   "rel": 3,
+   "lead": "A Dutch court has barred BYD from selling or building its Ti7 SUV anywhere in the European Union after ruling that it infringes Jaguar Land Rover’s registered design for the Land Rover Defender. Breaking the injunction costs BYD €100,000 per day, up to €10 million. It’s a sharp turnaround from 10 days ago, when the same court in The Hague handed BYD an early win in the Defender copycat fight . BYD’s Hong Kong shares fell as much as 4% on Monday before closing 1.9% lower. The preliminary relief judge at the District Court of The Hague issued the ruling on Friday, November 20, in summary proceedings JLR brought against 11 BYD companies . JLR put six registered EU designs in front of the court.",
+   "pre": {
+    "cat": "customer",
+    "group": "global",
+    "entity": "BYD",
+    "related": [],
+    "tags": [],
+    "grade": "C"
+   },
+   "status": "capped"
+  },
+  {
+   "cid": 129,
+   "title": "‘Greater operational flexibility’: Australia’s AEMO leans on 5.3GW of new battery storage for summer",
+   "url": "https://www.energy-storage.news/greater-operational-flexibility-australias-aemo-leans-on-5-3gw-of-new-battery-storage-for-summer/",
+   "src": "energy-storage.news",
+   "date": "2026-11-23",
+   "rel": 3,
+   "lead": "BESS account for 5.3GW of the 8.4GW of new projects added to Australia's NEM since December 2025, according to AEMO.",
+   "pre": {
+    "cat": "market",
+    "group": "battery",
+    "entity": "",
+    "related": [],
+    "tags": [],
+    "grade": "C"
+   },
+   "status": "capped"
+  },
+  {
+   "cid": 130,
+   "title": "대전 로봇기업 트위니, 미국 공공조달 시장 진출",
+   "url": "https://www.wikitree.co.kr/articles/1177053",
+   "src": "bing.com",
+   "date": "2026-11-23",
+   "rel": 2,
+   "lead": "선호 출처로 추가하면 Google 주요 뉴스에 위키트리 기사가 더 자주 표시됩니다. [위키트리 대전=김지연 기자] 대전 로봇기업 트위니가 미국 지방정부 공공조달 시장에 진출했다. 대전일자리경제진흥원은 유성구에 본사를 둔 ㈜트위니가 미국 메릴랜드주 몽고메리 카운티의 공공조달에 성공해 자율주행 물류로봇 10대를 공급했다고 23일 밝혔다. 이번 공급은 대전시와 몽고메리 카운티 간 협력을 통해 지역 기업의 기술이 현지 공공시설에 도입된 첫 사례다. 트위니의 물류로봇 '나르고 60'은 카운티 내 어린이박물관과 요양시설, 직영 매장 등 3곳에 배치됐다. 어린이 체험 프로그램을 비롯해 식사·약 전달, 물류 작업 방문객 안내 등에 활용되며 6개월간 운영한다. 이번 성과는 조달청의 혁신제품 수출지원 사업과 대전시 북미통상사무소의 현지 기관 협력을 통해 이뤄졌다. 최재근 대전일자리경제진흥원장은 \"대전기업들이 해외 공공시장에 진출하고 판로를 넓힐 수 있도록 지원을 강화하겠다\"고 말했다.",
+   "pre": {
+    "cat": "market",
+    "group": "fa",
+    "entity": "",
+    "related": [],
+    "tags": [
+     "AMR"
+    ],
+    "grade": "C"
+   },
+   "status": "capped"
+  },
+  {
+   "cid": 131,
+   "title": "EV Battery Heating System Market To 2035: Cold-Climate EV Demand and Fast-Charging Expansion Support Growth - News and Statistics",
+   "url": "https://www.indexbox.io/blog/ev-battery-heating-system-market-forecast-to-2035-cold-climate-ev-adoption-and-fast-charging-buildout-drive-growth/",
+   "src": "IndexBox",
+   "date": "2026-11-28",
+   "rel": 2,
+   "lead": "Search across reports, market insights, and blog stories. Tell us where to send the sample and whether you want this report customized. Thank you. Our team will review your request and reply to your business email. Our team will review your request and route it to support@indexbox.io. According to the latest IndexBox report on the global EV Battery Heating System market , the market enters 2026 with broader demand fundamentals, more disciplined procurement behavior, and a more regionally diversified supply architecture. The global EV Battery Heating System market is entering a phase of structurally supported expansion as electric vehicle adoption spreads from mild to cold climates and as fas",
+   "pre": {
+    "cat": "market",
+    "group": "ev",
+    "entity": "",
+    "related": [],
+    "tags": [
+     "투자"
+    ],
+    "grade": "C"
+   },
+   "status": "capped"
+  },
+  {
+   "cid": 132,
+   "title": "BYD reshapes Europe strategy with move for ex-Smart factory",
+   "url": "https://www.autonews.com/byd/ane-byd-reshaped-europe-plans-french-smart-plant-1127/",
+   "src": "Automotive News",
+   "date": "2026-11-27",
+   "rel": 2,
+   "lead": "BYD reshapes Europe strategy with move for ex-Smart factory Automotive News",
+   "pre": {
+    "cat": "customer",
+    "group": "global",
+    "entity": "BYD",
+    "related": [],
+    "tags": [],
+    "grade": "C"
+   },
+   "status": "capped"
+  },
+  {
+   "cid": 133,
+   "title": "Global EV Sales Top 10: All Chinese Brands Except Tesla and Kia; Combined Share Hits 43%",
+   "url": "https://finance.biggo.com/news/6016df04-12c2-4680-ad20-0073868b13cd",
+   "src": "BigGo Finance",
+   "date": "2026-11-27",
+   "rel": 2,
+   "lead": "Chinese brands are rapidly tightening their grip on the global battery-electric vehicle (BEV) market. In the third quarter, eight of the top 10 selling brands were Chinese, with only Tesla and South Korea's Kia breaking in, pushing their combined share above 40%. According to market research firm TrendForce, global new energy vehicle (NEV) sales in the third quarter of 2026 totaled 5.79 million units, up 7.6% from a year earlier. NEVs cover BEVs, plug-in hybrid electric vehicles (PHEVs) and fuel-cell electric vehicles (FCEVs). Including hybrid electric vehicles (HEVs), electrified vehicles accounted for 35.2% of the overall auto market, the highest quarterly share on record. In the brand-lev",
+   "pre": {
+    "cat": "customer",
+    "group": "global",
+    "entity": "ACC",
+    "related": [],
+    "tags": [],
+    "grade": "C"
+   },
+   "status": "capped"
+  },
+  {
+   "cid": 134,
+   "title": "2035년 전기차 배터리 안전 벤트 시장 전망: 안전 규제와 전기차 플랫폼 출시가 성장 견인 - 뉴스 및 통계",
+   "url": "https://www.indexbox.io/ko/blog/ev-battery-safety-vents-market-forecast-to-2035-growth-driven-by-global-safety-mandates-and-ev-platform-launches/",
+   "src": "IndexBox",
+   "date": "2026-11-27",
+   "rel": 2,
+   "lead": "샘플을 받을 주소와 보고서 맞춤화가 필요한지 알려주세요. 감사합니다. 담당 팀이 요청을 검토한 후 업무용 이메일로 답변드리겠습니다. 담당 팀이 요청을 검토하여 support@indexbox.io로 전달합니다. 글로벌 전기차 배터리 안전 벤트 시장에 관한 IndexBox의 최신 보고서에 따르면, 전기차 배터리 안전 벤트 시장 은 2026년을 맞아 수요 기반이 한층 넓어지고 조달 행태가 보다 규율 있게 정비되며 공급 구조의 지역적 다변화가 진전된 상태로 진입했다. 전기차 배터리 안전 벤트 시장은 전기차 생산량과 규제 의무에 직접 연동되는 안전 필수 부품군으로, 재량적 소비와 무관한 성격을 지닌다. 이 수동형 부품은 열폭주 발생 시 리튬이온 배터리 셀에서 발생하는 가스를 배출하고 압력을 해소해 치명적 파손을 막는 핵심 역할을 한다. 수요는 UNECE R100과 GB 38031 같은 구속력 있는 안전 규제와 완성차 업체의 책임 관리에 의해 뒷받침되며, 이에 따라 경기 변동에 거의 영향을 받지 않는 고정 수요 시장이 형성되어 있다. 이 시장은 두 갈래 구조를 띤다. 하나는 수년간의 검증 주기를 거쳐 설계가 고정되는 대량 양산 완성차 프로그램이고, 다른 하나는 기존 차량과 고정형 저장장치의 개조 수요를 겨냥한 초기 단계의 애프터마켓이다. 공급망 진입은 엄격한 검증 부담으로 제한되며, 셀과 팩 설계 주기에 깊숙이 통합되고 자동차 등급의 신뢰성과 ",
+   "pre": {
+    "cat": "tech_policy",
+    "group": "all",
+    "entity": "",
+    "related": [],
+    "tags": [
+     "정책"
+    ],
+    "grade": "B",
+    "market_group": "battery"
+   },
+   "status": "capped"
+  },
+  {
+   "cid": 135,
+   "title": "Lead Intelligent Recognized in UN Global Compact Report for Its Globalization Practices, Empowering the Global Green Transition Through Advanced Equipment Manufacturing",
+   "url": "https://www.prnewswire.com/news-releases/lead-intelligent-recognized-in-un-global-compact-report-for-its-globalization-practices-empowering-the-global-green-transition-through-advanced-equipment-manufacturing-302951151.html",
+   "src": "PR Newswire",
+   "date": "2026-11-26",
+   "rel": 2,
+   "lead": "WUXI, China , Nov. 26, 2026 /PRNewswire/ -- The 2026 Report on the Globalization of Chinese Listed Companies, jointly released by the United Nations Global Compact (UNGC) and the China Association for Public Companies, was recently published. Lead Intelligent was selected as one of the 50 companies featured in the report for its case study, Driving the Global Green Transition in the New Energy Sector Through Advanced Equipment Manufacturing, for its approach to high-quality global expansion in advanced equipment manufacturing. Since launching its globalization strategy in 2018, Lead Intelligent has focused on new energy equipment, evolving from exporting standalone machines to delivering com",
+   "pre": {
+    "cat": "competitor",
+    "group": "grade_A",
+    "entity": "LEAD Intelligent",
+    "related": [],
+    "tags": [
+     "투자"
+    ],
+    "grade": "C"
+   },
+   "status": "published:2026-11-30-44"
+  },
+  {
+   "cid": 136,
+   "title": "ACC Votes Will Enable Future Interconnection of Over 13,000 MW of New Energy Generation",
+   "url": "https://realestatedaily-news.com/acc-votes-will-enable-future-interconnection-of-over-13000-mw-of-new-energy-generation/",
+   "src": "Real Estate Daily News",
+   "date": "2026-11-25",
+   "rel": 2,
+   "lead": "PHOENIX, Ariz. (Nov. 25, 2026) — Since January 2026, the Arizona Corporation Commission has voted on and approved several items that will help Arizona electric utilities continue to meet the ever-increasing projected energy demand. The Commission has approved several applications from developers of energy-related projects that will potentially lead to the expansion of Arizona’s power grid by an estimated 13,074 megawatts (MW) by way of new power generation capacity and critical grid infrastructure expected to be built in the future.  The Commission has compiled data since the beginning of the year by tracking Certificate of Environmental Compatibility (CEC) applications and votes.  The Commi",
+   "pre": {
+    "cat": "customer",
+    "group": "global",
+    "entity": "ACC",
+    "related": [],
+    "tags": [
+     "투자"
+    ],
+    "grade": "B"
+   },
+   "status": "capped"
+  },
+  {
+   "cid": 137,
+   "title": "삼성SDI 울산사업장, '2026 녹색경영 우수기업' 대상 수상",
+   "url": "https://www.newspim.com/news/view/20261125000288",
+   "src": "뉴스핌",
+   "date": "2026-11-25",
+   "rel": 4,
+   "lead": "오늘 남은 무료 질문 30 회\n    · 로그인 하면 하루 100회 본 콘텐츠는 투자 결과에 대한 법적 책임의 근거로 사용될 수 없습니다. 본 콘텐츠는 투자 결과에 대한 법적 책임의 근거로 사용될 수 없습니다. ! AI가 자동 생성한 요약으로 정확하지 않을 수 있어요. [서울=뉴스핌] 김지헌 기자= 삼성SDI는 울산사업장이 '2026 녹색경영 우수기업' 대상(기후에너지환경부 장관상)을 수상했다고 25일 밝혔다. 녹색경영 우수기업 시상은 기후에너지환경부와 한국환경산업기술원이 주관하는 정부 포상제도다. 삼성SDI 울산사업장은 탄소중립 실천과 자원 관리 등 환경경영 성과를 인정받아 우수 녹색기업 부문에서 최고상을 받았다. 울산사업장은 지난 1999년 이차전지 업계 최초로 녹색기업에 선정된 이후 올해까지 자격을 유지하고 있다. 특히 지난 4월 기후에너지환경부가 진행하는 물 절약 사업에서 민간기업 최초로 성과사업장에 선정됐다. 폐수 재이용률 90%를 달성하고 연간 약 7만4000㎥의 상수도 사용량을 절감하는 등 수자원 관리 성과를 인정받았다. 또 태양광 발전설비 운영과 에너지 효율 향상 설비 도입을 통해 연간 약 5000t의 온실가스 배출량을 감축하고 있다. 글로벌 인증업체 UL솔루션즈의 폐기물 매립 제로(ZWTL) 인증 최고등급인 '플래티넘'을 획득했으며 폐기물 재활용률도 99.9% 이상을 유지하고 있다. 삼성SDI는 다우존스 베스트 인 클",
+   "pre": {
+    "cat": "customer",
+    "group": "sdi",
+    "entity": "삼성SDI",
+    "related": [],
+    "tags": [
+     "투자"
+    ],
+    "grade": "B"
+   },
+   "status": "capped"
+  },
+  {
+   "cid": 138,
+   "title": "프랑스서 중국 전기차 신차 점유율이 2년새 반토막난 이유는",
+   "url": "https://www.yna.co.kr/view/AKR20261125055500003",
+   "src": "연합뉴스",
+   "date": "2026-11-25",
+   "rel": 4,
+   "lead": "(서울=연합뉴스) 장하나 기자 = 유럽연합(EU)이 최근 중국산 전기차에 상계관세를 부과하는 등 규제를 강화하는 가운데 유럽 주요 완성차 생산국 중 프랑스에서 중국산 전기차 점유율이 큰 폭으로 감소한 것으로 나타났다. 25일 글로벌 시장조사기관 벤치마크 미네랄 인텔리전스(BMI)에 따르면 프랑스 내 중국산 전기차 신차 점유율은 2023년 31.4%에서 2024년 16.4%, 2025년 13.4%로 불과 2년 만에 18.0%포인트 낮아졌다. 점유율이 반토막도 안되는 수준으로 내려간 것이다. 프랑스 내 전기차 신차 판매량이 2023년 29만8천522대에서 2025년 32만7천234대로 9.6% 증가하는 등 전기차 시장 규모는 확대됐지만 중국산 전기차 점유율은 줄어든 것이다. 이는 EU의 관세 부과와 프랑스 정부의 보조금 체계 개편 등이 작용했기 때문으로 풀이된다. EU는 2024년 10월 중국산 전기차에 대한 반보조금 조사를 실시한 결과를 바탕으로 중국산 전기차에 최대 45.3%의 관세를 부과하는 관세 장벽을 시행했다. EU는 중국 정부 보조금 수혜 규모 등에 따라 기존 10% 기본 관세에 추가로 상계관세를 더해 상하이자동차(SAIC) 등 조사에 협조하지 않은 기업은 45.3%, BYD는 27.0%, 지리자동차는 28.8%의 관세를 각각 적용했다. 프랑스 정부는 이에 앞서 2023년 12월 전기차 구매보조금 지급 요건을 강화하면서 차량 ",
+   "pre": {
+    "cat": "tech_policy",
+    "group": "all",
+    "entity": "",
+    "related": [],
+    "tags": [
+     "정책"
+    ],
+    "grade": "B",
+    "market_group": "ev"
+   },
+   "status": "capped"
+  },
+  {
+   "cid": 139,
+   "title": "China Battery Equipment Export Curbs Could Benefit Korean Suppliers - THE ELEC, Korea Electronics Industry Media",
+   "url": "https://www.thelec.net/news/articleView.html?idxno=15846",
+   "src": "THE ELEC, Korea Electronics Industry Media",
+   "date": "2026-11-24",
+   "rel": 4,
+   "lead": "Battery manufacturers in South Korea and abroad are expected to face greater difficulty sourcing Chinese-made equipment as Beijing prepares to require export licenses for battery manufacturing machinery. The potential impact on both battery cell producers and equipment suppliers is drawing industry attention. According to industry sources on Nov. 23, the Chinese government is preparing restrictions on exports of key battery manufacturing equipment. China's Ministry of Commerce and General Administration of Customs designated winders, stacking machines and electrolyte filling equipment as export-controlled items in October 2025. These are essential systems used in battery production. Implemen",
+   "pre": {
+    "cat": "market",
+    "group": "battery",
+    "entity": "",
+    "related": [],
+    "tags": [
+     "주액"
+    ],
+    "grade": "C"
+   },
+   "status": "capped"
+  },
+  {
+   "cid": 140,
+   "title": "산업부 장관: 인도네시아는 BYD 자동차 생산 및 수출 거점이 되어야 한다",
+   "url": "https://www.idnfinancials.com/kr/news/72149/%EC%82%B0%EC%97%85%EB%B6%80-%EC%9E%A5%EA%B4%80-%EC%9D%B8%EB%8F%84%EB%84%A4%EC%8B%9C%EC%95%84%EB%8A%94-byd-%EC%9E%90%EB%8F%99%EC%B0%A8-%EC%83%9D%EC%82%B0-%EB%B0%8F-%EC%88%98%EC%B6%9C-%EA%B1%B0%EC%A0%90%EC%9D%B4-%EB%90%98%EC%96%B4%EC%95%BC-%ED%95%9C%EB%8B%A4",
+   "src": "IDNFinancials",
+   "date": "2026-11-23",
+   "rel": 2,
+   "lead": "자카르타 – 무하마드 사르무지 산업부 장관은 BYD가 인도네시아에서 전기차 생산 투자를 강화하고 현지화를 늘릴 것을 촉구했다. 정부는 인도네시아가 전기차 시장일 뿐만 아니라 글로벌 자동차 공급망에서 중요한 역할을 하는 생산 거점으로 발전하기를 원한다. 이는 사르무지 장관이 수요일(11월 18일) 중국 선전의 BYD 본사와 생산 시설을 방문했을 때 언급한 내용이다. 이번 방문은 금요일(11월 13일) 서부 자바 수방에 위치한 PT BYD 인도네시아 공장을 방문한 후속 조치이며, 인도네시아 공업부 공식 웹사이트에서 인용한 내용이다. 이번 방문에서 사르무지 장관은 BYD 그룹 부사장 리우 쉐량(Liu Xueliang)을 포함한 BYD 경영진과 만났다. 회의에서는 투자 강화와 국가 자동차 산업 발전을 위한 협력에 대해 논의했다. 사르무지 장관은 BYD를 인도네시아 자동차 산업을 더욱 현대적이고 경쟁력 있으며 지속 가능하게 변화시키는 전략적 파트너라고 언급했다. 따라서 중국 기업의 투자는 국가 경제에 더 큰 부가가치를 제공할 것으로 기대된다. 사르무지 장관은 지난 금요일(11월 20일) 자카르타에서 “우리는 BYD가 인도네시아에 대한 투자 실현을 계속 늘리고 국내 부품 산업의 참여를 확대하도록 장려한다. 이를 통해 인도네시아는 전기차 시장일 뿐만 아니라 글로벌 자동차 공급망에서 중요한 역할을 하는 생산 거점으로 발전할 것”이라고 말했다. 그에",
+   "pre": {
+    "cat": "customer",
+    "group": "global",
+    "entity": "BYD",
+    "related": [],
+    "tags": [
+     "투자"
+    ],
+    "grade": "B"
+   },
+   "status": "capped"
+  },
+  {
+   "cid": 141,
+   "title": "미래산업 | 테스트핸들러 생산능력 확대, 2027년 HBM 신규 장비 진입이 관건",
+   "url": "https://contents.premium.naver.com/bilanxlyc/curiousir/contents/261123154313997ac",
+   "src": "네이버 프리미엄콘텐츠",
+   "date": "2026-11-23",
+   "rel": 2,
+   "lead": "미래산업 | 테스트핸들러 생산능력 확대, 2027년 HBM 신규 장비 진입이 관건 *해당 종합보고서는 11월 발간된 리포트들을 기준으로 작성되었습니다. • 2026년 9월 YILING TRADING과 530.7억원 규모의 반도체 검시장비 공급계약을 체결했고, 11월 보고서 기준 연중 공시계약 누적액이 약 1,400억원으로 증가했으며 아산 제2공장 가동으로 생산능력도 확대돼 2027년 장비 출하 증가의 기반 확보 • 2026년 상반기 매출액 515.4억원(+346.0% YoY), 영업이익 152.5억원(+1,047.3% YoY)을 기록하며 전년 연간 실적을 상회했고, 2027년에는 장비사업부 매출 1,944억원·영업이익 525억원으로 추가 성장 전망 • 중국 메모리 고객사의 투자 지속과 국내 HBM 장비 평가가 성장의 핵심 변수이며, HBM용 All-In-One Carrier·Quantum의 신규 수주와 글로벌 테스트장비 업체를 통한 고객 확대 가능성은 긍정적이지만 실제 양산계약과 지배구조 관련 위험 확인 필요 ① 530.7억원 신규계약과 아산 제2공장 가동, 수주 증가에 대응할 생산능력 확보 ​ • 2026년 9월 체결한 YILING TRADING향 530.7억원 공급계약의 납기는 2027년 5월로, 기존 계약과 함께 2027년 상반기 장비 매출의 기반을 형성 • 2026년 상반기 매출 중 중국 고객사 비중은 66.7%로 2025년 ",
+   "pre": {
+    "cat": "market",
+    "group": "semi",
+    "entity": "",
+    "related": [],
+    "tags": [
+     "투자",
+     "수주",
+     "실적"
+    ],
+    "grade": "A"
+   },
+   "status": "capped"
+  }
+ ]
+}

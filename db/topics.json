@@ -6398,96 +6398,386 @@
   },
   {
    "date": "2026-11-30",
-   "entity": "",
-   "cat": "market",
-   "group": "semi",
-   "h": "1년새 4배로 불어난 메모리 시장…올해 1조 달러 육박할 듯",
-   "nt": "1년새4배로불어난메모리시장올해1조달러육박할듯",
+   "entity": "삼성SDI",
+   "cat": "project",
+   "group": "all",
+   "h": "3차 ESS 중앙계약시장 삼성SDI 751MW(62.9%)·SK온 443MW(37.1%)",
+   "nt": "3차ess중앙계약시장삼성sdi751mw629sk온443mw371",
    "tk": [
-    "1년새",
-    "1조",
-    "4배로",
-    "달러",
-    "메모리",
-    "불어난",
-    "시장",
-    "올해",
-    "육박할"
+    "37",
+    "3차",
+    "443mw",
+    "62",
+    "751mw",
+    "ess",
+    "sk온",
+    "삼성sdi",
+    "중앙계약시장"
    ],
    "nums": [
-    "1년",
-    "1조",
-    "4배"
+    "1194MW",
+    "12월4일",
+    "37.1%",
+    "443MW",
+    "62.9%",
+    "7.08GWh",
+    "751MW"
    ],
-   "url": "https://www.yna.co.kr/view/AKR20261127140200003"
+   "url": "https://www.newsway.co.kr/news/view?ud=2026112710334450961"
+  },
+  {
+   "date": "2026-11-30",
+   "entity": "삼성SDI",
+   "cat": "project",
+   "group": "all",
+   "h": "삼성SDI, 3차 ESS 입찰전 '압승'···전체 물량 63% 수주",
+   "nt": "삼성sdi3차ess입찰전압승전체물량63수주",
+   "tk": [
+    "3차",
+    "63",
+    "ess",
+    "물량",
+    "삼성sdi",
+    "수주",
+    "압승",
+    "입찰전",
+    "전체"
+   ],
+   "nums": [
+    "1194MW",
+    "12월4일",
+    "63%",
+    "7.08GWh"
+   ],
+   "url": "https://www.newsway.co.kr/news/view?ud=2026112710334450961"
+  },
+  {
+   "date": "2026-11-30",
+   "entity": "SK온",
+   "cat": "project",
+   "group": "all",
+   "h": "SK온, 중앙계약시장 누적 727MW…3차 물량 서산 추가 전환 없이 공급",
+   "nt": "sk온중앙계약시장누적727mw3차물량서산추가전환없이공급",
+   "tk": [
+    "3차",
+    "727mw",
+    "sk온",
+    "공급",
+    "누적",
+    "물량",
+    "서산",
+    "없이",
+    "전환",
+    "중앙계약시장",
+    "추가"
+   ],
+   "nums": [
+    "2027년",
+    "284MW",
+    "50.3%",
+    "565MW",
+    "727MW"
+   ],
+   "url": "https://www.newsworks.co.kr/news/articleView.html?idxno=904708"
+  },
+  {
+   "date": "2026-11-30",
+   "entity": "SK온",
+   "cat": "project",
+   "group": "all",
+   "h": "SK온, 중앙계약시장 누적 수주 총 727MW…3차 입찰서 37% 확보",
+   "nt": "sk온중앙계약시장누적수주총727mw3차입찰서37확보",
+   "tk": [
+    "37",
+    "3차",
+    "727mw",
+    "sk온",
+    "누적",
+    "수주",
+    "입찰서",
+    "중앙계약시장",
+    "확보"
+   ],
+   "nums": [
+    "2027년",
+    "284MW",
+    "37%",
+    "50.3%",
+    "565MW",
+    "727MW"
+   ],
+   "url": "https://www.newsworks.co.kr/news/articleView.html?idxno=904708"
+  },
+  {
+   "date": "2026-11-30",
+   "entity": "삼성SDI",
+   "cat": "customer",
+   "group": "sdi",
+   "h": "삼성SDI SPE 4개 라인 중 3개 ESS 전환…2028년부터 생산능력 부족 전망",
+   "nt": "삼성sdispe4개라인중3개ess전환2028년부터생산능력부족전망",
+   "tk": [
+    "2028년부터",
+    "3개",
+    "4개",
+    "ess",
+    "spe",
+    "라인",
+    "부족",
+    "삼성sdi",
+    "생산능력",
+    "전망",
+    "전환"
+   ],
+   "nums": [
+    "1개",
+    "2028년",
+    "2개",
+    "3개",
+    "4개"
+   ],
+   "url": "https://dealsite.co.kr/articles/173526"
+  },
+  {
+   "date": "2026-11-30",
+   "entity": "삼성SDI",
+   "cat": "customer",
+   "group": "sdi",
+   "h": "[배터리 ESS 빌드업] [삼성SDI] 美 주문 몰리는데 남은 전기차 라인 유지·전환 갈림길",
+   "nt": "배터리ess빌드업삼성sdi주문몰리는데남은전기차라인유지전환갈림길",
+   "tk": [
+    "ess",
+    "갈림길",
+    "남은",
+    "라인",
+    "몰리는데",
+    "배터리",
+    "빌드업",
+    "삼성sdi",
+    "유지",
+    "전기차",
+    "전환",
+    "주문"
+   ],
+   "nums": [
+    "1개",
+    "2개"
+   ],
+   "url": "https://dealsite.co.kr/articles/173526"
+  },
+  {
+   "date": "2026-11-30",
+   "entity": "삼성SDI",
+   "cat": "customer",
+   "group": "sdi",
+   "h": "한국, 전고체 특허 출원 일본 추월…삼성SDI가 한국 출원 3분의 1 이상",
+   "nt": "한국전고체특허출원일본추월삼성sdi가한국출원3분의1이상",
+   "tk": [
+    "3분의",
+    "삼성sdi가",
+    "이상",
+    "일본",
+    "전고체",
+    "추월",
+    "출원",
+    "특허",
+    "한국"
+   ],
+   "nums": [
+    "2배"
+   ],
+   "url": "https://www.lkp.news/news/articleView.html?idxno=86585"
+  },
+  {
+   "date": "2026-11-30",
+   "entity": "삼성SDI",
+   "cat": "customer",
+   "group": "sdi",
+   "h": "삼성SDI 전고체 배터리 특허, 토요타 제치고 글로벌 출원 1위",
+   "nt": "삼성sdi전고체배터리특허토요타제치고글로벌출원1위",
+   "tk": [
+    "1위",
+    "글로벌",
+    "배터리",
+    "삼성sdi",
+    "전고체",
+    "제치고",
+    "출원",
+    "토요타",
+    "특허"
+   ],
+   "nums": [
+    "2배"
+   ],
+   "url": "https://www.lkp.news/news/articleView.html?idxno=86585"
   },
   {
    "date": "2026-11-30",
    "entity": "LG에너지솔루션",
-   "cat": "project",
-   "group": "all",
-   "h": "반도체업계, 정부에 美 투자세액공제 35% 연장 요청 '촉구'",
-   "nt": "반도체업계정부에투자세액공제35연장요청촉구",
+   "cat": "customer",
+   "group": "lgensol",
+   "h": "LG엔솔, 폴란드 브로츠와프 46시리즈 12GWh 라인 개조 착수",
+   "nt": "lg엔솔폴란드브로츠와프46시리즈12gwh라인개조착수",
    "tk": [
-    "35",
-    "반도체업계",
-    "연장",
-    "요청",
-    "정부에",
-    "촉구",
-    "투자세액공제"
+    "12gwh",
+    "46시리즈",
+    "lg엔솔",
+    "개조",
+    "라인",
+    "브로츠와프",
+    "착수",
+    "폴란드"
    ],
    "nums": [
-    "35%"
+    "12GWh",
+    "2028년",
+    "2029년",
+    "9000만"
    ],
-   "url": "https://www.industrynews.co.kr/news/articleView.html?idxno=90370"
+   "url": "https://www.creditnews.kr/news/articleView.html?idxno=33002"
   },
   {
    "date": "2026-11-30",
-   "entity": "",
-   "cat": "market",
-   "group": "ev",
-   "h": "금리 또 올랐는데 만기 도래…석화 단기 차환, 배터리 ESS 전환",
-   "nt": "금리또올랐는데만기도래석화단기차환배터리ess전환",
+   "entity": "LG에너지솔루션",
+   "cat": "customer",
+   "group": "lgensol",
+   "h": "LG엔솔, 연 12GWh 폴란드 '46시리즈' 라인 개조 착수",
+   "nt": "lg엔솔연12gwh폴란드46시리즈라인개조착수",
    "tk": [
+    "12gwh",
+    "46시리즈",
+    "lg엔솔",
+    "개조",
+    "라인",
+    "착수",
+    "폴란드"
+   ],
+   "nums": [
+    "12GWh",
+    "2028년",
+    "2029년",
+    "9000만"
+   ],
+   "url": "https://www.creditnews.kr/news/articleView.html?idxno=33002"
+  },
+  {
+   "date": "2026-11-30",
+   "entity": "LG에너지솔루션",
+   "cat": "customer",
+   "group": "lgensol",
+   "h": "LG엔솔, 中 ESS SI 1위 하이퍼스트롱과 협약…버테크 애리조나 설비 증설",
+   "nt": "lg엔솔esssi1위하이퍼스트롱과협약버테크애리조나설비증설",
+   "tk": [
+    "1위",
     "ess",
-    "금리",
-    "단기",
-    "도래",
-    "만기",
-    "배터리",
-    "석화",
-    "올랐는데",
-    "전환",
-    "차환"
+    "lg엔솔",
+    "si",
+    "버테크",
+    "설비",
+    "애리조나",
+    "증설",
+    "하이퍼스트롱과",
+    "협약"
    ],
-   "nums": [],
-   "url": "https://www.msn.com/ko-kr/money/%EA%B2%BD%EC%A0%9C/%EA%B8%88%EB%A6%AC-%EB%98%90-%EC%98%AC%EB%9E%90%EB%8A%94%EB%8D%B0-%EB%A7%8C%EA%B8%B0-%EB%8F%84%EB%9E%98-%EC%84%9D%ED%99%94-%EB%8B%A8%EA%B8%B0-%EC%B0%A8%ED%99%98-%EB%B0%B0%ED%84%B0%EB%A6%AC-ess-%EC%A0%84%ED%99%98/ar-AA2ikQpq"
+   "nums": [
+    "1만"
+   ],
+   "url": "https://www.ceojhn.com/news/articleView.html?idxno=11094"
   },
   {
    "date": "2026-11-30",
-   "entity": "",
-   "cat": "market",
-   "group": "battery",
-   "h": "Fluence claims US production delays under control in first earnings call under transformation strategy",
-   "nt": "fluenceclaimsusproductiondelaysundercont",
+   "entity": "LG에너지솔루션",
+   "cat": "customer",
+   "group": "lgensol",
+   "h": "김동명 LG에너지솔루션 사장, 中 ESS 1위 하이퍼스트롱과 전략협력…美 애리조나 거점도 증설",
+   "nt": "김동명lg에너지솔루션사장ess1위하이퍼스트롱과전략협력애리조나거점도증설",
    "tk": [
-    "call",
-    "claims",
-    "control",
-    "delays",
-    "earnings",
-    "first",
-    "fluence",
-    "in",
-    "production",
-    "strategy",
-    "transformation",
-    "under",
-    "us"
+    "1위",
+    "ess",
+    "lg에너지솔루션",
+    "거점도",
+    "김동명",
+    "사장",
+    "애리조나",
+    "전략협력",
+    "증설",
+    "하이퍼스트롱과"
    ],
-   "nums": [],
-   "url": "https://www.energy-storage.news/fluence-claims-us-production-delays-under-control-in-first-earnings-call-under-transformation-strategy/"
+   "nums": [
+    "1만"
+   ],
+   "url": "https://www.ceojhn.com/news/articleView.html?idxno=11094"
+  },
+  {
+   "date": "2026-11-30",
+   "entity": "LG에너지솔루션",
+   "cat": "customer",
+   "group": "lgensol",
+   "h": "LG엔솔 오창 BBU용 2170 LFP 2027년 2분기 양산…삼성SDI 말레이 6월",
+   "nt": "lg엔솔오창bbu용2170lfp2027년2분기양산삼성sdi말레이6월",
+   "tk": [
+    "2027년",
+    "2170",
+    "2분기",
+    "6월",
+    "bbu용",
+    "lfp",
+    "lg엔솔",
+    "말레이",
+    "삼성sdi",
+    "양산",
+    "오창"
+   ],
+   "nums": [
+    "2027년",
+    "2분기"
+   ],
+   "url": "https://news.jkn.co.kr/post/1127040"
+  },
+  {
+   "date": "2026-11-30",
+   "entity": "LG에너지솔루션",
+   "cat": "customer",
+   "group": "lgensol",
+   "h": "LG엔솔 2027년 2분기 BBU용 LFP 양산…오창 라인 활용",
+   "nt": "lg엔솔2027년2분기bbu용lfp양산오창라인활용",
+   "tk": [
+    "2027년",
+    "2분기",
+    "bbu용",
+    "lfp",
+    "lg엔솔",
+    "라인",
+    "양산",
+    "오창",
+    "활용"
+   ],
+   "nums": [
+    "2027년",
+    "2분기"
+   ],
+   "url": "https://news.jkn.co.kr/post/1127040"
+  },
+  {
+   "date": "2026-11-30",
+   "entity": "Tata Agratas",
+   "cat": "customer",
+   "group": "global",
+   "h": "타타 Agratas 영국 기가팩토리, 5개월 새 두 번째 시공사 이탈",
+   "nt": "타타agratas영국기가팩토리5개월새두번째시공사이탈",
+   "tk": [
+    "5개월",
+    "agratas",
+    "기가팩토리",
+    "번째",
+    "시공사",
+    "영국",
+    "이탈",
+    "타타"
+   ],
+   "nums": [
+    "5개월"
+   ],
+   "url": "https://www.theguardian.com/business/2026/nov/23/flagship-uk-gigafactory-turmoil-loses-second-builder"
   },
   {
    "date": "2026-11-30",
@@ -6516,236 +6806,166 @@
   },
   {
    "date": "2026-11-30",
-   "entity": "삼성SDI",
-   "cat": "project",
-   "group": "all",
-   "h": "역대 최대 ESS 입찰 승자는 삼성SDI…SK온도 37% 확보",
-   "nt": "역대최대ess입찰승자는삼성sdisk온도37확보",
-   "tk": [
-    "37",
-    "ess",
-    "sk온도",
-    "삼성sdi",
-    "승자는",
-    "역대",
-    "입찰",
-    "최대",
-    "확보"
-   ],
-   "nums": [
-    "37%",
-    "63%"
-   ],
-   "url": "https://magazine.hankyung.com/business/article/202611285728b"
-  },
-  {
-   "date": "2026-11-30",
-   "entity": "SK온",
-   "cat": "project",
-   "group": "all",
-   "h": "SK온, 중앙계약시장 누적 수주 총 727MW…3차 입찰서 37% 확보",
-   "nt": "sk온중앙계약시장누적수주총727mw3차입찰서37확보",
-   "tk": [
-    "37",
-    "3차",
-    "727mw",
-    "sk온",
-    "누적",
-    "수주",
-    "입찰서",
-    "중앙계약시장",
-    "확보"
-   ],
-   "nums": [
-    "37%",
-    "727MW"
-   ],
-   "url": "https://www.newsworks.co.kr/news/articleView.html?idxno=904708"
-  },
-  {
-   "date": "2026-11-30",
-   "entity": "LG에너지솔루션",
-   "cat": "project",
-   "group": "all",
-   "h": "‘2조 ESS 입찰’ 삼성SDI 63%·SK온 37% 양분…LG엔솔은 숨고르기",
-   "nt": "2조ess입찰삼성sdi63sk온37양분lg엔솔은숨고르기",
-   "tk": [
-    "2조",
-    "37",
-    "63",
-    "ess",
-    "lg엔솔은",
-    "sk온",
-    "삼성sdi",
-    "숨고르기",
-    "양분",
-    "입찰"
-   ],
-   "nums": [
-    "2조",
-    "37%",
-    "60%",
-    "63%"
-   ],
-   "url": "https://www.newsian.co.kr/news/articleView.html?idxno=102158"
-  },
-  {
-   "date": "2026-11-30",
-   "entity": "삼성SDI",
-   "cat": "project",
-   "group": "all",
-   "h": "삼성SDI, 3차 ESS 입찰전 '압승'···전체 물량 63% 수주",
-   "nt": "삼성sdi3차ess입찰전압승전체물량63수주",
-   "tk": [
-    "3차",
-    "63",
-    "ess",
-    "물량",
-    "삼성sdi",
-    "수주",
-    "압승",
-    "입찰전",
-    "전체"
-   ],
-   "nums": [
-    "30%",
-    "63%",
-    "7.08GWh"
-   ],
-   "url": "https://www.newsway.co.kr/news/view?ud=2026112710334450961"
-  },
-  {
-   "date": "2026-11-30",
-   "entity": "현대무벡스",
-   "cat": "competitor",
-   "group": "grade_B",
-   "h": "수주잔고 5000억원 돌파…현대무벡스, 수익성 개선 '속도'",
-   "nt": "수주잔고5000억원돌파현대무벡스수익성개선속도",
-   "tk": [
-    "5000억원",
-    "개선",
-    "돌파",
-    "속도",
-    "수익성",
-    "수주잔고",
-    "현대무벡스"
-   ],
-   "nums": [
-    "5000억"
-   ],
-   "url": "https://daily.hankooki.com/news/articleView.html?idxno=1428912"
-  },
-  {
-   "date": "2026-11-30",
-   "entity": "",
-   "cat": "tech_policy",
-   "group": "all",
-   "h": "반도체 관세 리스크 재부상…삼성·SK 내년 셈법 '안갯속'",
-   "nt": "반도체관세리스크재부상삼성sk내년셈법안갯속",
-   "tk": [
-    "sk",
-    "관세",
-    "내년",
-    "리스크",
-    "반도체",
-    "삼성",
-    "셈법",
-    "안갯속",
-    "재부상"
-   ],
-   "nums": [],
-   "url": "https://www.yna.co.kr/view/AKR20261128000200003"
-  },
-  {
-   "date": "2026-11-30",
-   "entity": "",
-   "cat": "market",
-   "group": "battery",
-   "h": "Sany unveils autonomous electric construction machinery",
-   "nt": "sanyunveilsautonomouselectricconstructio",
-   "tk": [
-    "autonomous",
-    "construction",
-    "electric",
-    "machinery",
-    "sany",
-    "unveils"
-   ],
-   "nums": [
-    "2026"
-   ],
-   "url": "https://www.electrive.com/2026/11/28/sany-unveils-autonomous-electric-construction-machinery/"
-  },
-  {
-   "date": "2026-11-30",
-   "entity": "",
-   "cat": "market",
-   "group": "semi",
-   "h": "[단독] “동서울변환소 증설 성난 민심 달래자”…감일지구 가구당 年10만원 더 받는다",
-   "nt": "단독동서울변환소증설성난민심달래자감일지구가구당10만원더받는다",
-   "tk": [
-    "10만원",
-    "가구당",
-    "감일지구",
-    "단독",
-    "달래자",
-    "동서울변환소",
-    "민심",
-    "받는다",
-    "성난",
-    "증설"
-   ],
-   "nums": [
-    "10만",
-    "20만",
-    "30만",
-    "50%"
-   ],
-   "url": "https://www.mk.co.kr/news/economy/12220664"
-  },
-  {
-   "date": "2026-11-30",
-   "entity": "삼성SDI",
+   "entity": "BYD",
    "cat": "customer",
-   "group": "sdi",
-   "h": "\"2027년 양산\"⋯삼성SDI, '게임 체인저' 전고체 배터리 승부수",
-   "nt": "2027년양산삼성sdi게임체인저전고체배터리승부수",
+   "group": "global",
+   "h": "네덜란드 법원, BYD Ti7 EU 내 판매·생산 금지…디펜더 디자인 침해",
+   "nt": "네덜란드법원bydti7eu내판매생산금지디펜더디자인침해",
    "tk": [
-    "2027년",
-    "게임",
-    "배터리",
-    "삼성sdi",
-    "승부수",
-    "양산",
-    "전고체",
-    "체인저"
+    "byd",
+    "eu",
+    "ti7",
+    "금지",
+    "네덜란드",
+    "디자인",
+    "디펜더",
+    "법원",
+    "생산",
+    "침해",
+    "판매"
    ],
    "nums": [
-    "2027년"
+    "1000만",
+    "10만"
    ],
-   "url": "https://www.inews24.com/view/drld/1830077"
+   "url": "https://electrek.co/2026/11/23/byd-ti7-banned-eu-land-rover-defender-design/"
   },
   {
    "date": "2026-11-30",
-   "entity": "",
-   "cat": "market",
-   "group": "battery",
-   "h": "Jula Logistics orders 20 more battery-electric trucks from Scania",
-   "nt": "julalogisticsorders20morebatteryelectric",
+   "entity": "BYD",
+   "cat": "customer",
+   "group": "global",
+   "h": "BYD Ti7 banned from the EU for copying the Land Rover Defender’s design",
+   "nt": "bydti7bannedfromtheeuforcopyingthelandro",
    "tk": [
-    "20",
-    "battery",
-    "electric",
+    "banned",
+    "byd",
+    "copying",
+    "defender",
+    "design",
+    "eu",
+    "for",
     "from",
-    "jula",
-    "logistics",
-    "more",
-    "orders",
-    "scania",
-    "trucks"
+    "land",
+    "rover",
+    "the",
+    "ti7"
+   ],
+   "nums": [
+    "1000만",
+    "10만"
+   ],
+   "url": "https://electrek.co/2026/11/23/byd-ti7-banned-eu-land-rover-defender-design/"
+  },
+  {
+   "date": "2026-11-30",
+   "entity": "BYD",
+   "cat": "customer",
+   "group": "global",
+   "h": "BYD, 옛 스마트 공장 확보 추진…유럽 전략 재편",
+   "nt": "byd옛스마트공장확보추진유럽전략재편",
+   "tk": [
+    "byd",
+    "공장",
+    "스마트",
+    "유럽",
+    "재편",
+    "전략",
+    "추진",
+    "확보"
    ],
    "nums": [],
-   "url": "https://www.electrive.com/2026/11/27/jula-logistics-orders-20-more-battery-electric-trucks-from-scania/"
+   "url": "https://www.autonews.com/byd/ane-byd-reshaped-europe-plans-french-smart-plant-1127/"
+  },
+  {
+   "date": "2026-11-30",
+   "entity": "BYD",
+   "cat": "customer",
+   "group": "global",
+   "h": "BYD reshapes Europe strategy with move for ex-Smart factory",
+   "nt": "bydreshapeseuropestrategywithmoveforexsm",
+   "tk": [
+    "byd",
+    "europe",
+    "ex",
+    "factory",
+    "for",
+    "move",
+    "reshapes",
+    "smart",
+    "strategy",
+    "with"
+   ],
+   "nums": [],
+   "url": "https://www.autonews.com/byd/ane-byd-reshaped-europe-plans-french-smart-plant-1127/"
+  },
+  {
+   "date": "2026-11-30",
+   "entity": "EVE",
+   "cat": "customer",
+   "group": "global",
+   "h": "EVE에너지, 삼원계 생산능력 LFP로 전환…친트파워는 UPS 공장",
+   "nt": "eve에너지삼원계생산능력lfp로전환친트파워는ups공장",
+   "tk": [
+    "eve에너지",
+    "lfp로",
+    "ups",
+    "공장",
+    "삼원계",
+    "생산능력",
+    "전환",
+    "친트파워는"
+   ],
+   "nums": [],
+   "url": "https://www.energy-storage.news/chinese-listed-energy-storage-firms-chint-power-eve-energy-announce-ups-lfp-capacity-additions/"
+  },
+  {
+   "date": "2026-11-30",
+   "entity": "EVE",
+   "cat": "customer",
+   "group": "global",
+   "h": "Chinese listed energy storage firms Chint Power, EVE Energy announce UPS, LFP capacity additions",
+   "nt": "chineselistedenergystoragefirmschintpowe",
+   "tk": [
+    "additions",
+    "announce",
+    "capacity",
+    "chinese",
+    "chint",
+    "energy",
+    "eve",
+    "firms",
+    "lfp",
+    "listed",
+    "power",
+    "storage",
+    "ups"
+   ],
+   "nums": [],
+   "url": "https://www.energy-storage.news/chinese-listed-energy-storage-firms-chint-power-eve-energy-announce-ups-lfp-capacity-additions/"
+  },
+  {
+   "date": "2026-11-30",
+   "entity": "CATL",
+   "cat": "customer",
+   "group": "global",
+   "h": "CATL, 승용차용 100kWh '30#' 교환식 배터리 공개…1분 내 교환",
+   "nt": "catl승용차용100kwh30교환식배터리공개1분내교환",
+   "tk": [
+    "100kwh",
+    "1분",
+    "30",
+    "catl",
+    "공개",
+    "교환",
+    "교환식",
+    "배터리",
+    "승용차용"
+   ],
+   "nums": [
+    "100kWh"
+   ],
+   "url": "https://www.electrive.com/2026/11/27/catl-introduces-100kwh-30-swappable-battery-for-passenger-cars/"
   },
   {
    "date": "2026-11-30",
@@ -6772,93 +6992,75 @@
   },
   {
    "date": "2026-11-30",
-   "entity": "LG에너지솔루션",
-   "cat": "customer",
-   "group": "lgensol",
-   "h": "LG엔솔 2027년 2분기 BBU용 LFP 양산…오창 라인 활용",
-   "nt": "lg엔솔2027년2분기bbu용lfp양산오창라인활용",
+   "entity": "현대무벡스",
+   "cat": "competitor",
+   "group": "grade_B",
+   "h": "현대무벡스 3분기 수주잔고 5156억…물류자동화 4609억",
+   "nt": "현대무벡스3분기수주잔고5156억물류자동화4609억",
    "tk": [
-    "2027년",
-    "2분기",
-    "bbu용",
-    "lfp",
-    "lg엔솔",
-    "라인",
-    "양산",
-    "오창",
-    "활용"
+    "3분기",
+    "4609억",
+    "5156억",
+    "물류자동화",
+    "수주잔고",
+    "현대무벡스"
    ],
    "nums": [
-    "2027년",
-    "2분기"
+    "35.9%",
+    "3818억",
+    "3분기",
+    "43억",
+    "4609억",
+    "5156억",
+    "9.3%",
+    "938억"
    ],
-   "url": "https://news.jkn.co.kr/post/1127040"
+   "url": "https://daily.hankooki.com/news/articleView.html?idxno=1428912"
   },
   {
    "date": "2026-11-30",
-   "entity": "EVE",
-   "cat": "customer",
-   "group": "global",
-   "h": "[SMM 플래시] 전고체 배터리, 로봇·저고도 응용 분야부터 양산 경쟁 돌입",
-   "nt": "smm플래시전고체배터리로봇저고도응용분야부터양산경쟁돌입",
+   "entity": "현대무벡스",
+   "cat": "competitor",
+   "group": "grade_B",
+   "h": "수주잔고 5000억원 돌파…현대무벡스, 수익성 개선 '속도'",
+   "nt": "수주잔고5000억원돌파현대무벡스수익성개선속도",
    "tk": [
-    "smm",
-    "경쟁",
-    "돌입",
-    "로봇",
-    "배터리",
-    "분야부터",
-    "양산",
-    "응용",
-    "저고도",
-    "전고체",
-    "플래시"
+    "5000억원",
+    "개선",
+    "돌파",
+    "속도",
+    "수익성",
+    "수주잔고",
+    "현대무벡스"
    ],
-   "nums": [],
-   "url": "https://news.metal.com/ko/newscontent/MJVYSOYN72SZ7EWAL42EFIWB4SA76J4SGIHKDWI-smm-%ED%94%8C%EB%9E%98%EC%8B%9C-%EC%A0%84%EA%B3%A0%EC%B2%B4-%EB%B0%B0%ED%84%B0%EB%A6%AC-%EB%A1%9C%EB%B4%87%C2%B7%EC%A0%80%EA%B3%A0%EB%8F%84-%EC%9D%91%EC%9A%A9-%EB%B6%84%EC%95%BC%EB%B6%80%ED%84%B0-%EC%96%91%EC%82%B0-%EA%B2%BD%EC%9F%81-%EB%8F%8C%EC%9E%85"
+   "nums": [
+    "35.9%",
+    "3818억",
+    "3분기",
+    "43억",
+    "5000억",
+    "9.3%",
+    "938억"
+   ],
+   "url": "https://daily.hankooki.com/news/articleView.html?idxno=1428912"
   },
   {
    "date": "2026-11-30",
-   "entity": "",
-   "cat": "market",
-   "group": "battery",
-   "h": "스즈키, 中 핵심광물 의존 탈피해 ‘희귀금속 없는 LFP 배터리’ 양산 승부수",
-   "nt": "스즈키핵심광물의존탈피해희귀금속없는lfp배터리양산승부수",
+   "entity": "피엔티",
+   "cat": "competitor",
+   "group": "grade_B",
+   "h": "피엔티, 동박·LFP 소재·셀 신사업 추진",
+   "nt": "피엔티동박lfp소재셀신사업추진",
    "tk": [
     "lfp",
-    "배터리",
-    "스즈키",
-    "승부수",
-    "양산",
-    "없는",
-    "의존",
-    "탈피해",
-    "핵심광물",
-    "희귀금속"
+    "동박",
+    "소재",
+    "신사업",
+    "추진",
+    "피엔티"
    ],
    "nums": [],
-   "url": "https://www.msn.com/ko-kr/news/other/%EC%8A%A4%EC%A6%88%ED%82%A4-%E4%B8%AD-%ED%95%B5%EC%8B%AC%EA%B4%91%EB%AC%BC-%EC%9D%98%EC%A1%B4-%ED%83%88%ED%94%BC%ED%95%B4-%ED%9D%AC%EA%B7%80%EA%B8%88%EC%86%8D-%EC%97%86%EB%8A%94-lfp-%EB%B0%B0%ED%84%B0%EB%A6%AC-%EC%96%91%EC%82%B0-%EC%8A%B9%EB%B6%80%EC%88%98/ar-AA2ijiCi"
-  },
-  {
-   "date": "2026-11-30",
-   "entity": "",
-   "cat": "tech_policy",
-   "group": "all",
-   "h": "中은 국가가 뛰는데…韓 반도체 지원책, 현장에선 체감할까[C쇼크, 벼랑 끝 K산업｜반도체]⑦",
-   "nt": "은국가가뛰는데반도체지원책현장에선체감할까c쇼크벼랑끝k산업반도체",
-   "tk": [
-    "c쇼크",
-    "k산업",
-    "국가가",
-    "뛰는데",
-    "반도체",
-    "벼랑",
-    "지원책",
-    "체감할까",
-    "현장에선"
-   ],
-   "nums": [],
-   "url": "https://view.asiae.co.kr/article/2026112610514336816"
+   "url": "https://www.msn.com/ko-kr/news/other/%EC%84%B1%EC%9E%A5%EC%84%B8-%EA%BA%BE%EC%9D%B8-%ED%94%BC%EC%97%94%ED%8B%B0-%EB%8F%99%EB%B0%95-lfp-%EC%8A%B9%EB%B6%80%EC%88%98-%ED%86%B5%ED%95%A0%EA%B9%8C/ar-AA2ij4Mt"
   },
   {
    "date": "2026-11-30",
@@ -6882,30 +7084,359 @@
   {
    "date": "2026-11-30",
    "entity": "",
-   "cat": "market",
-   "group": "battery",
-   "h": "Mercedes-Benz GLA test drive: compact SUV with 800-volt architecture and two-tonne towing capacity",
-   "nt": "mercedesbenzglatestdrivecompactsuvwith80",
+   "cat": "tech_policy",
+   "group": "all",
+   "h": "中 상무부, 배터리 제조장비 수출허가제 준비…해외 셀 공장 조달 영향",
+   "nt": "상무부배터리제조장비수출허가제준비해외셀공장조달영향",
    "tk": [
-    "800",
-    "and",
-    "architecture",
-    "benz",
-    "capacity",
-    "compact",
-    "drive",
-    "gla",
-    "mercedes",
-    "suv",
-    "test",
-    "tonne",
-    "towing",
-    "two",
-    "volt",
-    "with"
+    "공장",
+    "배터리",
+    "상무부",
+    "수출허가제",
+    "영향",
+    "제조장비",
+    "조달",
+    "준비",
+    "해외"
    ],
    "nums": [],
-   "url": "https://www.electrive.com/2026/11/26/mercedes-benz-gla-test-drive-compact-suv-with-800-volt-architecture-and-two-tonne-towing-capacity/"
+   "url": "https://www.thelec.net/news/articleView.html?idxno=15846"
+  },
+  {
+   "date": "2026-11-30",
+   "entity": "",
+   "cat": "tech_policy",
+   "group": "all",
+   "h": "China Battery Equipment Export Curbs Could Benefit Korean Suppliers - THE ELEC, Korea Electronics Industry Media",
+   "nt": "chinabatteryequipmentexportcurbscouldben",
+   "tk": [
+    "battery",
+    "benefit",
+    "china",
+    "could",
+    "curbs",
+    "elec",
+    "electronics",
+    "equipment",
+    "export",
+    "industry",
+    "korea",
+    "korean",
+    "media",
+    "suppliers",
+    "the"
+   ],
+   "nums": [],
+   "url": "https://www.thelec.net/news/articleView.html?idxno=15846"
+  },
+  {
+   "date": "2026-11-30",
+   "entity": "",
+   "cat": "tech_policy",
+   "group": "all",
+   "h": "반도체업계, 美 35% 투자세액공제 내년 이후 착공분 연장 협의 요청",
+   "nt": "반도체업계35투자세액공제내년이후착공분연장협의요청",
+   "tk": [
+    "35",
+    "내년",
+    "반도체업계",
+    "연장",
+    "요청",
+    "이후",
+    "착공분",
+    "투자세액공제",
+    "협의"
+   ],
+   "nums": [
+    "35%"
+   ],
+   "url": "https://www.industrynews.co.kr/news/articleView.html?idxno=90370"
+  },
+  {
+   "date": "2026-11-30",
+   "entity": "",
+   "cat": "tech_policy",
+   "group": "all",
+   "h": "반도체업계, 정부에 美 투자세액공제 35% 연장 요청 '촉구'",
+   "nt": "반도체업계정부에투자세액공제35연장요청촉구",
+   "tk": [
+    "35",
+    "반도체업계",
+    "연장",
+    "요청",
+    "정부에",
+    "촉구",
+    "투자세액공제"
+   ],
+   "nums": [
+    "35%"
+   ],
+   "url": "https://www.industrynews.co.kr/news/articleView.html?idxno=90370"
+  },
+  {
+   "date": "2026-11-30",
+   "entity": "",
+   "cat": "tech_policy",
+   "group": "all",
+   "h": "USTR 301조 보고서, 한국 반도체 증설·호남 클러스터 정책 문제 제기",
+   "nt": "ustr301조보고서한국반도체증설호남클러스터정책문제제기",
+   "tk": [
+    "301조",
+    "ustr",
+    "문제",
+    "반도체",
+    "보고서",
+    "정책",
+    "제기",
+    "증설",
+    "클러스터",
+    "한국",
+    "호남"
+   ],
+   "nums": [
+    "301조"
+   ],
+   "url": "https://www.yna.co.kr/view/AKR20261128000200003"
+  },
+  {
+   "date": "2026-11-30",
+   "entity": "",
+   "cat": "tech_policy",
+   "group": "all",
+   "h": "반도체 관세 리스크 재부상…삼성·SK 내년 셈법 '안갯속'",
+   "nt": "반도체관세리스크재부상삼성sk내년셈법안갯속",
+   "tk": [
+    "sk",
+    "관세",
+    "내년",
+    "리스크",
+    "반도체",
+    "삼성",
+    "셈법",
+    "안갯속",
+    "재부상"
+   ],
+   "nums": [],
+   "url": "https://www.yna.co.kr/view/AKR20261128000200003"
+  },
+  {
+   "date": "2026-11-30",
+   "entity": "",
+   "cat": "tech_policy",
+   "group": "all",
+   "h": "프랑스 중국산 EV 점유율 2023년 31.4%→2025년 13.4%",
+   "nt": "프랑스중국산ev점유율2023년3142025년134",
+   "tk": [
+    "13",
+    "2023년",
+    "2025년",
+    "31",
+    "ev",
+    "점유율",
+    "중국산",
+    "프랑스"
+   ],
+   "nums": [
+    "13.4%",
+    "2023년",
+    "2025년",
+    "29만",
+    "31.4%",
+    "32만",
+    "7234대",
+    "8522대",
+    "9.6%"
+   ],
+   "url": "https://www.businesskorea.co.kr/news/articleView.html?idxno=282142"
+  },
+  {
+   "date": "2026-11-30",
+   "entity": "",
+   "cat": "tech_policy",
+   "group": "all",
+   "h": "Chinese EV Share in France Halves in Two Years as Subsidies Tighten",
+   "nt": "chineseevshareinfrancehalvesintwoyearsas",
+   "tk": [
+    "as",
+    "chinese",
+    "ev",
+    "france",
+    "halves",
+    "in",
+    "share",
+    "subsidies",
+    "tighten",
+    "two",
+    "years"
+   ],
+   "nums": [
+    "29만",
+    "32만",
+    "7234대",
+    "8522대",
+    "9.6%"
+   ],
+   "url": "https://www.businesskorea.co.kr/news/articleView.html?idxno=282142"
+  },
+  {
+   "date": "2026-11-30",
+   "entity": "",
+   "cat": "tech_policy",
+   "group": "all",
+   "h": "내년 전기차 보조금 역대 최대 2조원대…국회 '43만대 목표' 공방",
+   "nt": "내년전기차보조금역대최대2조원대국회43만대목표공방",
+   "tk": [
+    "2조원대",
+    "43만대",
+    "공방",
+    "국회",
+    "내년",
+    "목표",
+    "보조금",
+    "역대",
+    "전기차",
+    "최대"
+   ],
+   "nums": [
+    "2조",
+    "43만"
+   ],
+   "url": "https://www.msn.com/ko-kr/news/other/%EC%98%88%EC%82%B0%EB%8F%8B%EB%B3%B4%EA%B8%B0-2%EC%A1%B0%EC%9B%90%EB%8C%80-%EC%A0%84%EA%B8%B0%EC%B0%A8-%EB%B3%B4%EC%A1%B0%EA%B8%88-%EA%B3%B5%EB%B0%A9-%E9%87%8E-43%EB%A7%8C%EB%8C%80-%EB%AA%A9%ED%91%9C-%EA%B7%BC%EA%B1%B0-%EC%9E%88%EB%82%98/ar-AA2i4E4e"
+  },
+  {
+   "date": "2026-11-30",
+   "entity": "",
+   "cat": "tech_policy",
+   "group": "all",
+   "h": "[예산돋보기] 2조원대 전기차 보조금 공방…野 \"43만대 목표 근거 있나\"",
+   "nt": "예산돋보기2조원대전기차보조금공방43만대목표근거있나",
+   "tk": [
+    "2조원대",
+    "43만대",
+    "공방",
+    "근거",
+    "목표",
+    "보조금",
+    "예산돋보기",
+    "있나",
+    "전기차"
+   ],
+   "nums": [
+    "2조",
+    "43만"
+   ],
+   "url": "https://www.msn.com/ko-kr/news/other/%EC%98%88%EC%82%B0%EB%8F%8B%EB%B3%B4%EA%B8%B0-2%EC%A1%B0%EC%9B%90%EB%8C%80-%EC%A0%84%EA%B8%B0%EC%B0%A8-%EB%B3%B4%EC%A1%B0%EA%B8%88-%EA%B3%B5%EB%B0%A9-%E9%87%8E-43%EB%A7%8C%EB%8C%80-%EB%AA%A9%ED%91%9C-%EA%B7%BC%EA%B1%B0-%EC%9E%88%EB%82%98/ar-AA2i4E4e"
+  },
+  {
+   "date": "2026-11-30",
+   "entity": "",
+   "cat": "tech_policy",
+   "group": "all",
+   "h": "산업부, 제6차 산업기술보호 종합계획 연내 발표…1년 앞당겨",
+   "nt": "산업부제6차산업기술보호종합계획연내발표1년앞당겨",
+   "tk": [
+    "1년",
+    "발표",
+    "산업기술보호",
+    "산업부",
+    "앞당겨",
+    "연내",
+    "제6차",
+    "종합계획"
+   ],
+   "nums": [
+    "1년"
+   ],
+   "url": "https://www.ajunews.com/view/20261124181002403"
+  },
+  {
+   "date": "2026-11-30",
+   "entity": "",
+   "cat": "tech_policy",
+   "group": "all",
+   "h": "산업부, 기술유출 방지 대책 연내 발표…핵심인력 관리·수사 공조 강화",
+   "nt": "산업부기술유출방지대책연내발표핵심인력관리수사공조강화",
+   "tk": [
+    "강화",
+    "공조",
+    "관리",
+    "기술유출",
+    "대책",
+    "발표",
+    "방지",
+    "산업부",
+    "수사",
+    "연내",
+    "핵심인력"
+   ],
+   "nums": [],
+   "url": "https://www.ajunews.com/view/20261124181002403"
+  },
+  {
+   "date": "2026-11-30",
+   "entity": "",
+   "cat": "tech_policy",
+   "group": "all",
+   "h": "태국, 수입 전기차 소비세 35% 인상",
+   "nt": "태국수입전기차소비세35인상",
+   "tk": [
+    "35",
+    "소비세",
+    "수입",
+    "인상",
+    "전기차",
+    "태국"
+   ],
+   "nums": [
+    "35%"
+   ],
+   "url": "https://www.g-enews.com/article/Global-Biz/2026/11/2026112321141320702bd56fbc3c_1"
+  },
+  {
+   "date": "2026-11-30",
+   "entity": "",
+   "cat": "tech_policy",
+   "group": "all",
+   "h": "태국 수입 전기차 소비세 35% 인상…토요타·BYD 현지 투자 유지",
+   "nt": "태국수입전기차소비세35인상토요타byd현지투자유지",
+   "tk": [
+    "35",
+    "byd",
+    "소비세",
+    "수입",
+    "유지",
+    "인상",
+    "전기차",
+    "태국",
+    "토요타",
+    "투자",
+    "현지"
+   ],
+   "nums": [
+    "35%"
+   ],
+   "url": "https://www.g-enews.com/article/Global-Biz/2026/11/2026112321141320702bd56fbc3c_1"
+  },
+  {
+   "date": "2026-11-30",
+   "entity": "",
+   "cat": "market",
+   "group": "battery",
+   "h": "스즈키, 2029년 10월 일본서 LFP 배터리 양산",
+   "nt": "스즈키2029년10월일본서lfp배터리양산",
+   "tk": [
+    "10월",
+    "2029년",
+    "lfp",
+    "배터리",
+    "스즈키",
+    "양산",
+    "일본서"
+   ],
+   "nums": [
+    "2029년"
+   ],
+   "url": "https://www.msn.com/ko-kr/news/other/%EC%8A%A4%EC%A6%88%ED%82%A47269-jp-2029%EB%85%84-%EC%9D%BC%EB%B3%B8%EC%84%9C-lfp-%EB%B0%B0%ED%84%B0%EB%A6%AC-%EC%96%91%EC%82%B0-%EC%A4%91%EA%B5%AD-%EC%9D%98%EC%A1%B4-%EC%A4%84%EC%9D%B8%EB%8B%A4/ar-AA2ijTZ6"
   },
   {
    "date": "2026-11-30",
@@ -6935,390 +7466,170 @@
   {
    "date": "2026-11-30",
    "entity": "",
-   "cat": "tech_policy",
-   "group": "all",
-   "h": "UK energy price cap increase could add up to £9 to EV charging costs",
-   "nt": "ukenergypricecapincreasecouldaddupto9toe",
+   "cat": "market",
+   "group": "battery",
+   "h": "이탈리아 2차 MACSE 경매 16GWh 조달…낙찰가 1차보다 12%↓",
+   "nt": "이탈리아2차macse경매16gwh조달낙찰가1차보다12",
    "tk": [
-    "add",
-    "cap",
-    "charging",
-    "costs",
-    "could",
-    "energy",
-    "ev",
-    "increase",
-    "price",
-    "to",
-    "uk",
-    "up"
+    "12",
+    "16gwh",
+    "1차보다",
+    "2차",
+    "macse",
+    "경매",
+    "낙찰가",
+    "이탈리아",
+    "조달"
    ],
-   "nums": [],
-   "url": "https://www.electrive.com/2026/11/26/uk-energy-price-cap-increase-could-add-up-to-9-to-ev-charging-costs/"
+   "nums": [
+    "12%",
+    "16GWh"
+   ],
+   "url": "https://www.energy-storage.news/italys-second-macse-auction-clears-12-lower-than-first-enel-bw-ess-a2a-and-field-among-winners/"
   },
   {
    "date": "2026-11-30",
-   "entity": "Gotion",
-   "cat": "customer",
-   "group": "global",
-   "h": "Verifying Gotion High-Tech with September 2026 Data | Strengthening LFP and Developing Semi-Solid-State and All-Solid-St",
-   "nt": "verifyinggotionhightechwithseptember2026",
+   "entity": "",
+   "cat": "market",
+   "group": "battery",
+   "h": "Italy’s second MACSE auction clears 12% lower than first; Enel, BW ESS/A2A and Field among winners",
+   "nt": "italyssecondmacseauctionclears12lowertha",
    "tk": [
-    "2026",
-    "all",
+    "12",
+    "a2a",
+    "among",
     "and",
-    "batteries",
-    "data",
-    "developing",
-    "gotion",
-    "high",
-    "lfp",
-    "semi",
-    "september",
-    "solid",
-    "state",
-    "strengthening",
-    "tech",
-    "verifying",
-    "with"
-   ],
-   "nums": [
-    "2026"
-   ],
-   "url": "https://note.com/bold_fennel7169/n/n6c126fe7853d?hl=en"
-  },
-  {
-   "date": "2026-11-30",
-   "entity": "",
-   "cat": "market",
-   "group": "semi",
-   "h": "\"한국 반도체 기업, 이익 변동성 줄이고 주주 환원 늘려야\"",
-   "nt": "한국반도체기업이익변동성줄이고주주환원늘려야",
-   "tk": [
-    "기업",
-    "늘려야",
-    "반도체",
-    "변동성",
-    "이익",
-    "주주",
-    "줄이고",
-    "한국",
-    "환원"
-   ],
-   "nums": [],
-   "url": "https://biz.chosun.com/stock/stock_general/2026/11/27/MQ3DAMBZHA3DKZRXGRQTQM3EGU/"
-  },
-  {
-   "date": "2026-11-30",
-   "entity": "",
-   "cat": "tech_policy",
-   "group": "all",
-   "h": "中둥펑, 반고체배터리 시제품 혹한 테스트...영하 30°C서 72% 유지",
-   "nt": "둥펑반고체배터리시제품혹한테스트영하30c서72유지",
-   "tk": [
-    "30",
-    "72",
-    "c서",
-    "둥펑",
-    "반고체배터리",
-    "시제품",
-    "영하",
-    "유지",
-    "테스트",
-    "혹한"
-   ],
-   "nums": [
-    "72%"
-   ],
-   "url": "https://www.msn.com/ko-kr/news/other/%E4%B8%AD%EB%91%A5%ED%8E%91-%EB%B0%98%EA%B3%A0%EC%B2%B4%EB%B0%B0%ED%84%B0%EB%A6%AC-%EC%8B%9C%EC%A0%9C%ED%92%88-%ED%98%B9%ED%95%9C-%ED%85%8C%EC%8A%A4%ED%8A%B8%EC%98%81%ED%95%98-30-c%EC%84%9C-72-%EC%9C%A0%EC%A7%80/ar-AA2ifC6R"
-  },
-  {
-   "date": "2026-11-30",
-   "entity": "",
-   "cat": "market",
-   "group": "semi",
-   "h": "장기 계약·설비투자 규율·고객 다변화… 한국 반도체 저평가 풀 세 가지 열쇠",
-   "nt": "장기계약설비투자규율고객다변화한국반도체저평가풀세가지열쇠",
-   "tk": [
-    "가지",
-    "계약",
-    "고객",
-    "규율",
-    "다변화",
-    "반도체",
-    "설비투자",
-    "열쇠",
-    "장기",
-    "저평가",
-    "한국"
-   ],
-   "nums": [],
-   "url": "https://www.msn.com/ko-kr/money/%EC%9D%BC%EB%B0%98/%EC%9E%A5%EA%B8%B0-%EA%B3%84%EC%95%BD-%EC%84%A4%EB%B9%84%ED%88%AC%EC%9E%90-%EA%B7%9C%EC%9C%A8-%EA%B3%A0%EA%B0%9D-%EB%8B%A4%EB%B3%80%ED%99%94-%ED%95%9C%EA%B5%AD-%EB%B0%98%EB%8F%84%EC%B2%B4-%EC%A0%80%ED%8F%89%EA%B0%80-%ED%92%80-%EC%84%B8-%EA%B0%80%EC%A7%80-%EC%97%B4%EC%87%A0/ar-AA2ifjZh"
-  },
-  {
-   "date": "2026-11-30",
-   "entity": "",
-   "cat": "tech_policy",
-   "group": "all",
-   "h": "프랑스 탄소규제로 중국 전기차 잡았다… 한국은 여전히 보조금 퍼주기",
-   "nt": "프랑스탄소규제로중국전기차잡았다한국은여전히보조금퍼주기",
-   "tk": [
-    "보조금",
-    "여전히",
-    "잡았다",
-    "전기차",
-    "중국",
-    "탄소규제로",
-    "퍼주기",
-    "프랑스",
-    "한국은"
-   ],
-   "nums": [
-    "40%"
-   ],
-   "url": "https://www.msn.com/ko-kr/autos/%EC%A0%84%EA%B8%B0%EC%B0%A8/%E4%B8%AD-%EC%A0%84%EA%B8%B0%EC%B0%A8-%EA%B3%B5%EC%84%B8%EC%97%90-%ED%94%84%EB%9E%91%EC%8A%A4-%ED%83%84%EC%86%8C%EA%B9%8C%EC%A7%80-%EB%94%B0%EC%A1%8C%EB%8B%A4-%ED%95%9C%EA%B5%AD%EC%9D%80-%EC%97%AC%EC%A0%84%ED%9E%88-%EB%B3%B4%EC%A1%B0%EA%B8%88-%ED%8D%BC%EC%A3%BC%EA%B8%B0/ar-AA2ibZ05"
-  },
-  {
-   "date": "2026-11-30",
-   "entity": "",
-   "cat": "tech_policy",
-   "group": "all",
-   "h": "\"Tax credits are a given, but 'subsidy regulations' should be learned from France\"… What is needed to revive the Korean ",
-   "nt": "taxcreditsareagivenbutsubsidyregulations",
-   "tk": [
-    "are",
-    "auto",
-    "be",
-    "but",
-    "credits",
-    "france",
-    "from",
-    "given",
-    "industry",
-    "is",
-    "korean",
-    "learned",
-    "needed",
-    "regulations",
-    "revive",
-    "should",
-    "subsidy",
-    "tax",
-    "the",
-    "to",
-    "what"
-   ],
-   "nums": [],
-   "url": "https://www.mt.co.kr/index.php/en/industry/2026/11/25/2026112516474918011"
-  },
-  {
-   "date": "2026-11-30",
-   "entity": "삼성SDI",
-   "cat": "customer",
-   "group": "sdi",
-   "h": "삼성SDI 울산공장, 녹색경영 대상…차세대 배터리 거점 도약",
-   "nt": "삼성sdi울산공장녹색경영대상차세대배터리거점도약",
-   "tk": [
-    "거점",
-    "녹색경영",
-    "대상",
-    "도약",
-    "배터리",
-    "삼성sdi",
-    "울산공장",
-    "차세대"
-   ],
-   "nums": [],
-   "url": "https://www.fntimes.com/html/view.php?ud=2026112510201024707492587736_18"
-  },
-  {
-   "date": "2026-11-30",
-   "entity": "삼성SDI",
-   "cat": "customer",
-   "group": "sdi",
-   "h": "삼성SDI, ESS 설계인력 보강…북미 수주 확대에 경쟁력 강화",
-   "nt": "삼성sdiess설계인력보강북미수주확대에경쟁력강화",
-   "tk": [
+    "auction",
+    "bw",
+    "clears",
+    "enel",
     "ess",
-    "강화",
-    "경쟁력",
-    "보강",
-    "북미",
-    "삼성sdi",
-    "설계인력",
-    "수주",
-    "확대에"
+    "field",
+    "first",
+    "italy",
+    "lower",
+    "macse",
+    "second",
+    "than",
+    "winners"
    ],
-   "nums": [],
-   "url": "https://www.msn.com/ko-kr/%EA%B8%B0%EC%88%A0/%EA%B8%B0%EC%88%A0-%ED%9A%8C%EC%82%AC/%EC%82%BC%EC%84%B1sdi-ess-%EC%84%A4%EA%B3%84%EC%9D%B8%EB%A0%A5-%EB%B3%B4%EA%B0%95-%EB%B6%81%EB%AF%B8-%EC%88%98%EC%A3%BC-%ED%99%95%EB%8C%80%EC%97%90-%EA%B2%BD%EC%9F%81%EB%A0%A5-%EA%B0%95%ED%99%94/ar-AA2ibu1q"
+   "nums": [
+    "12%"
+   ],
+   "url": "https://www.energy-storage.news/italys-second-macse-auction-clears-12-lower-than-first-enel-bw-ess-a2a-and-field-among-winners/"
   },
   {
    "date": "2026-11-30",
-   "entity": "EVE",
-   "cat": "customer",
-   "group": "global",
-   "h": "Chinese listed energy storage firms Chint Power, EVE Energy announce UPS, LFP capacity additions",
-   "nt": "chineselistedenergystoragefirmschintpowe",
+   "entity": "",
+   "cat": "market",
+   "group": "battery",
+   "h": "Fluence \"美 생산 지연 통제 중\"…전환 전략 후 첫 실적발표",
+   "nt": "fluence생산지연통제중전환전략후첫실적발표",
    "tk": [
-    "additions",
-    "announce",
-    "capacity",
-    "chinese",
-    "chint",
-    "energy",
-    "eve",
-    "firms",
-    "lfp",
-    "listed",
+    "fluence",
+    "생산",
+    "실적발표",
+    "전략",
+    "전환",
+    "지연",
+    "통제"
+   ],
+   "nums": [],
+   "url": "https://www.energy-storage.news/fluence-claims-us-production-delays-under-control-in-first-earnings-call-under-transformation-strategy/"
+  },
+  {
+   "date": "2026-11-30",
+   "entity": "",
+   "cat": "market",
+   "group": "battery",
+   "h": "Fluence claims US production delays under control in first earnings call under transformation strategy",
+   "nt": "fluenceclaimsusproductiondelaysundercont",
+   "tk": [
+    "call",
+    "claims",
+    "control",
+    "delays",
+    "earnings",
+    "first",
+    "fluence",
+    "in",
+    "production",
+    "strategy",
+    "transformation",
+    "under",
+    "us"
+   ],
+   "nums": [],
+   "url": "https://www.energy-storage.news/fluence-claims-us-production-delays-under-control-in-first-earnings-call-under-transformation-strategy/"
+  },
+  {
+   "date": "2026-11-30",
+   "entity": "",
+   "cat": "market",
+   "group": "battery",
+   "h": "中 나라다파워, 영업손실 지속…배터리 Bankability 최저 등급",
+   "nt": "나라다파워영업손실지속배터리bankability최저등급",
+   "tk": [
+    "bankability",
+    "나라다파워",
+    "등급",
+    "배터리",
+    "영업손실",
+    "지속",
+    "최저"
+   ],
+   "nums": [],
+   "url": "https://www.energy-storage.news/continued-operating-losses-for-narada-power-as-battery-oem-falls-to-lowest-bankability-rating/"
+  },
+  {
+   "date": "2026-11-30",
+   "entity": "",
+   "cat": "market",
+   "group": "battery",
+   "h": "Continued operating losses for Narada Power as battery OEM falls to lowest Bankability rating",
+   "nt": "continuedoperatinglossesfornaradapoweras",
+   "tk": [
+    "as",
+    "bankability",
+    "battery",
+    "continued",
+    "falls",
+    "for",
+    "losses",
+    "lowest",
+    "narada",
+    "oem",
+    "operating",
     "power",
-    "storage",
-    "ups"
+    "rating",
+    "to"
    ],
    "nums": [],
-   "url": "https://www.energy-storage.news/chinese-listed-energy-storage-firms-chint-power-eve-energy-announce-ups-lfp-capacity-additions/"
+   "url": "https://www.energy-storage.news/continued-operating-losses-for-narada-power-as-battery-oem-falls-to-lowest-bankability-rating/"
   },
   {
    "date": "2026-11-30",
    "entity": "",
    "cat": "market",
    "group": "semi",
-   "h": "워트, 삼성·하이닉스 설비투자 수혜에 대만 고객사 확보까지…\"반도체 호황 속 숨은 강자\"",
-   "nt": "워트삼성하이닉스설비투자수혜에대만고객사확보까지반도체호황속숨은강자",
+   "h": "마이크론, 싱가포르 HBM 패키징 공장 첫 장비 반입…2027년 초 생산",
+   "nt": "마이크론싱가포르hbm패키징공장첫장비반입2027년초생산",
    "tk": [
-    "강자",
-    "고객사",
-    "대만",
-    "반도체",
-    "삼성",
-    "설비투자",
-    "수혜에",
-    "숨은",
-    "워트",
-    "하이닉스",
-    "호황",
-    "확보까지"
-   ],
-   "nums": [],
-   "url": "https://www.msn.com/ko-kr/money/%EA%B8%B0%EC%88%A0/%EC%9B%8C%ED%8A%B8-%EC%82%BC%EC%84%B1-%ED%95%98%EC%9D%B4%EB%8B%89%EC%8A%A4-%EC%84%A4%EB%B9%84%ED%88%AC%EC%9E%90-%EC%88%98%ED%98%9C%EC%97%90-%EB%8C%80%EB%A7%8C-%EA%B3%A0%EA%B0%9D%EC%82%AC-%ED%99%95%EB%B3%B4%EA%B9%8C%EC%A7%80-%EB%B0%98%EB%8F%84%EC%B2%B4-%ED%98%B8%ED%99%A9-%EC%86%8D-%EC%88%A8%EC%9D%80-%EA%B0%95%EC%9E%90/ar-AA2i4Gcc"
-  },
-  {
-   "date": "2026-11-30",
-   "entity": "LG에너지솔루션",
-   "cat": "customer",
-   "group": "lgensol",
-   "h": "[배터리 체력 점검①] LG엔솔, 투자비 46% 줄였지만…현금창출력 부진",
-   "nt": "배터리체력점검lg엔솔투자비46줄였지만현금창출력부진",
-   "tk": [
-    "46",
-    "lg엔솔",
-    "배터리",
-    "부진",
-    "점검",
-    "줄였지만",
-    "체력",
-    "투자비",
-    "현금창출력"
-   ],
-   "nums": [
-    "46%",
-    "6290억"
-   ],
-   "url": "https://theviewers.co.kr/View.aspx?No=4328386"
-  },
-  {
-   "date": "2026-11-30",
-   "entity": "LG에너지솔루션",
-   "cat": "customer",
-   "group": "lgensol",
-   "h": "LG에너지솔루션, 46시리즈 수주잔고 440GWh 넘어⋯BMW·리비안 북미 공급 확대",
-   "nt": "lg에너지솔루션46시리즈수주잔고440gwh넘어bmw리비안북미공급확대",
-   "tk": [
-    "440gwh",
-    "46시리즈",
-    "bmw",
-    "lg에너지솔루션",
-    "공급",
-    "넘어",
-    "리비안",
-    "북미",
-    "수주잔고",
-    "확대"
-   ],
-   "nums": [
-    "440GWh"
-   ],
-   "url": "https://www.autodaily.co.kr/news/articleView.html?idxno=602540"
-  },
-  {
-   "date": "2026-11-30",
-   "entity": "삼성SDI",
-   "cat": "project",
-   "group": "all",
-   "h": "'삼성SDI가 웃었다' ESS 중앙계약 1~3차 60% 수주",
-   "nt": "삼성sdi가웃었다ess중앙계약13차60수주",
-   "tk": [
-    "3차",
-    "60",
-    "ess",
-    "삼성sdi가",
-    "수주",
-    "웃었다",
-    "중앙계약"
-   ],
-   "nums": [
-    "60%"
-   ],
-   "url": "https://economist.co.kr/article/view/ecn202611270056"
-  },
-  {
-   "date": "2026-11-30",
-   "entity": "하나기술",
-   "cat": "competitor",
-   "group": "grade_A",
-   "h": "\"ESS 대박 바람 타고 날아오르나\" 대성하이텍·하나기술 폭등랠리…배터리 장비 투심 '후끈' |",
-   "nt": "ess대박바람타고날아오르나대성하이텍하나기술폭등랠리배터리장비투심후끈",
-   "tk": [
-    "ess",
-    "날아오르나",
-    "대박",
-    "대성하이텍",
-    "바람",
-    "배터리",
+    "2027년",
+    "hbm",
+    "공장",
+    "마이크론",
+    "반입",
+    "생산",
+    "싱가포르",
     "장비",
-    "타고",
-    "투심",
-    "폭등랠리",
-    "하나기술",
-    "후끈"
+    "패키징"
    ],
-   "nums": [],
-   "url": "https://www.pinpointnews.co.kr/news/articleViewAmp.html?idxno=508778"
-  },
-  {
-   "date": "2026-11-30",
-   "entity": "SK온",
-   "cat": "customer",
-   "group": "skon",
-   "h": "[배터리 ESS 빌드업][SK온] 그룹 반도체 투자 후광 기대…ESS 사업 확장 잰걸음 : 네이버 블로그",
-   "nt": "배터리ess빌드업sk온그룹반도체투자후광기대ess사업확장잰걸음네이버블로그",
-   "tk": [
-    "ess",
-    "sk온",
-    "그룹",
-    "기대",
-    "네이버",
-    "반도체",
-    "배터리",
-    "블로그",
-    "빌드업",
-    "사업",
-    "잰걸음",
-    "투자",
-    "확장",
-    "후광"
+   "nums": [
+    "2027년",
+    "70억"
    ],
-   "nums": [],
-   "url": "https://blog.naver.com/PostView.naver?blogId=dealsite&logNo=224492106398&redirect=Dlog"
+   "url": "https://biz.chosun.com/it-science/ict/2026/11/24/TQ6YSP26YFGP7DOWVBLEIFJGKY/"
   },
   {
    "date": "2026-11-30",
@@ -7339,33 +7650,179 @@
     "장비까지",
     "증설"
    ],
-   "nums": [],
+   "nums": [
+    "70억"
+   ],
    "url": "https://biz.chosun.com/it-science/ict/2026/11/24/TQ6YSP26YFGP7DOWVBLEIFJGKY/"
   },
   {
    "date": "2026-11-30",
-   "entity": "BYD",
-   "cat": "customer",
-   "group": "global",
-   "h": "태국 수입 전기차 소비세 35% 인상…토요타·BYD 현지 투자 유지",
-   "nt": "태국수입전기차소비세35인상토요타byd현지투자유지",
+   "entity": "",
+   "cat": "market",
+   "group": "semi",
+   "h": "올해 메모리 시장 9700억달러 전망…전년 2300억달러의 4.2배",
+   "nt": "올해메모리시장9700억달러전망전년2300억달러의42배",
    "tk": [
-    "35",
-    "byd",
-    "소비세",
-    "수입",
-    "유지",
-    "인상",
-    "전기차",
-    "태국",
-    "토요타",
-    "투자",
-    "현지"
+    "2300억달러의",
+    "2배",
+    "9700억달러",
+    "메모리",
+    "시장",
+    "올해",
+    "전년",
+    "전망"
    ],
    "nums": [
-    "35%"
+    "2300억",
+    "4.2배",
+    "9700억"
    ],
-   "url": "https://www.g-enews.com/article/Global-Biz/2026/11/2026112321141320702bd56fbc3c_1"
+   "url": "https://www.yna.co.kr/view/AKR20261127140200003"
+  },
+  {
+   "date": "2026-11-30",
+   "entity": "",
+   "cat": "market",
+   "group": "semi",
+   "h": "1년새 4배로 불어난 메모리 시장…올해 1조 달러 육박할 듯",
+   "nt": "1년새4배로불어난메모리시장올해1조달러육박할듯",
+   "tk": [
+    "1년새",
+    "1조",
+    "4배로",
+    "달러",
+    "메모리",
+    "불어난",
+    "시장",
+    "올해",
+    "육박할"
+   ],
+   "nums": [
+    "1년",
+    "1조",
+    "4배"
+   ],
+   "url": "https://www.yna.co.kr/view/AKR20261127140200003"
+  },
+  {
+   "date": "2026-11-30",
+   "entity": "",
+   "cat": "market",
+   "group": "ev",
+   "h": "3분기 글로벌 NEV 579만대(+7.6%)…BEV 톱10 중 8개 중국 브랜드",
+   "nt": "3분기글로벌nev579만대76bev톱10중8개중국브랜드",
+   "tk": [
+    "3분기",
+    "579만대",
+    "8개",
+    "bev",
+    "nev",
+    "글로벌",
+    "브랜드",
+    "중국",
+    "톱10"
+   ],
+   "nums": [
+    "3분기",
+    "579만",
+    "7.6%",
+    "8개"
+   ],
+   "url": "https://finance.biggo.com/news/6016df04-12c2-4680-ad20-0073868b13cd"
+  },
+  {
+   "date": "2026-11-30",
+   "entity": "",
+   "cat": "market",
+   "group": "ev",
+   "h": "Global EV Sales Top 10: All Chinese Brands Except Tesla and Kia; Combined Share Hits 43%",
+   "nt": "globalevsalestop10allchinesebrandsexcept",
+   "tk": [
+    "10",
+    "43",
+    "all",
+    "and",
+    "brands",
+    "chinese",
+    "combined",
+    "ev",
+    "except",
+    "global",
+    "hits",
+    "kia",
+    "sales",
+    "share",
+    "tesla",
+    "top"
+   ],
+   "nums": [
+    "43%"
+   ],
+   "url": "https://finance.biggo.com/news/6016df04-12c2-4680-ad20-0073868b13cd"
+  },
+  {
+   "date": "2026-11-30",
+   "entity": "",
+   "cat": "market",
+   "group": "fa",
+   "h": "트위니, 美 몽고메리 카운티 공공조달로 물류로봇 10대 공급",
+   "nt": "트위니몽고메리카운티공공조달로물류로봇10대공급",
+   "tk": [
+    "10대",
+    "공공조달로",
+    "공급",
+    "몽고메리",
+    "물류로봇",
+    "카운티",
+    "트위니"
+   ],
+   "nums": [
+    "10대",
+    "6개월"
+   ],
+   "url": "https://www.wikitree.co.kr/articles/1177053"
+  },
+  {
+   "date": "2026-11-30",
+   "entity": "",
+   "cat": "market",
+   "group": "fa",
+   "h": "대전 로봇기업 트위니, 미국 공공조달 시장 진출",
+   "nt": "대전로봇기업트위니미국공공조달시장진출",
+   "tk": [
+    "공공조달",
+    "대전",
+    "로봇기업",
+    "미국",
+    "시장",
+    "진출",
+    "트위니"
+   ],
+   "nums": [
+    "6개월"
+   ],
+   "url": "https://www.wikitree.co.kr/articles/1177053"
+  },
+  {
+   "date": "2026-11-30",
+   "entity": "",
+   "cat": "market",
+   "group": "fa",
+   "h": "엡손, 크리스탈 압전 로봇용 포스센서로 정밀 공정 자동화 확대",
+   "nt": "엡손크리스탈압전로봇용포스센서로정밀공정자동화확대",
+   "tk": [
+    "공정",
+    "로봇용",
+    "압전",
+    "엡손",
+    "자동화",
+    "정밀",
+    "크리스탈",
+    "포스센서로",
+    "확대"
+   ],
+   "nums": [],
+   "url": "https://www.etnews.com/20261127000256"
   },
   {
    "date": "2026-11-30",
@@ -7389,80 +7846,6 @@
    ],
    "nums": [],
    "url": "https://www.etnews.com/20261127000256"
-  },
-  {
-   "date": "2026-11-30",
-   "entity": "SK온",
-   "cat": "customer",
-   "group": "skon",
-   "h": "SK온, 헝가리서 발달장애인 음악축제 3년 연속 개최",
-   "nt": "sk온헝가리서발달장애인음악축제3년연속개최",
-   "tk": [
-    "3년",
-    "sk온",
-    "개최",
-    "발달장애인",
-    "연속",
-    "음악축제",
-    "헝가리서"
-   ],
-   "nums": [
-    "3년"
-   ],
-   "url": "https://www.yna.co.kr/view/AKR20261129020900003"
-  },
-  {
-   "date": "2026-11-30",
-   "entity": "",
-   "cat": "market",
-   "group": "fa",
-   "h": "英 ID테크엑스, 서비스 로봇·휴머노이드·협동로봇 기술 발전 방향 제시",
-   "nt": "id테크엑스서비스로봇휴머노이드협동로봇기술발전방향제시",
-   "tk": [
-    "id테크엑스",
-    "기술",
-    "로봇",
-    "발전",
-    "방향",
-    "서비스",
-    "제시",
-    "협동로봇",
-    "휴머노이드"
-   ],
-   "nums": [],
-   "url": "https://www.irobotnews.com/news/articleView.html?idxno=49851"
-  },
-  {
-   "date": "2026-11-30",
-   "entity": "LEAD Intelligent",
-   "cat": "competitor",
-   "group": "grade_A",
-   "h": "Lead Intelligent Recognized in UN Global Compact Report for Its Globalization Practices, Empowering the Global Green Tra",
-   "nt": "leadintelligentrecognizedinunglobalcompa",
-   "tk": [
-    "advanced",
-    "compact",
-    "empowering",
-    "equipment",
-    "for",
-    "global",
-    "globalization",
-    "green",
-    "in",
-    "intelligent",
-    "its",
-    "lead",
-    "manufacturing",
-    "practices",
-    "recognized",
-    "report",
-    "the",
-    "through",
-    "transition",
-    "un"
-   ],
-   "nums": [],
-   "url": "https://www.prnewswire.com/news-releases/lead-intelligent-recognized-in-un-global-compact-report-for-its-globalization-practices-empowering-the-global-green-transition-through-advanced-equipment-manufacturing-302951151.html"
   }
  ]
 }

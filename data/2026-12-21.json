@@ -1,0 +1,938 @@
+{
+ "schema": 4,
+ "date": "2026-12-21",
+ "weekday": "월",
+ "edition": "주간",
+ "issue_no": 35,
+ "window_hours": 168,
+ "summary": "Kim Long Motor opens battery p · EV Battery Systems Market Size · 삼성SDI 말레이시아에 4조8천억 원대 증설 제안 :  · SK온, 美 대규모 감원 후폭풍…정부 인센티브 유지 '",
+ "top": [
+  "2026-12-21-6",
+  "2026-12-21-17",
+  "2026-12-21-9",
+  "2026-12-21-41"
+ ],
+ "sections": [
+  {
+   "id": "project",
+   "title": "Project · RFQ",
+   "subtitle": "투자지역·규모·일정 · RFQ/발주 신호",
+   "groups": [
+    {
+     "id": "all",
+     "title": "",
+     "items": [
+      {
+       "id": "2026-12-21-40",
+       "h": "[IPO챗] 화학소재 기업 피지티 \"상장 후 이차전지 전해질 생산 확대\"",
+       "b": "류철제 피지티 부사장은 14일 서울 여의도에서 열린 기업공개(IPO) 기자간담회에 이같은 상장 후 사업 계획을 밝혔다.",
+       "src": "bing.com",
+       "url": "https://www.yna.co.kr/view/AKR20261214105400008",
+       "date": "2026-12-14",
+       "cat": "project",
+       "group": "all",
+       "entity": "SK온",
+       "related": [],
+       "tags": [
+        "실적"
+       ],
+       "grade": "B",
+       "rel": 4,
+       "followup": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "customer",
+   "title": "고객사 동향",
+   "subtitle": "CAPEX · 신공장 · 증설 · JV · 연기/취소",
+   "groups": [
+    {
+     "id": "lgensol",
+     "title": "LG에너지솔루션",
+     "items": [
+      {
+       "id": "2026-12-21-18",
+       "h": "3년 침체 2차전지⋯“전고체 아닌 LFP가 핵심” [찐코노미]",
+       "b": "<b>3년</b>간 침체기를 겪은 국내 2차전지 업종이 내년 반등의 기회를 맞을 것이라는 전망이 나왔다.",
+       "src": "bing.com",
+       "url": "https://www.etoday.co.kr/news/view/2662694",
+       "date": "2026-12-18",
+       "cat": "customer",
+       "group": "lgensol",
+       "entity": "LG에너지솔루션",
+       "related": [
+        "삼성SDI"
+       ],
+       "tags": [
+        "ESS",
+        "전고체",
+        "투자",
+        "정책"
+       ],
+       "grade": "B",
+       "rel": 2,
+       "followup": null
+      },
+      {
+       "id": "2026-12-21-23",
+       "h": "[아듀 2026] 전기차 부진에 ESS 승부수…K배터리 체질 전환",
+       "b": "3줄 요약ㆍK배터리, 비중국 전기차 배터리 점유율 <b>37.3%</b>→<b>25.5%</b>ㆍESS 사업 확대·합작공장 재편ㆍLG에너지솔루션·삼성SDI 3분기 흑자…SK온 적자 지속올해 국내 배터리 업계는 전기차 중심의 성장 전략을 수정했다.",
+       "src": "bing.com",
+       "url": "https://www.msn.com/ko-kr/news/other/%EC%95%84%EB%93%80-2026-%EC%A0%84%EA%B8%B0%EC%B0%A8-%EB%B6%80%EC%A7%84%EC%97%90-ess-%EC%8A%B9%EB%B6%80%EC%88%98-k%EB%B0%B0%ED%84%B0%EB%A6%AC-%EC%B2%B4%EC%A7%88-%EC%A0%84%ED%99%98/ar-AA2jI3W6",
+       "date": "2026-12-17",
+       "cat": "customer",
+       "group": "lgensol",
+       "entity": "LG에너지솔루션",
+       "related": [
+        "삼성SDI",
+        "SK온"
+       ],
+       "tags": [
+        "ESS",
+        "정책"
+       ],
+       "grade": "B",
+       "rel": 2,
+       "followup": null
+      },
+      {
+       "id": "2026-12-21-30",
+       "h": "전기차 부진 넘을 ESS 수요 회복…리튬 가격 반등에 2차전지 밸류체인 재조명",
+       "b": "리튬 관련주가 14일 상승 흐름을 이어가고 있다.",
+       "src": "bing.com",
+       "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=513890",
+       "date": "2026-12-14",
+       "cat": "customer",
+       "group": "lgensol",
+       "entity": "LG에너지솔루션",
+       "related": [],
+       "tags": [
+        "ESS",
+        "실적"
+       ],
+       "grade": "B",
+       "rel": 2,
+       "followup": null
+      }
+     ]
+    },
+    {
+     "id": "sdi",
+     "title": "삼성SDI",
+     "items": [
+      {
+       "id": "2026-12-21-9",
+       "h": "삼성SDI 말레이시아에 4조8천억 원대 증설 제안 : 기존 2공장 투자계획의 3배 육박",
+       "b": "삼성SDI가 말레이시아에 <b>4조</b><b>8천</b>억 원대 규모의 생산시설 증설사업을 제안했다고 현지 주정부가 밝혔다.",
+       "src": "허프포스트코리아",
+       "url": "https://www.huffingtonpost.kr/article/262990",
+       "date": "2026-12-17",
+       "cat": "customer",
+       "group": "sdi",
+       "entity": "삼성SDI",
+       "related": [],
+       "tags": [
+        "투자"
+       ],
+       "grade": "A",
+       "rel": 2,
+       "followup": null
+      },
+      {
+       "id": "2026-12-21-10",
+       "h": "\"8천억 투자해 한국에 전고체 거점 만들 것\"",
+       "b": "솔리드파워가 <b>2028년</b> 생산을 목표로 한국에 황화물계고체전해질 거점을 세우는 방안을 내놨습니다.",
+       "src": "bing.com",
+       "url": "https://www.mk.co.kr/news/business/12238717",
+       "date": "2026-12-20",
+       "cat": "customer",
+       "group": "sdi",
+       "entity": "삼성SDI",
+       "related": [
+        "SK온"
+       ],
+       "tags": [
+        "전고체",
+        "투자"
+       ],
+       "grade": "B",
+       "rel": 4,
+       "followup": null
+      },
+      {
+       "id": "2026-12-21-33",
+       "h": "말레이시아 주지사 \"삼성SDI가 배터리 공장 증설 제안\", 삼성SDI \"정해진 내용 없다\"",
+       "b": "",
+       "src": "비즈니스포스트",
+       "url": "https://www.businesspost.co.kr/BP?command=article_view&num=454705",
+       "date": "2026-12-17",
+       "cat": "customer",
+       "group": "sdi",
+       "entity": "삼성SDI",
+       "related": [],
+       "tags": [
+        "투자"
+       ],
+       "grade": "B",
+       "rel": 4,
+       "followup": null
+      }
+     ]
+    },
+    {
+     "id": "skon",
+     "title": "SK온",
+     "items": [
+      {
+       "id": "2026-12-21-22",
+       "h": "SK온, ESS 공급물량 823MW로 확대···화재 안전성 앞세워 사업 다각화",
+       "b": "SK온이 에너지저장장치(ESS) 사업 확대에 속도를 내고 있다.",
+       "src": "bing.com",
+       "url": "https://www.polinews.co.kr/news/articleView.html?idxno=751017",
+       "date": "2026-12-17",
+       "cat": "customer",
+       "group": "skon",
+       "entity": "SK온",
+       "related": [],
+       "tags": [
+        "ESS",
+        "수주",
+        "실적"
+       ],
+       "grade": "B",
+       "rel": 2,
+       "followup": null
+      },
+      {
+       "id": "2026-12-21-41",
+       "h": "SK온, 美 대규모 감원 후폭풍…정부 인센티브 유지 '턱걸이'",
+       "b": "SK온이 미국 조지아주 배터리 공장 인력을 대폭 줄이면서 기존에 받은 정부 지원 혜택을 지키기 위해 고군분투해야 할 처지에 놓였다.",
+       "src": "Daum",
+       "url": "https://v.daum.net/v/ptKXSlTsQV?f=p",
+       "date": "2026-12-16",
+       "cat": "customer",
+       "group": "skon",
+       "entity": "SK온",
+       "related": [],
+       "tags": [
+        "투자",
+        "채용"
+       ],
+       "grade": "A",
+       "rel": 2,
+       "followup": null
+      }
+     ]
+    },
+    {
+     "id": "global",
+     "title": "글로벌 · 기타",
+     "items": [
+      {
+       "id": "2026-12-21-6",
+       "h": "Kim Long Motor opens battery plant with BYD technology in Vietnam",
+       "b": "Vietnamese vehicle manufacturer Kim Long Motor has opened a battery factory in Hue based on BYD technology.",
+       "src": "electrive.com",
+       "url": "https://www.electrive.com/2026/12/18/kim-long-motor-opens-battery-plant-with-byd-technology-in-vietnam/",
+       "date": "2026-12-18",
+       "cat": "customer",
+       "group": "global",
+       "entity": "BYD",
+       "related": [],
+       "tags": [
+        "투자"
+       ],
+       "grade": "A",
+       "rel": 3,
+       "followup": null
+      },
+      {
+       "id": "2026-12-21-17",
+       "h": "EV Battery Systems Market Size, Share and Forecast 2026-2035 | Revenue to Reach USD 340 Billion at 14% CAGR as LFP, Sodium-Ion, Solid-State, and Fast-Charging Technologies Scale",
+       "b": "Dublin, Dec.",
+       "src": "bing.com",
+       "url": "https://markets.businessinsider.com/news-release/2026/12/18/3424508/28124/en/ev-battery-systems-market-size-share-and-forecast-2026-2035-revenue-to-reach-usd-340-billion-at-14-cagr-as-lfp-sodium-ion-solid-state-and-fast-charging-technologies-scale-ytqfa9",
+       "date": "2026-12-18",
+       "cat": "customer",
+       "group": "global",
+       "entity": "CATL",
+       "related": [],
+       "tags": [
+        "전고체",
+        "투자",
+        "실적"
+       ],
+       "grade": "A",
+       "rel": 2,
+       "followup": null
+      },
+      {
+       "id": "2026-12-21-19",
+       "h": "* 단위: 백만 CNY (주당 항목 제외)",
+       "b": "BYD A의 최근 분기 수익은 얼마였나요?",
+       "src": "bing.com",
+       "url": "https://kr.investing.com/equities/byd-a-financial-summary",
+       "date": "2026-12-18",
+       "cat": "customer",
+       "group": "global",
+       "entity": "BYD",
+       "related": [],
+       "tags": [
+        "실적"
+       ],
+       "grade": "B",
+       "rel": 2,
+       "followup": null
+      },
+      {
+       "id": "2026-12-21-21",
+       "h": "CATL advances solid-state battery development with seven patent applications",
+       "b": "The Chinese battery manufacturer CATL is advancing the development of solid-state batteries.",
+       "src": "electrive.com",
+       "url": "https://www.electrive.com/2026/12/17/catl-advances-solid-state-battery-development-with-seven-patent-applications/",
+       "date": "2026-12-17",
+       "cat": "customer",
+       "group": "global",
+       "entity": "CATL",
+       "related": [],
+       "tags": [
+        "전고체",
+        "특허"
+       ],
+       "grade": "B",
+       "rel": 3,
+       "followup": null
+      },
+      {
+       "id": "2026-12-21-34",
+       "h": "BYD 베트남은 판매 후 서비스에 막대한 투자를 하여 사용자에게 더욱 안심하고 사용할 수 있는 환경을 제공합니다.",
+       "b": "<b>20개</b> 이상의 4S 서비스 센터에서 <b>230명</b>이 넘는 직원이 참가한 2026 BYD 베트남 전국 서비스 기능 경진대회는 BYD가 애프터서비스 팀에 체계적으로…",
+       "src": "Vietnam.vn",
+       "url": "https://www.vietnam.vn/ko/byd-viet-nam-dau-tu-chieu-sau-cho-dich-vu-sau-ban-hang-gia-tang-su-an-tam-cho-nguoi-dung",
+       "date": "2026-12-16",
+       "cat": "customer",
+       "group": "global",
+       "entity": "BYD",
+       "related": [],
+       "tags": [
+        "투자"
+       ],
+       "grade": "B",
+       "rel": 2,
+       "followup": null
+      },
+      {
+       "id": "2026-12-21-35",
+       "h": "‘ESS용 金노다지’ 나트륨이온배터리도 앞서가는 中… K-배터리, 미래 먹거리도 내줄 판",
+       "b": "높은 성장세를 보일 차세대 배터리로 꼽히는 나트륨이온배터리 시장의 주도권을 중국에 내줄 수 있다는 우려가 커지고 있다.",
+       "src": "Chosunbiz",
+       "url": "https://biz.chosun.com/industry/company/2026/12/16/ZQBS2CSC7ZAEXM3IE4WSSTTZBI/",
+       "date": "2026-12-16",
+       "cat": "customer",
+       "group": "global",
+       "entity": "CATL",
+       "related": [],
+       "tags": [
+        "ESS",
+        "투자"
+       ],
+       "grade": "B",
+       "rel": 4,
+       "followup": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "competitor",
+   "title": "업계 동향",
+   "subtitle": "경쟁사 수주 · 신규장비 · 기술 · 해외진출",
+   "groups": [
+    {
+     "id": "grade_A",
+     "title": "A등급 경쟁사",
+     "items": [
+      {
+       "id": "2026-12-21-25",
+       "h": "[IB토마토]필에너지, 삼성SDI 의존도 99%…전고체 승부수에 유동성 복병",
+       "b": "필에너지 (378340) 가 인공지능 (AI) 인프라 확대에 따른 에너지저장장치 (ESS) 수요",
+       "src": "bing.com",
+       "url": "http://newstomato.com/ReadNews.aspx?no=1324158",
+       "date": "2026-12-16",
+       "cat": "competitor",
+       "group": "grade_A",
+       "entity": "필에너지",
+       "related": [
+        "삼성SDI"
+       ],
+       "tags": [
+        "ESS",
+        "전고체",
+        "실적"
+       ],
+       "grade": "B",
+       "rel": 2,
+       "followup": null
+      },
+      {
+       "id": "2026-12-21-28",
+       "h": "3분기 '적자 전환' 엠플러스, 방산·전고체에 승부수",
+       "b": "선수금 <b>9개월</b> 새 <b>92%</b> 감소 단기차입 <b>300억</b>으로 늘어 미전환 CB <b>146억</b> 희석 부담 신사업 수주 <b>300억</b>에 그쳐",
+       "src": "bing.com",
+       "url": "https://www.sidae.com/article/2026121014595122991",
+       "date": "2026-12-15",
+       "cat": "competitor",
+       "group": "grade_A",
+       "entity": "엠플러스",
+       "related": [],
+       "tags": [
+        "전고체",
+        "수주",
+        "실적"
+       ],
+       "grade": "B",
+       "rel": 2,
+       "followup": null
+      },
+      {
+       "id": "2026-12-21-31",
+       "h": "일감 줄어드는 SFA, 자사주 22% 소각은 '미정'",
+       "b": "연간 수주 목표 <b>1조</b><b>3000억</b> 3분기 누적 <b>6435억</b>원 그쳐 대손충당금 <b>1294억</b>원 쌓아",
+       "src": "bing.com",
+       "url": "https://www.sidae.com/article/2026121014240434786",
+       "date": "2026-12-14",
+       "cat": "competitor",
+       "group": "grade_A",
+       "entity": "SFA",
+       "related": [],
+       "tags": [
+        "수주",
+        "실적"
+       ],
+       "grade": "A",
+       "rel": 2,
+       "followup": null
+      },
+      {
+       "id": "2026-12-21-32",
+       "h": "밸류파인더 “엠플러스, 전고체 배터",
+       "b": "",
+       "src": "이투데이",
+       "url": "https://m.etoday.co.kr/view_photo.php?idxno=2656754&seq=1",
+       "date": "2026-12-18",
+       "cat": "competitor",
+       "group": "grade_A",
+       "entity": "엠플러스",
+       "related": [],
+       "tags": [
+        "전고체"
+       ],
+       "grade": "B",
+       "rel": 2,
+       "followup": null
+      },
+      {
+       "id": "2026-12-21-36",
+       "h": "하나기술, 경영정상화 위해 수원회생법원에 회생절차 개시신청",
+       "b": "",
+       "src": "데이터투자",
+       "url": "https://www.datatooza.com/article/20261215175551892952ef3eba1a_80",
+       "date": "2026-12-15",
+       "cat": "competitor",
+       "group": "grade_A",
+       "entity": "하나기술",
+       "related": [],
+       "tags": [
+        "투자"
+       ],
+       "grade": "B",
+       "rel": 2,
+       "followup": null
+      },
+      {
+       "id": "2026-12-21-39",
+       "h": "Wuxi Lead Intelligent Equipment CO.,LTD. (0470.HK)",
+       "b": "",
+       "src": "bing.com",
+       "url": "https://finance.yahoo.com/quote/0470.HK/",
+       "date": "2026-12-18",
+       "cat": "competitor",
+       "group": "grade_A",
+       "entity": "LEAD Intelligent",
+       "related": [],
+       "tags": [
+        "ESS",
+        "전고체"
+       ],
+       "grade": "C",
+       "rel": 2,
+       "followup": null
+      }
+     ]
+    },
+    {
+     "id": "grade_B",
+     "title": "B등급 경쟁사",
+     "items": []
+    }
+   ]
+  },
+  {
+   "id": "tech_policy",
+   "title": "기술 · 정책",
+   "subtitle": "특허 · 공정변화 · 보조금 · 국가별 정책",
+   "groups": [
+    {
+     "id": "all",
+     "title": "",
+     "items": [
+      {
+       "id": "2026-12-21-4",
+       "h": "솔리드파워 CEO “韓은 전고체 중심지… 최대 8000억 투자”",
+       "b": "존 반 스코터 솔리드파워 CEO “한국은 최고 수준의 생태계 갖춰” 국내 <b>2개</b>사와 합작 막바지 협상 중 건식 대비 증설 비용 <b>40%</b> 절감 가능 로봇·드론·방산…",
+       "src": "bing.com",
+       "url": "https://www.msn.com/ko-kr/news/other/%EC%86%94%EB%A6%AC%EB%93%9C%ED%8C%8C%EC%9B%8C-ceo-%E9%9F%93%EC%9D%80-%EC%A0%84%EA%B3%A0%EC%B2%B4-%EC%A4%91%EC%8B%AC%EC%A7%80-%EC%B5%9C%EB%8C%80-8000%EC%96%B5-%ED%88%AC%EC%9E%90/ar-AA2jXsQR",
+       "date": "2026-12-20",
+       "cat": "tech_policy",
+       "group": "all",
+       "entity": "",
+       "related": [],
+       "tags": [
+        "전고체",
+        "투자"
+       ],
+       "grade": "A",
+       "rel": 2,
+       "followup": null
+      },
+      {
+       "id": "2026-12-21-5",
+       "h": "[한미 정상회담]“무역적자 900억달러” 청구서…韓, 반도체 신규 투자·美 에너지 구매 제시",
+       "b": "도널드 트럼프 미국 대통령이 한·미 정상회담에서 무역적자를 핵심 의제로 꺼내 들었다.",
+       "src": "etnews.com",
+       "url": "https://www.etnews.com/20261220000054",
+       "date": "2026-12-20",
+       "cat": "tech_policy",
+       "group": "all",
+       "entity": "",
+       "related": [],
+       "tags": [
+        "투자",
+        "리스크",
+        "정책"
+       ],
+       "grade": "A",
+       "rel": 4,
+       "followup": null
+      },
+      {
+       "id": "2026-12-21-11",
+       "h": "[2027 전망]⑦ 中 공세 맞선 현대차·기아…신차·보조금으로 반격",
+       "b": "올해 국내 자동차 시장의 경쟁 구도가 달라졌다.",
+       "src": "bing.com",
+       "url": "https://www.ceoscoredaily.com/page/view/2026121615461357021",
+       "date": "2026-12-20",
+       "cat": "tech_policy",
+       "group": "all",
+       "entity": "",
+       "related": [],
+       "tags": [
+        "정책"
+       ],
+       "grade": "B",
+       "rel": 2,
+       "followup": null
+      },
+      {
+       "id": "2026-12-21-12",
+       "h": "“중국차라도 만들어 팔아야”… 자동차 종주국 독일의 눈물",
+       "b": "유럽 신차 증가분 <b>67%</b>는 中 3사獨 전기차 보조금도 중국산이 앞서韓·日 부품 낀 IAA협상 오늘 논의현대차·기아도 유럽서 역전당해“아우디 Q4든, 폭스바겐 ID 시리즈든, 중국 스포츠유틸리티차(SUV)든 제겐 전혀 상관없습니다.",
+       "src": "bing.com",
+       "url": "https://www.msn.com/ko-kr/money/topstories/%EC%A4%91%EA%B5%AD%EC%B0%A8%EB%9D%BC%EB%8F%84-%EB%A7%8C%EB%93%A4%EC%96%B4-%ED%8C%94%EC%95%84%EC%95%BC-%EC%9E%90%EB%8F%99%EC%B0%A8-%EC%A2%85%EC%A3%BC%EA%B5%AD-%EB%8F%85%EC%9D%BC%EC%9D%98-%EB%88%88%EB%AC%BC/ar-AA2jZlsG",
+       "date": "2026-12-20",
+       "cat": "tech_policy",
+       "group": "all",
+       "entity": "",
+       "related": [],
+       "tags": [
+        "정책"
+       ],
+       "grade": "B",
+       "rel": 2,
+       "followup": null
+      },
+      {
+       "id": "2026-12-21-13",
+       "h": "[IP경영 기업 탐방] 클래시스, 방대한 IP로 글로벌 메디컬 에스테틱 시장 주도권 강화",
+       "b": "글로벌 메디컬 에스테틱 전문기업 클래시스(대표 윤준오)가 독자적인 지식재산권(IP) 포트폴리오와 임상 근거를 기반으로 글로벌 시장에서 경쟁력 강화에 나섰다.",
+       "src": "etnews.com",
+       "url": "https://www.etnews.com/20261218000086",
+       "date": "2026-12-20",
+       "cat": "tech_policy",
+       "group": "all",
+       "entity": "",
+       "related": [],
+       "tags": [
+        "투자",
+        "실적",
+        "특허"
+       ],
+       "grade": "B",
+       "rel": 4,
+       "followup": null
+      },
+      {
+       "id": "2026-12-21-14",
+       "h": "2027년 전기차 보조금 지역별 차등…원전 포함 여부 쟁점",
+       "b": "정부가 <b>2027년</b>부터 지역별 재생에너지 생산량 등을 전기차 구매보조금 산정에 반영하는 방안을 검토하고 있다.",
+       "src": "bing.com",
+       "url": "https://news.jkn.co.kr/post/1179335",
+       "date": "2026-12-19",
+       "cat": "tech_policy",
+       "group": "all",
+       "entity": "",
+       "related": [],
+       "tags": [
+        "정책",
+        "실적"
+       ],
+       "grade": "B",
+       "rel": 2,
+       "followup": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "market",
+   "title": "시장 · 산업",
+   "subtitle": "시장규모 · 수요전망 · 기술 Trend",
+   "groups": [
+    {
+     "id": "ev",
+     "title": "전기차",
+     "items": [
+      {
+       "id": "2026-12-21-20",
+       "h": "Vietnam: Kim Long Motor starts fulfilling 600-unit e-bus order from Myanmar",
+       "b": "Vietnamese electric commercial vehicle manufacturer Kim Long Motor has started shipping…",
+       "src": "electrive.com",
+       "url": "https://www.electrive.com/2026/12/17/vietnam-kim-long-motor-starts-fulfilling-600-unit-e-bus-order-from-myanmar/",
+       "date": "2026-12-18",
+       "cat": "market",
+       "group": "ev",
+       "entity": "",
+       "related": [],
+       "tags": [
+        "수주"
+       ],
+       "grade": "B",
+       "rel": 3,
+       "followup": null
+      }
+     ]
+    },
+    {
+     "id": "battery",
+     "title": "이차전지",
+     "items": [
+      {
+       "id": "2026-12-21-15",
+       "h": "Interview: BW ESS’s Erik Strømsø on expansion, MACSE returns and BESS supplier consolidation",
+       "b": "We catch up with the CEO of BESS owner-operator BW ESS Erik Strømsø following a busy…",
+       "src": "energy-storage.news",
+       "url": "https://www.energy-storage.news/interview-bw-esss-erik-stromso-expansion-macse-returns-bess-supplier-consolidation/",
+       "date": "2026-12-18",
+       "cat": "market",
+       "group": "battery",
+       "entity": "",
+       "related": [],
+       "tags": [
+        "ESS",
+        "투자"
+       ],
+       "grade": "B",
+       "rel": 3,
+       "followup": null
+      },
+      {
+       "id": "2026-12-21-16",
+       "h": "Solar Energy Corporation of India invites bids for solar-plus-storage with 4.8GWh BESS capacity in Ladakh",
+       "b": "SECI has invited bids to develop <b>1,200MW</b> of solar integrated with <b>1,200MW</b>/<b>4,800MWh</b> of…",
+       "src": "energy-storage.news",
+       "url": "https://www.energy-storage.news/solar-energy-corporation-of-india-invites-bids-for-solar-plus-storage-with-4-8gwh-bess-capacity-in-ladakh/",
+       "date": "2026-12-18",
+       "cat": "market",
+       "group": "battery",
+       "entity": "",
+       "related": [],
+       "tags": [],
+       "grade": "B",
+       "rel": 3,
+       "followup": null
+      },
+      {
+       "id": "2026-12-21-24",
+       "h": "한국환경공단, 폐LFP배터리 자원화 본격화…리튬 공급망·재활용 산업 경쟁력 강화",
+       "b": "전기차 시장에서 리튬인산철(LFP)배터리 채택이 확대되는 가운데 국내에서도 사용후 LFP배터리를 핵심광물 자원으로 전환하기 위한 재활용 산업 기반 구축이 본격화된다.",
+       "src": "bing.com",
+       "url": "https://www.energydaily.co.kr/news/articleView.html?idxno=206214",
+       "date": "2026-12-16",
+       "cat": "market",
+       "group": "battery",
+       "entity": "",
+       "related": [],
+       "tags": [
+        "투자"
+       ],
+       "grade": "A",
+       "rel": 2,
+       "followup": null
+      },
+      {
+       "id": "2026-12-21-26",
+       "h": "포스코퓨처엠, 지주사 재무통 배치…투자결실 촉진나서",
+       "b": "AI가 자동 생성한 요약으로 정확하지 않을 수 있어요.",
+       "src": "bing.com",
+       "url": "https://www.newspim.com/news/view/20261215001165",
+       "date": "2026-12-16",
+       "cat": "market",
+       "group": "battery",
+       "entity": "",
+       "related": [],
+       "tags": [
+        "투자"
+       ],
+       "grade": "B",
+       "rel": 4,
+       "followup": null
+      },
+      {
+       "id": "2026-12-21-29",
+       "h": "India’s Pai Kane Energy positions semi-solid LFP cells as safer solution for battery storage applications",
+       "b": "Speaking to ESN Premium, Kapil Kane, CEO, Pai Kane Energy, explains why semi-solid LFP batteries could shape India's BESS future.",
+       "src": "energy-storage.news",
+       "url": "https://www.energy-storage.news/indias-pai-kane-energy-positions-semi-solid-lfp-cells-as-safer-solution-for-battery-storage-applications/",
+       "date": "2026-12-14",
+       "cat": "market",
+       "group": "battery",
+       "entity": "",
+       "related": [],
+       "tags": [],
+       "grade": "B",
+       "rel": 3,
+       "followup": null
+      },
+      {
+       "id": "2026-12-21-37",
+       "h": "ESS 투자 39% 늘었는데 배터리 공장 투자는 5년 만에 최저…LFP로 재편되는 시장",
+       "b": "올해 3분기 글로벌 에너지저장장치(ESS) 설치 투자가 전년 동기 대비 <b>39%</b> 늘었다.",
+       "src": "임팩트온",
+       "url": "https://www.impacton.net/news/articleView.html?idxno=31117",
+       "date": "2026-12-14",
+       "cat": "market",
+       "group": "battery",
+       "entity": "",
+       "related": [],
+       "tags": [
+        "ESS",
+        "투자"
+       ],
+       "grade": "B",
+       "rel": 2,
+       "followup": null
+      }
+     ]
+    },
+    {
+     "id": "semi",
+     "title": "반도체",
+     "items": [
+      {
+       "id": "2026-12-21-0",
+       "h": "올해 삼전닉스 반도체 설비투자 120조대 전망…중장기 속도전",
+       "b": "확대에 대응해 올해 <b>120조</b>원대 설비투자를 집행할 것으로 전망된다.",
+       "src": "yna.co.kr",
+       "url": "https://www.yna.co.kr/view/AKR20261220035300003",
+       "date": "2026-12-21",
+       "cat": "market",
+       "group": "semi",
+       "entity": "",
+       "related": [],
+       "tags": [
+        "투자",
+        "실적"
+       ],
+       "grade": "A",
+       "rel": 4,
+       "followup": null
+      },
+      {
+       "id": "2026-12-21-1",
+       "h": "삼성전자·SK하이닉스, 올해 반도체 투자 120조원대 전망",
+       "b": "삼성전자와 SK하이닉스가 인공지능(AI) 반도체 수요",
+       "src": "bing.com",
+       "url": "https://www.msn.com/ko-kr/%EA%B8%B0%EC%88%A0/%ED%95%98%EB%93%9C%EC%9B%A8%EC%96%B4-%EB%B0%8F-%EB%94%94%EB%B0%94%EC%9D%B4%EC%8A%A4/%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90-sk%ED%95%98%EC%9D%B4%EB%8B%89%EC%8A%A4-%EC%98%AC%ED%95%B4-%EB%B0%98%EB%8F%84%EC%B2%B4-%ED%88%AC%EC%9E%90-120%EC%A1%B0%EC%9B%90%EB%8C%80-%EC%A0%84%EB%A7%9D/ar-AA2k00DN",
+       "date": "2026-12-20",
+       "cat": "market",
+       "group": "semi",
+       "entity": "",
+       "related": [],
+       "tags": [
+        "투자"
+       ],
+       "grade": "A",
+       "rel": 2,
+       "followup": null
+      },
+      {
+       "id": "2026-12-21-2",
+       "h": "마이크론, 美 첫 HBM 패키징 공장에 33조원 투자…2031년 가동",
+       "b": "미국 메모리 반도체 기업 마이크론이 자국 내 첫 고대역폭메모리(HBM) 첨단 패키징 공장 건설에 <b>250억</b>달러(약 <b>33조</b><b>6000억</b>원)를 투입한다.",
+       "src": "bing.com",
+       "url": "https://it.chosun.com/news/articleView.html?idxno=3000000003813",
+       "date": "2026-12-20",
+       "cat": "market",
+       "group": "semi",
+       "entity": "",
+       "related": [],
+       "tags": [
+        "투자"
+       ],
+       "grade": "A",
+       "rel": 4,
+       "followup": null
+      },
+      {
+       "id": "2026-12-21-3",
+       "h": "삼성전자·SK하이닉스, 올해 반도체 설비투자 120조원대...AI 수요 대응 총력",
+       "b": "삼성전자와 SK하이닉스가 인공지능(AI) 반도체 수요",
+       "src": "bing.com",
+       "url": "https://www.m-economynews.com/news/article.html?no=74643",
+       "date": "2026-12-20",
+       "cat": "market",
+       "group": "semi",
+       "entity": "",
+       "related": [],
+       "tags": [
+        "투자"
+       ],
+       "grade": "A",
+       "rel": 2,
+       "followup": null
+      },
+      {
+       "id": "2026-12-21-7",
+       "h": "삼성, 美 텍사스 반도체 투자 181조로 확대…이재용, 韓美 반도체 동맹 ‘통큰 투자’",
+       "b": "삼성전자가 미국에 약 <b>130조</b>원을 추가로 투자해 첨단 반도체 생산라인 증설에 나선다.",
+       "src": "bing.com",
+       "url": "https://www.ceoscoredaily.com/page/view/2026121711465085584",
+       "date": "2026-12-17",
+       "cat": "market",
+       "group": "semi",
+       "entity": "",
+       "related": [],
+       "tags": [
+        "투자"
+       ],
+       "grade": "A",
+       "rel": 2,
+       "followup": null
+      },
+      {
+       "id": "2026-12-21-8",
+       "h": "삼성전자, 반도체 훈풍에 평택 P5 투자 속도…국내 소부장 수혜 폭은",
+       "b": "삼성전자가 인공지능(AI)발 메모리 반도체 수요",
+       "src": "bing.com",
+       "url": "https://www.bloter.net/news/articleView.html?idxno=681388",
+       "date": "2026-12-15",
+       "cat": "market",
+       "group": "semi",
+       "entity": "",
+       "related": [],
+       "tags": [
+        "투자",
+        "RFQ"
+       ],
+       "grade": "A",
+       "rel": 2,
+       "followup": null
+      }
+     ]
+    },
+    {
+     "id": "fa",
+     "title": "스마트팩토리 · AMR",
+     "items": [
+      {
+       "id": "2026-12-21-27",
+       "h": "우선범 네오오토 연구소장 \"로봇 관절 핵심은 기어\"…투트랙 시장 공략",
+       "b": "네오오토는 독자 모델인 편심 감속기 개발과 유성기어 OEM 공급을 통한 로봇 시장 투트랙 공략을 추진한다.",
+       "src": "bing.com",
+       "url": "https://dealsite.co.kr/articles/173813",
+       "date": "2026-12-15",
+       "cat": "market",
+       "group": "fa",
+       "entity": "",
+       "related": [],
+       "tags": [
+        "AMR"
+       ],
+       "grade": "B",
+       "rel": 2,
+       "followup": null
+      },
+      {
+       "id": "2026-12-21-38",
+       "h": "LG이노텍, CES 2027서 피지컬AI 혁신 솔루션 공개",
+       "b": "LG이노텍은 라스베이거스 컨벤션센터(LVCC) 웨스트홀에 전시 부스를 마련하고 센싱·커넥티비티(통신)·엣지 AI(인공지능) 컴퓨팅·제어 등 핵심 원천기술을 결집한 피지컬 AI 관련 제품 40여종을 소개한다.",
+       "src": "yna.co.kr",
+       "url": "https://www.yna.co.kr/view/AKR20261220018100003",
+       "date": "2026-12-20",
+       "cat": "market",
+       "group": "fa",
+       "entity": "",
+       "related": [],
+       "tags": [],
+       "grade": "C",
+       "rel": 4,
+       "followup": null
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "stats": {
+  "fetched": 177,
+  "published": 42,
+  "headline_only": 13,
+  "followup": 0,
+  "suppressed": 0,
+  "sameday": 1,
+  "nobody": 0,
+  "unclassified": 1,
+  "capped": 93
+ },
+ "sources": [
+  "Chosunbiz",
+  "Daum",
+  "Vietnam.vn",
+  "bing.com",
+  "electrive.com",
+  "energy-storage.news",
+  "etnews.com",
+  "yna.co.kr",
+  "데이터투자",
+  "비즈니스포스트",
+  "이투데이",
+  "임팩트온",
+  "허프포스트코리아"
+ ],
+ "note": "공개 보도·공시의 제목과 리드 문장을 규칙표(watchlist.yml)에 따라 자동 분류·등급화한 사실 정보입니다. 수치·계약 세부는 원문/공시로 확인하십시오."
+}
